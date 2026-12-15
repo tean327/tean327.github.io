@@ -1,0 +1,154 @@
+/*
+ * Fichier : bases.css
+ * Rôle : définir les styles des éléments de base HTML (textes, images, liens et fond de page)
+ * Organisation : mobile-first, le style de base est celui de la version mobile
+ */
+
+/*-------------------Style générale--------------------*/
+/* Le padding et la bordure sont comptés dans la largeur des éléments (évite les débordements) */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* Coupe ce qui dépasse sur le côté, sans bloquer les nav sticky */
+html,
+body {
+    overflow-x: clip;
+}
+
+/* Style général de la page */
+body {
+    background-color: var(--couleur-fond);
+    margin: 0;
+    font-family: var(--police-secondaire);
+    font-weight: 500;
+    color: var(--couleur-principale);
+    font-size: clamp(1rem, 0.5rem + 1vw, 3.875rem);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+section{
+    width: 100%;
+}
+/*-----------------------------------------------------*/
+
+/*-----------------------Titres------------------------*/
+/* Police et couleur */
+h1,
+h2,
+h3,
+h4 {
+    font-family: var(--police-principale);
+    color: var(--couleur-principale);
+    width: 100%;
+}
+
+/* Taille des titres + centrage */
+h1,
+h2,
+h3 {
+    text-align: center;
+}
+
+h1 {
+    font-size: clamp(2rem, 1.4rem + 2.5vw, 5.25rem);
+    line-height: 1.15;
+}
+
+h2 {
+    font-size: clamp(1.5rem, 1.25rem + 1.5vw, 4.5rem);
+    line-height: 1.2;
+}
+
+h3 {
+    font-size: clamp(1.25rem, 1rem + 1vw, 4rem);
+    line-height: 1.2;
+}
+/*-----------------------------------------------------*/
+
+/*------------------------Listes-----------------------*/
+/* Enlève la marge par défaut des listes non ordonnées */
+ul {
+    margin-top: 0;
+}
+/*-----------------------------------------------------*/
+
+/*----------------------Navigation---------------------*/
+nav{
+    font-family: var(--police-principale);
+}
+/*-----------------------------------------------------*/
+
+/*-----------------------Images------------------------*/
+/* Les images ne dépassent jamais leur conteneur */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Images avec ombre */
+.img-ombre {
+    border-radius: 40px;
+    filter: drop-shadow(0 20px 20px rgba(0, 0, 0, 0.3));
+}
+
+/* enlever la marge extérieure des figures */
+figure {
+    margin: 0;
+}
+
+/* L'image occupe toute la largeur de son conteneur (figure) si elle est seule */
+figure > img:only-child {
+    width: 100%;
+}
+/*-----------------------------------------------------*/
+
+/*----------------------Liens--------------------------*/
+/* Liens visités de l'entête (mobile) */
+header a:visited {
+    color: var(--couleur-fond);
+}
+/*-----------------------------------------------------*/
+
+/*--------------Formulaires et champs------------------*/
+/* Style des champ de saisie du formulaire  */
+textarea, input{
+    font-size: clamp(1rem, 0.5rem + 1vw, 3.875rem);
+    color: var(--couleur-principale);
+    padding: 1rem;
+    min-width: 0;
+    border-radius: 40px;
+    border: 2px solid var(--couleur-principale);
+}
+input {
+    height: clamp(2rem, 2rem + 1vw, 3rem);
+}
+
+input:focus,
+textarea:focus {
+    border-color: var(--couleur-pilier-respirer) !important;
+    outline: none;
+}
+
+/* Personnalisation des liens dans les formulaires */
+form a{
+    color: inherit; /* enlève le bleu par défaut */
+    font-weight: bold;
+    font-style: italic;
+    text-underline-offset: 4px;
+}
+/*-----------------------------------------------------*/
+
+/*-----------------Tablette / desktop------------------*/
+@media (min-width: 769px) {
+
+    header a:not(.bouton-navigation):visited {
+        color: var(--couleur-principale);
+    }
+}
+/*-----------------------------------------------------*/

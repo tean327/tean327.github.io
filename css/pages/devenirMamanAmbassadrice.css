@@ -1,0 +1,200 @@
+/*
+ * Fichier : devenirMamanAmbassadrice.css
+ * Rôle : définir le style spécifique à la page devenir maman ambassadrice
+ * Organisation : mobile-first, le style de base est celui de la version mobile
+ */
+
+
+/* ---------- Section avec texte et images ---------- */
+.text-image {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    width: 100%;
+    flex-wrap: wrap;
+    flex-direction: column;
+    height: fit-content;
+}
+
+.text-image>img {
+    flex: 1 1 15rem;
+    object-fit: cover;
+}
+
+.text-image>.bloc-text {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 20rem;
+    min-width: 0;
+}
+
+/*----------Partie texte du section avec texte et images----------*/
+.bloc-text {
+    flex: 1;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+.bloc-text>p {
+    border-radius: 2rem;
+    background-color: var(--couleur-secondaire);
+    padding: 1.5em;
+    flex: 1;
+    text-align: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+}
+
+/*----------------------------------------------------------------*/
+.info-supplementaire .bloc-text>p {
+    background-color: var(--couleur-pilier-clarifier);
+}
+
+/*--------------------Effet des cartes--------------------*/
+.liste-cartes>li {
+    border: 5px solid var(--couleur-secondaire);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.liste-cartes p {
+    width: 100%;
+    text-align: center;
+}
+
+.liste-cartes ul {
+    list-style-type: none;
+}
+
+.description {
+    margin: 1em;
+    display: flex;
+    flex-wrap: wrap;
+    text-align: center;
+    justify-content: center;
+    align-items: start;
+    gap: 2rem;
+    width: 100%;
+}
+
+.description-element {
+    text-align: center;
+}
+
+/*----------------------------------------------------------*/
+
+/*--------------------Section contenant l'invitation à l'inscription au programme--------------------*/
+.rejoindre-programme {
+    border-top: 0.1em solid var(--couleur-principale);
+    border-bottom: 0.1em solid var(--couleur-principale);
+    border-left: none;
+    border-right: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.rejoindre-programme>* {
+    flex: 1;
+    text-align: center;
+    margin: 0.5em;
+}
+
+.rejoindre-programme .bouton-navigation-secondaire {
+    font-size: clamp(1rem, 1.5rem + 0.5vw, 3.5rem);
+    color: var(--couleur-principale);
+    background-color: transparent;
+    border: 2px solid var(--couleur-pilier-decharger);
+    transition: scale 0.5s ease, color 0.25s ease;
+}
+
+.rejoindre-programme .bouton-navigation-secondaire:hover {
+    color: var(--couleur-fond);
+    background-color: var(--couleur-pilier-decharger);
+    scale: 1.03;
+}
+
+/*----------------------------------------------------------------------------------------------------*/
+
+
+.info-supplementaire,
+.comment-participer,
+.avantages-programme>h2,
+.objectifs>h2 {
+    padding-inline: 2rem;
+}
+
+.liste-avantages>li {
+    min-width: 60vw;
+}
+
+.boutons-animation-avantages {
+    display: flex;
+    justify-content: space-between;
+    width: 90vw;
+}
+
+.info-supplementaire>.text-image>img {
+    min-width: 100%;
+    max-height: 50%;
+}
+
+.comment-participer>.bloc-text {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+
+/*------ VERSION ORDINATEUR -----*/
+@media (min-width: 769px) {
+
+    /* ---------- Section avec texte et images ---------- */
+    .text-image {
+        display: flex;
+        flex-direction: row;
+        align-items: stretch;
+    }
+
+    .text-image>img {
+        min-width: 0;
+    }
+
+
+    .info-supplementaire {
+        margin-top: 1em;
+    }
+
+    .bloc-text>p {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        font-size: clamp(1.1rem, 1rem + 1.5vw, 2rem);
+    }
+
+    .info-supplementaire>h2 {
+        margin-bottom: 1em;
+    }
+
+    .info-supplementaire>.text-image>img {
+        min-width: 0;
+    }
+
+    .liste-avantages>li {
+        min-width: auto;
+    }
+
+    h2 {
+        text-align: left;
+        margin: 0;
+    }
+}

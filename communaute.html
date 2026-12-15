@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="">
+    <title>Ce Que Je Porte: Communauté</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/pages/communaute.css">
+    <link rel="icon" type="image/webp" href="img/logoTemporaireSansTexte.svg">
+</head>
+
+<body>
+    <!--Conteneur qui permet de maintenir l'entête et la barre de navigation en haut de la page-->
+    <div class="conteneur-principal">
+        <!-- Entête : logo et menu de navigation -->
+        <header class="entete-et-navigation">
+            <a href="index.html" class="texte-logo">
+                <img class="logo" src="img/logoTemporaire.png" alt="Logo Ce Que Je Porte">
+            </a>
+
+            <!-- Menu de navigation : liens à gauche, boutons d'action à droite -->
+            <nav class="menu-ferme">
+                <div class="nav-gauche">
+                    <!-- Même name sur les deux <details> : un seul reste ouvert à la fois, sans JavaScript -->
+                    <details class="sous-menu" name="menu-nav">
+                        <summary>Découvrir</summary>
+                        <ul>
+                            <li><a href="application.html">L'application</a></li>
+                            <li><a href="#">Communauté (Bientôt)</a></li>
+                            <li><a href="devenirMamanAmbassadrice.html">Devenir maman ambassadrice</a></li>
+                            <li><a href="aPropos.html">À propos</a></li>
+                        </ul>
+                    </details>
+                    <details class="sous-menu" name="menu-nav">
+                        <summary>Ressources</summary>
+                        <ul>
+                            <li><a href="ressourcesGratuites.html">Ressources gratuites</a></li>
+                            <li><a href="boutique.html">Boutique</a></li>
+                            <li><a href="blog.html">Blog</a></li>
+                        </ul>
+                    </details>
+                    <a href="contact.html">Contact</a>
+                    <a href="quiz.html">Quiz</a>
+                </div>
+                <div class="nav-droite">
+                    <a href="enCours.html" class="bouton-navigation">Mon espace</a>
+                    <a href="essaiGratuitAbonnements.html" class="bouton-navigation">Téléchargez l'app</a>
+                </div>
+            </nav>
+            <!-- Menu pour mobile -->
+            <button class="menu-mobile" id="btn-menu-mobile">≡</button>
+        </header>
+
+        <main>
+            <!-- Introduction : seul <h1> de la page, avec le formulaire pour être prévenu(e) du lancement -->
+            <section class="intro">
+                <div class="texte-principal">
+                    <h1>
+                        La Maison Ce Que Je Porte
+                    </h1>
+
+                    <h2>
+                        Une communauté bienveillante arrive bientôt
+                    </h2>
+                    <p>
+                        Plongez dans notre univers:
+
+                        découvrez des espaces d'entraide pensés
+                        pour alléger votre quotidien et soyez parmi
+                        les premier(ère)s à y accéder.
+                    </p>
+                    <h3>
+                        Envie de suivre l'aventure ?
+                    </h3>
+
+                    <p>
+                        Laissez votre email pour être prévenu(e) du lancement.
+                    </p>
+                    <!-- Champ email + bouton d'inscription à la liste d'attente -->
+                    <form method="get" action="confirmation.html" class="input-bouton">
+                        <input type="email" placeholder="Votre adresse mail" required>
+                        <button type="submit" class="bouton-navigation">
+                            Être informé(e)
+                        </button>
+                    </form>
+                </div>
+                <figure>
+                    <img class="img-ombre" src="img/communaute/salonParentsEnfants.webp"
+                        alt="Des parents et leurs enfants réunis dans un salon chaleureux">
+                </figure>
+
+            </section>
+            <!-- Présentation des six espaces de La Maison : menu à gauche, un article par espace à droite -->
+            <section class="espaces">
+                <h2>
+                    Explorez les espaces de La Maison
+                </h2>
+                <div class="contenu-espaces">
+                    <!-- Menu des espaces : chaque lien mène à un article -->
+                    <nav class="nav-espaces">
+                        <h3>
+
+                            Les futurs espaces
+                        </h3>
+                        <ul>
+                            <li><a href="#salon">Salon</a></li>
+                            <li><a href="#cuisine">Cuisine</a></li>
+                            <li><a href="#bibliotheque">Bibliothèque</a></li>
+                            <li><a href="#espace-mouvement">Espace mouvement</a></li>
+                            <li><a href="#espace-detente">Espace détente</a></li>
+                            <li><a href="#espace-d-entraide">Espace d'entraide</a></li>
+                        </ul>
+                    </nav>
+                    <!-- Un article par espace : texte principal, puis une carte et une image -->
+                    <div class="articles-espaces">
+                        <article id="salon">
+                            <h3>
+                                Salon
+                            </h3>
+
+                            <p class="espaces-texte-principal">
+                                Le coin pour discuter, comme à la maison. Racontez votre journée, posez vos questions et
+                                échangez avec d'autres parents.
+                            </p>
+                            <div class="espaces-texte-image">
+                                <figure>
+                                    <img class="img-ombre" src="img/communaute/salon.webp"
+                                        alt="Une famille de plusieurs générations réunie dans un salon">
+                                </figure>
+                                <div class="espaces-carte-liste">
+                                    <h4>Vous y trouverez</h4>
+                                    <ul>
+                                        <li>Discussions libres</li>
+                                        <li>Questions du quotidien</li>
+                                        <li>Partage d'idées</li>
+                                        <li>Conseils et astuces</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                        </article>
+
+                        <article id="cuisine">
+                            <h3>
+                                Cuisine
+                            </h3>
+
+                            <p class="espaces-texte-principal">
+                                Recettes, astuces et idées de repas pour simplifier vos soirées. Inspirez vous des
+                                autres parents.
+                            </p>
+                            <div class="espaces-texte-image">
+                                <div class="espaces-carte-texte">
+                                    <h4>Pas d'idée pour ce soir ?</h4>
+                                    <p>Trouvez des plats simples et rapides à préparer, pour toute la famille.</p>
+                                </div>
+                                <figure>
+                                    <img class="img-ombre" src="img/communaute/cuisine.webp" alt="">
+                                </figure>
+                            </div>
+                        </article>
+
+                        <article id="bibliotheque">
+                            <h3>
+                                Bibliothèque
+                            </h3>
+
+                            <p class="espaces-texte-principal">
+                                Découvrez une sélection de ressources et d'
+                                inspirations pour vous informer,
+                                trouver de nouvelles idées et vous accompagner dans votre quotidien.
+                            </p>
+                            <div class="espaces-texte-image">
+                                <figure>
+                                    <img class="img-ombre" src="img/communaute/bibliotheque.webp" alt="">
+                                </figure>
+                                <div class="espaces-carte-liste">
+                                    <h4>À découvrir</h4>
+                                    <ul>
+                                        <li>Guides pratiques</li>
+                                        <li>Articles de la semaine</li>
+                                        <li>Conseils de lecture</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article id="espace-mouvement">
+                            <h3>
+                                Espace mouvement
+                            </h3>
+
+                            <p class="espaces-texte-principal">
+                                Bougez à votre rythme, seul(e) ou en famille. Quelques minutes suffisent pour se sentir
+                                mieux.
+                            </p>
+                            <div class="espaces-texte-image">
+                                <div class="espaces-carte-liste">
+                                    <h4>Activités</h4>
+                                    <ul>
+                                        <li>Étirements de 5 minutes</li>
+                                        <li>Marche en famille</li>
+                                        <li>Exercices à la maison</li>
+                                        <li>Défis de la semaine</li>
+                                    </ul>
+                                </div>
+                                <figure>
+                                    <img class="img-ombre" src="img/communaute/espaceMouvement.webp" alt="">
+                                </figure>
+                            </div>
+                        </article>
+
+                        <article id="espace-detente">
+                            <h3>
+                                Espace détente
+                            </h3>
+
+                            <p class="espaces-texte-principal">
+                                Faites une pause pour relâcher la tension. Respirations guidées et moments de calme vous
+                                aident à souffler.
+                            </p>
+                            <div class="espaces-texte-image">
+                                <figure>
+                                    <img class="img-ombre" src="img/communaute/espaceDetente.webp" alt="">
+                                </figure>
+
+                                <!-- Les étapes sont dans une liste numérotée <ol> car l'ordre compte -->
+                                <div class="espaces-carte-etapes">
+                                    <h4>Exercice express</h4>
+                                    <ol>
+                                        <li>Inspirez 4 secondes</li>
+                                        <li>Retenez 4 secondes</li>
+                                        <li>Expirez 6 secondes</li>
+                                    </ol>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article id="espace-d-entraide">
+                            <h3>
+                                Espace entraide
+                            </h3>
+
+                            <p class="espaces-texte-principal">
+                                Un espace pour s'appuyer les uns sur les autres. Ici, personne n'a à porter les choses
+                                seul(e).
+                            </p>
+                            <div class="espaces-texte-image">
+                                <div class="espaces-carte-liste">
+                                    <h4>Ici, vous pouvez</h4>
+                                    <ul>
+                                        <li>Demander un conseil</li>
+                                        <li>Partager votre expérience</li>
+                                        <li>Soutenir un autre parent</li>
+                                    </ul>
+                                </div>
+                                <figure>
+
+                                    <img class="img-ombre" src="img/communaute/entraide.webp" alt="">
+                                </figure>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+            <!-- Avantages de la communauté : cartes qui défilent avec les boutons précédent / suivant (voir script.js) -->
+            <section class="avantages defilement">
+                <h2>
+                    Pourquoi rejoindre notre communauté ?
+                </h2>
+                <ul class="liste-cartes">
+                    <li>
+                        <h3>Se sentir moins seul(e)</h3>
+                        <p>Échangez avec d'autres parents qui vivent la même chose.</p>
+                    </li>
+                    <li>
+                        <h3>Trouver des idées simples</h3>
+                        <p>Recevez des conseils et des astuces pour votre quotidien.</p>
+                    </li>
+                    <li>
+                        <h3>Choisir ce qui vous convient</h3>
+                        <p>Rejoignez les espaces qui vous intéressent, du Salon à l'Espace détente.</p>
+                    </li>
+                </ul>
+                <!-- Boutons qui déclenchent l'animation des cartes-->
+                <div class="boutons-animation-defilement">
+                    <button class="precedent">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M19 12 H5 M12 5 L5 12 L12 19" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </button>
+
+                    <button class="suivant">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M5 12 H19 M12 5 L19 12 L12 19" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </button>
+                </div>
+            </section>
+
+            <!-- Les trois étapes de l'expérience La Maison -->
+            <section class="schema">
+                <h2>
+                    L'expérience La Maison : simple, bienveillante et à votre rythme
+                </h2>
+                <!-- Liste des étapes -->
+                <ul>
+                    <li>
+                        <h3>
+                            1. Explorez les pièces
+                        </h3>
+                        <p>
+                            Naviguez entre les espaces (Salon,
+                            Cuisine, Bibliothèque) selon votre
+                            besoin du moment.
+                        </p>
+                    </li>
+
+                    <li>
+                        <h3>
+                            2. Échangez à votre rythme
+                        </h3>
+                        <p>
+                            Posez vos questions ou lisez
+                            simplement en toute liberté, dans un
+                            cadre sécurisé et sans jugement.
+                        </p>
+                    </li>
+
+                    <li>
+                        <h3>
+                            3. Allégez votre quotidien
+                        </h3>
+                        <p>
+                            Trouvez des réponses concrètes et ne
+                            conservez que ce qui vous fait du bien.
+                        </p>
+                    </li>
+                </ul>
+            </section>
+
+            <!-- Rappel du formulaire pour être prévenu(e) du lancement -->
+            <section class="formulaire-court">
+                <h3>Ne manquez pas le lancement de La Maison</h3>
+                <!-- Champ email + bouton d'inscription -->
+                <form method="get" action="confirmation.html" class="input-bouton">
+                    <input type="email" placeholder="Votre adresse mail" required>
+                    <button type="submit" class="bouton-navigation">
+                        Être informé(e)
+                    </button>
+                </form>
+
+            </section>
+
+            <!-- Fin de page : renvoie vers le blog et la FAQ -->
+            <section class="decouvrir">
+                <!-- Renvoi vers le blog -->
+                <div class="decouvrir-blog">
+                    <h2>
+                        Nos conseils pour alléger
+                        votre quotidien
+                    </h2>
+
+                    <p>
+                        Lisez nos articles pour trouver des
+                        conseils simples et mieux vivre votre
+                        quotidien.
+                    </p>
+                    <a class="bouton-navigation-secondaire" href="">Lire le blog</a>
+                </div>
+                <!-- Renvoi vers la FAQ -->
+                <div class="decouvrir-faq">
+                    <h2>
+                        Une question sur La Maison ?
+                    </h2>
+                    <p>
+                        Trouvez les réponses aux
+                        questions les plus courantes, au
+                        même endroit.
+                    </p>
+                    <a class="bouton-navigation-secondaire" href="enCours.html">Consulter la FAQ</a>
+                </div>
+            </section>
+
+            <!--Proposition de l'essai gratuit-->
+            <section class="essai-gratuit">
+                <h3>Envie de découvrir Ce Que Je Porte avant
+                    de rejoindre la communauté ?
+                </h3>
+                <a href="essaiGratuitAbonnements.html" class="bouton-navigation">Découvrir l'essai gratuit</a>
+            </section>
+        </main>
+    </div>
+
+    <!-- Pied de page : liens du site, informations légales et réseaux sociaux -->
+    <footer>
+        <!-- Colonnes de liens -->
+        <div class="footer-colonnes">
+            <div class="footer-marque">
+                <a href="index.html">
+                    <img class="logo" src="img/logoTemporaire.png" alt="Logo Ce Que Je Porte">
+                </a>
+            </div>
+            <div class="colonne">
+                <ul>
+                    <li><a href="application.html">L'application</a></li>
+                    <li><a href="#">Communauté</a></li>
+                    <li><a href="ressourcesGratuites.html">Ressources gratuites</a></li>
+                    <li><a href="devenirMamanAmbassadrice.html">Devenir maman ambassadrice</a></li>
+                </ul>
+            </div>
+            <div class="colonne">
+                <ul>
+                    <li><a href="enCours.html">FAQ</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="aPropos.html">À propos</a></li>
+                </ul>
+            </div>
+            <div class="colonne">
+                <ul>
+                    <li><a href="cgv.html">CGV</a></li>
+                    <li><a href="cookies.html">Cookies</a></li>
+                    <li><a href="confidentialite.html">Confidentialité</a></li>
+                    <li><a href="mentionsLegales.html">Mentions légales</a></li>
+                </ul>
+            </div>
+        </div>
+        <!-- Liens vers les réseaux sociaux -->
+        <div class="footer-reseaux">
+            <p class="footer-reseaux-titre">Rejoignez-nous !</p>
+            <ul class="liste-reseaux">
+                <li>
+                    <a href="#">
+                        <img src="img/icones/youtube.svg" alt="YouTube">
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <img src="img/icones/facebook.svg" alt="Facebook">
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <img src="img/icones/tiktok.svg" alt="TikTok">
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <img src="img/icones/instagram.svg" alt="Instagram">
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <img src="img/icones/x.svg" alt="X">
+                    </a>
+                </li>
+            </ul>
+        </div>
+        <p class="footer-copyright">&copy; 2026 Ce Que Je Porte. Tous droits réservés.</p>
+    </footer>
+
+    <!-- Scripts de la page -->
+    <script src="js/script.js"></script>
+    <script src="js/communaute.js"></script>
+    <script src="js/defillementCartes.js"></script>
+</body>
+
+</html>

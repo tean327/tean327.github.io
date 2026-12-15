@@ -1,0 +1,330 @@
+{
+    "MiniGuideMaTeteDeborde": {
+        "titre": "Ma tête déborde : 5 minutes pour y voir plus clair",
+        "description": "Un petit guide pour faire le tri dans vos pensées et retrouver un peu de sérénité.",
+        "prix": 0,
+        "sourceImg": "img/Placeholder.webp",
+        "pages": 1,
+        "descriptionPlusLongue": "Prenez cinq minutes pour alléger votre charge mentale :\n\n- Déposez toutes vos préoccupations.\n- Identifiez vos 3 vraies priorités du moment.\n- Repérez immédiatement ce qui peut être partagé ou délégué."
+    },
+    "planningFamilial": {
+        "titre": "Planning familial",
+        "description": "Organisez facilement les rendez-vous, les activités et les tâches de toute la famille. Gardez une vue d'ensemble sur votre quotidien et évitez d'oublier quelque chose importante.",
+        "prix": 5.5,
+        "sourceImg": "img/Placeholder.webp",
+        "pages": 3,
+        "descriptionPlusLongue": "Ceci est une description plus longue."
+    },
+    "Checklist": {
+        "titre": "Checklist du quotidien",
+        "description": "N'oubliez plus vos petites tâches ! Cette checklist vous aide à organiser vos priorités et à suivre simplement ce qu'il vous reste à faire.",
+        "prix": 0,
+        "sourceImg": "img/Placeholder.webp",
+        "pages": 2,
+        "descriptionPlusLongue": "Conçue pour alléger la charge mentale de tous les jours, cette checklist structurée vous permet de hiérarchiser vos urgences, de regrouper vos tâches récurrentes et de cocher vos avancées au fur et à mesure. Idéale à afficher ou à garder sous la main pour ne plus laisser de petits oublis s'accumuler."
+    },
+    "KitSOSScolaire": {
+        "titre": "Kit SOS scolaire",
+        "description": "Accompagnez vos enfants dans leur vie scolaire grâce à des outils pratiques pour suivre les devoirs, préparer les fournitures et ne rien oublier à la rentrée.",
+        "prix": 3.5,
+        "sourceImg": "img/Placeholder.webp",
+        "pages": 6,
+        "descriptionPlusLongue": "Un kit complet pensé pour aider les parents et les élèves à garder le cap tout au long de l'année scolaire. Il rassemble des repères pour préparer la trousse et le cartable, suivre les devoirs et évaluations, et réagir rapidement face aux imprévus du quotidien scolaire."
+    },
+    "MenuEquilibré": {
+        "titre": "Menus équilibrés",
+        "description": "Planifiez vos repas de la semaine sans compliquer la vie. Retrouvez des idées de menus pour varier les plaisirs et simplifier vos courses.",
+        "prix": 2.5,
+        "sourceImg": "img/Placeholder.webp",
+        "pages": 5,
+        "descriptionPlusLongue": "Fini la question du repas à la dernière minute : ce support vous aide à composer des menus variés et équilibrés sur toute la semaine. Vous gagnez du temps sur la préparation des repas et rendez vos courses alimentaires plus rapides et plus ciblées."
+    },
+    "DesTutorielsDuQuotidien": {
+        "titre": "Les astuces du quotidien",
+        "description": "Découvrez des tutoriels simples et pratiques pour faciliter les tâches. Apprenez de nouvelles astuces et gagnez du temps dans votre organisation.",
+        "prix": 2,
+        "sourceImg": "img/Placeholder.webp",
+        "pages": 4,
+        "descriptionPlusLongue": "Une sélection de méthodes pas à pas et d'astuces concrètes pour fluidifier les gestes répétitifs de la maison et de l'organisation familiale. Chaque fiche va à l'essentiel pour vous faire gagner de précieuses minutes chaque semaine."
+    },
+    "Mémo-sécurité": {
+        "titre": "Les bons réflexes sécurité",
+        "description": "Gardez à portée de main les informations essentielles pour prévenir les accidents domestiques et adopter les bons réflexes en cas d'urgence. Un mémo pratique pour protéger toute la famille.",
+        "prix": 1,
+        "sourceImg": "img/Placeholder.webp",
+        "pages": 3,
+        "descriptionPlusLongue": "Ce mémo clair et accessible rassemble les points de vigilance essentiels à la maison et les consignes clés pour réagir calmement en cas d'urgence. À garder visible pour que chaque membre de la famille connaisse les bons réflexes."
+    },
+    "CarnetDeServices": {
+        "titre": "Mon carnet de services utiles",
+        "description": "Regroupez tous les contacts importants au même endroit : médecins, artisans, services de proximité, dépannage et autres professionnels. Retrouvez facilement les bonnes coordonnées quand vous en avez besoin.",
+        "prix": 3,
+        "sourceImg": "img/Placeholder.webp",
+        "pages": 4,
+        "descriptionPlusLongue": "Centralisez tous les numéros, adresses et informations clés de vos interlocuteurs habituels et de secours : professionnels de santé, plombiers, serruriers, électriciens ou services municipaux. Un gain de temps précieux lorsqu'une intervention est urgente."
+    },
+    "KitDeSavoirVoyages": {
+        "titre": "Le kit pour voyager sereinement",
+        "description": "Préparez vos voyages sans rien oublier grâce à des listes pratiques pour les bagages, les documents importants et les besoins de chaque membre de la famille. Partez l'esprit plus léger !",
+        "prix": 4,
+        "sourceImg": "img/Placeholder.webp",
+        "pages": 6,
+        "descriptionPlusLongue": "De la vérification des papiers d'identité et réservations jusqu'à la préparation des valises et de la trousse de base, ce kit structure chaque étape de vos départs. Vous réduisez le stress avant le départ et profitez pleinement du trajet et du séjour."
+    },
+    "GuideADomicile": {
+        "titre": "Le guide pratique de la maison",
+        "description": "Retrouvez des conseils et des astuces pour mieux organiser votre intérieur, entretenir votre maison et simplifier les tâches ménagères. Des repères utiles pour un quotidien plus agréable.",
+        "prix": 0,
+        "sourceImg": "img/Placeholder.webp",
+        "pages": 7,
+        "descriptionPlusLongue": "Un guide de référence pour structurer l'entretien courant de votre logement, optimiser l'espace pièce par pièce et adopter des routines d'entretien réalistes. Idéal pour maintenir un cadre de vie sain et agréable sans y consacrer tous vos week-ends."
+    },
+    "PlanningHebdomadaire": {
+        "titre": "Organiser sa semaine en famille",
+        "description": "Un guide pratique pour répartir les activités, anticiper les rendez-vous et organiser les journées de chaque membre de la famille sans se laisser déborder.",
+        "prix": 0,
+        "sourceImg": "img/Placeholder.webp",
+        "pages": 4,
+        "descriptionPlusLongue": "Visualisez la semaine d'un seul coup d'œil pour équilibrer les temps forts, les trajets, les temps calmes et les obligations de chacun. Ce guide vous aide à anticiper les goulots d'étranglement et à mieux coordonner l'emploi du temps du foyer."
+    },
+    "CarnetRendezVous": {
+        "titre": "Le carnet des rendez-vous",
+        "description": "Centralisez les rendez-vous médicaux, scolaires et personnels de toute la famille. Gardez une trace des dates importantes et évitez les oublis.",
+        "prix": 2,
+        "sourceImg": "img/Placeholder.webp",
+        "pages": 4,
+        "descriptionPlusLongue": "Notez facilement chaque date, horaire, lieu et consigne de préparation (documents à apporter, questions à poser) pour tous les membres de la famille. Un suivi fiable pour éviter les doublons, les retards ou les rendez-vous manqués."
+    },
+    "CalendrierAnniversaires": {
+        "titre": "Le calendrier des anniversaires",
+        "description": "N'oubliez plus aucun anniversaire ! Notez les dates importantes, préparez les cadeaux à l'avance et organisez de jolies célébrations.",
+        "prix": 0,
+        "sourceImg": "img/Placeholder.webp",
+        "pages": 2,
+        "descriptionPlusLongue": "Gardez une vision claire sur toute l'année des anniversaires de la famille, des amis et des proches, avec de la place pour noter vos idées cadeaux et préparer les invitations à l'avance. Plus de cadeaux achetés dans la précipitation."
+    },
+    "ListeCourses": {
+        "titre": "La liste des courses intelligente",
+        "description": "Organisez vos achats par catégories et regroupez les produits nécessaires pour la semaine. Une méthode simple pour gagner du temps au supermarché.",
+        "prix": 1,
+        "sourceImg": "img/Placeholder.webp",
+        "pages": 2,
+        "descriptionPlusLongue": "Structurée par rayons et besoins du foyer (frais, épicerie, entretien, hygiène), cette liste évite les allers-retours inutiles en magasin et limite les achats impulsifs. Vous faites vos courses plus vite tout en respectant mieux vos prévisions."
+    },
+    "CarnetSante": {
+        "titre": "Le carnet de santé familial",
+        "description": "Gardez une vue d'ensemble des informations importantes concernant la santé de votre famille : consultations, vaccins, traitements et prochains contrôles.",
+        "prix": 3.5,
+        "sourceImg": "img/Placeholder.webp",
+        "pages": 6,
+        "descriptionPlusLongue": "Rassemblez dans un support clair l'historique des visites médicales, les rappels de vaccins, les allergies éventuelles et les suivis en cours pour chaque membre de la famille. Pratique lors des consultations ou en cas de déplacement."
+    },
+    "PreparationRentree": {
+        "titre": "Préparer la rentrée scolaire",
+        "description": "Anticipez la rentrée grâce à une liste complète des fournitures, des vêtements, des démarches administratives et des préparatifs à effectuer.",
+        "prix": 2.5,
+        "sourceImg": "img/Placeholder.webp",
+        "pages": 5,
+        "descriptionPlusLongue": "Abordez la rentrée avec sérénité grâce à un rétroplanning et des listes couvrant les fournitures demandées, les tenues de saison, les assurances, cantine et garderie. Tout est pensé pour étaler les préparatifs sur l'été sans surcharge."
+    },
+    "ActivitesEnfants": {
+        "titre": "Le carnet des activités des enfants",
+        "description": "Regroupez les activités extrascolaires, les horaires, les lieux et les informations utiles pour suivre facilement le planning de vos enfants.",
+        "prix": 0,
+        "sourceImg": "img/Placeholder.webp",
+        "pages": 3,
+        "descriptionPlusLongue": "Gardez au même endroit les jours d'entraînement ou de cours, les adresses, les contacts des encadrants et les équipements requis pour chaque activité. Un outil pratique pour coordonner les mercredis et week-ends sans confusion."
+    },
+    "DefiRangement": {
+        "titre": "Le défi maison rangée",
+        "description": "Découvrez des petits défis de rangement pour désencombrer progressivement votre intérieur et instaurer de bonnes habitudes sans pression.",
+        "prix": 1.5,
+        "sourceImg": "img/Placeholder.webp",
+        "pages": 5,
+        "descriptionPlusLongue": "Plutôt que de tout vouloir trier en une seule journée épuisante, ce défi propose des actions ciblées et progressives pour alléger vos placards et surfaces. Vous avancez à votre rythme et ancrez durablement l'ordre au quotidien."
+    },
+    "RoutineMatin": {
+        "titre": "Les routines du matin",
+        "description": "Préparez des routines adaptées à toute la famille pour commencer la journée plus sereinement : réveil, petit-déjeuner, habillage et départ.",
+        "prix": 2,
+        "sourceImg": "img/Placeholder.webp",
+        "pages": 3,
+        "descriptionPlusLongue": "Transformez les matins parfois pressés en un déroulé fluide et prévisible pour petits et grands. En clarifiant l'enchaînement des étapes avant le départ, vous réduisez les rappels incessants et partez plus détendus."
+    },
+    "RoutineSoir": {
+        "titre": "Les routines du soir",
+        "description": "Facilitez la fin de journée avec des habitudes simples pour préparer le lendemain, ranger les affaires et accompagner les enfants vers le coucher.",
+        "prix": 2,
+        "sourceImg": "img/Placeholder.webp",
+        "pages": 3,
+        "descriptionPlusLongue": "Un rituel du soir bien posé aide les enfants à ralentir et prépare les affaires du lendemain dès la veille. Vous gagnez en tranquillité le soir et démarrez la journée suivante avec une longueur d'avance."
+    },
+    "TriVetements": {
+        "titre": "Le guide du tri des vêtements",
+        "description": "Apprenez à trier les vêtements de toute la famille, identifier ceux à donner ou à ranger et organiser les armoires pour retrouver facilement chaque tenue.",
+        "prix": 3,
+        "sourceImg": "img/Placeholder.webp",
+        "pages": 4,
+        "descriptionPlusLongue": "Méthode claire pour faire le point à chaque changement de saison : ce qu'on garde, ce qu'on donne ou vend, et comment ranger par catégorie ou par taille. Vos penderies restent lisibles et l'habillage quotidien devient plus simple."
+    },
+    "TachesMenageres": {
+        "titre": "Le planning des tâches ménagères",
+        "description": "Répartissez les tâches ménagères sur la semaine et impliquez chaque membre de la famille pour maintenir une maison agréable sans tout faire seul.",
+        "prix": 2.5,
+        "sourceImg": "img/Placeholder.webp",
+        "pages": 4,
+        "descriptionPlusLongue": "Clarifiez qui fait quoi et à quel moment de la semaine pour partager l'entretien de la maison de façon équitable et visible. Chacun sait ce qui est attendu, ce qui allège la charge d'une seule personne."
+    },
+    "RepasPreferes": {
+        "titre": "Le carnet des repas préférés",
+        "description": "Rassemblez les plats préférés de chacun, notez vos recettes favorites et trouvez facilement des idées lorsque vous manquez d'inspiration.",
+        "prix": 1.5,
+        "sourceImg": "img/Placeholder.webp",
+        "pages": 4,
+        "descriptionPlusLongue": "Créez votre répertoire familial de plats testés et approuvés, classés par envie, saison ou rapidité de préparation. Un carnet précieux pour composer vos menus et faire plaisir à tous sans chercher pendant des heures."
+    },
+    "BudgetFamilial": {
+        "titre": "Le budget familial simplifié",
+        "description": "Suivez les dépenses du foyer, classez les achats par catégories et visualisez les dépenses du mois pour mieux maîtriser votre budget familial.",
+        "prix": 4,
+        "sourceImg": "img/Placeholder.webp",
+        "pages": 5,
+        "descriptionPlusLongue": "Un outil clair pour poser vos repères mensuels, suivre vos charges fixes et variables et repérer où part votre budget. Vous gagnez en visibilité pour anticiper vos projets et éviter les fins de mois serrées."
+    },
+    "SouvenirsFamille": {
+        "titre": "Le carnet des souvenirs de famille",
+        "description": "Conservez les moments précieux, les petites anecdotes et les événements marquants de votre famille dans un carnet à compléter au fil du temps.",
+        "prix": 3,
+        "sourceImg": "img/Placeholder.webp",
+        "pages": 6,
+        "descriptionPlusLongue": "Gardez une trace vivante des mots drôles des enfants, des sorties mémorables, des fêtes et des étapes clés de votre vie de famille. Un souvenir précieux à feuilleter ensemble et à transmettre au fil des années."
+    },
+    "OrganisationAnniversaire": {
+        "titre": "Organiser une fête d'anniversaire",
+        "description": "Préparez une fête sans stress grâce à une liste des invités, des idées de décoration, des activités et un planning des préparatifs.",
+        "prix": 0,
+        "sourceImg": "img/Placeholder.webp",
+        "pages": 4,
+        "descriptionPlusLongue": "De la liste d'invités et du rétroplanning jusqu'au goûter, aux jeux et à la décoration, tout est structuré pour organiser un anniversaire réussi sans improviser à la dernière minute. Vous profitez davantage de la fête avec vos proches."
+    },
+    "GestionDevoirs": {
+        "titre": "Le suivi des devoirs",
+        "description": "Aidez vos enfants à suivre leurs devoirs, noter les dates des évaluations et organiser leur travail scolaire avec un suivi simple et visuel.",
+        "prix": 0,
+        "sourceImg": "img/Placeholder.webp",
+        "pages": 3,
+        "descriptionPlusLongue": "Un support visuel qui aide l'enfant à anticiper ses leçons, ses exercices et ses contrôles sur la semaine plutôt que de tout faire la veille. Il favorise l'autonomie tout en permettant un accompagnement serein des parents."
+    },
+    "ActivitesVacances": {
+        "titre": "Les activités pour les vacances",
+        "description": "Trouvez des idées d'activités créatives, ludiques et adaptées aux enfants pour occuper les journées de vacances et partager de bons moments.",
+        "prix": 2.5,
+        "sourceImg": "img/Placeholder.webp",
+        "pages": 5,
+        "descriptionPlusLongue": "Une mine d'idées pour varier les occupations pendant les vacances scolaires, à la maison ou à proximité, selon la météo et l'énergie du moment. De quoi garder les enfants motivés et créer de beaux moments partagés."
+    },
+    "OrganisationChambre": {
+        "titre": "Ranger la chambre des enfants",
+        "description": "Découvrez des astuces pour organiser les jouets, les vêtements et les espaces de rangement afin d'aider les enfants à garder leur chambre ordonnée.",
+        "prix": 0,
+        "sourceImg": "img/Placeholder.webp",
+        "pages": 4,
+        "descriptionPlusLongue": "Des repères concrets pour aménager des zones de rangement accessibles et compréhensibles par les enfants. En rendant chaque chose facile à retrouver et à remettre à sa place, le rangement devient plus naturel."
+    },
+    "SuiviPetitesDepenses": {
+        "titre": "Le suivi des petites dépenses",
+        "description": "Notez les achats du quotidien, même les plus petits, pour mieux comprendre où part votre argent et garder le contrôle sur vos dépenses.",
+        "prix": 0,
+        "sourceImg": "img/Placeholder.webp",
+        "pages": 2,
+        "descriptionPlusLongue": "Les petits achats répétés (cafés, snacks, bricoles, frais ponctuels) pèsent souvent plus lourd qu'on ne le pense sur le mois. Ce suivi simple vous aide à en prendre conscience et à ajuster vos habitudes en douceur."
+    },
+    "ListeValiseEnfant": {
+        "titre": "La valise des enfants",
+        "description": "Préparez les affaires de vos enfants avant chaque départ grâce à une checklist des vêtements, accessoires, produits d'hygiène et indispensables.",
+        "prix": 1.5,
+        "sourceImg": "img/Placeholder.webp",
+        "pages": 3,
+        "descriptionPlusLongue": "Une liste dédiée aux besoins spécifiques des enfants (vêtements de rechange, doudou, chaussures, soins, jeux de voyage) pour ne rien oublier lors des week-ends, séjours chez les grands-parents ou vacances. Rapide à vérifier avant de fermer la valise."
+    },
+    "PlanningMenager": {
+        "titre": "Le calendrier du ménage",
+        "description": "Visualisez les tâches d'entretien à réaliser chaque jour, chaque semaine ou chaque mois pour maintenir votre maison propre et agréable.",
+        "prix": 2.5,
+        "sourceImg": "img/Placeholder.webp",
+        "pages": 4,
+        "descriptionPlusLongue": "Répartissez les gestes d'entretien selon leur fréquence (quotidien, hebdomadaire, mensuel ou ponctuel) pour garder une maison propre sans tout faire en bloc. Une organisation claire pour un intérieur toujours accueillant."
+    },
+    "GestionPapiers": {
+        "titre": "Le classeur administratif familial",
+        "description": "Classez et retrouvez facilement les documents importants de la famille : assurances, factures, justificatifs, dossiers scolaires et documents administratifs.",
+        "prix": 4,
+        "sourceImg": "img/Placeholder.webp",
+        "pages": 5,
+        "descriptionPlusLongue": "Structurez vos dossiers administratifs par thématique et suivez les documents à classer, à payer ou à renouveler. Vous gagnez un temps précieux lors des démarches, déclarations ou demandes de justificatifs."
+    },
+    "TempsEnFamille": {
+        "titre": "Des idées de moments en famille",
+        "description": "Découvrez des idées de sorties, de jeux et d'activités à partager ensemble pour créer de beaux souvenirs et profiter davantage du temps en famille.",
+        "prix": 2,
+        "sourceImg": "img/Placeholder.webp",
+        "pages": 4,
+        "descriptionPlusLongue": "Des suggestions simples et conviviales pour se retrouver ensemble le week-end ou en fin de journée, adaptées à différents âges et budgets. De quoi nourrir la complicité familiale sans prise de tête."
+    },
+    "AutonomieEnfants": {
+        "titre": "Le tableau des responsabilités des enfants",
+        "description": "Encouragez vos enfants à participer à la vie familiale avec des responsabilités adaptées à leur âge et un tableau simple pour suivre leurs progrès.",
+        "prix": 2.5,
+        "sourceImg": "img/Placeholder.webp",
+        "pages": 3,
+        "descriptionPlusLongue": "Proposez des missions concrètes et adaptées à l'âge de chaque enfant pour développer son autonomie et son sens de la coopération. Un support visuel positif pour valoriser les efforts et installer de bonnes habitudes."
+    },
+    "GestionEcrans": {
+        "titre": "Les habitudes numériques en famille",
+        "description": "Mettez en place des règles familiales autour des écrans, organisez les temps de connexion et encouragez des activités variées au quotidien.",
+        "prix": 3,
+        "sourceImg": "img/Placeholder.webp",
+        "pages": 4,
+        "descriptionPlusLongue": "Posez ensemble un cadre clair et équilibré sur l'usage des écrans à la maison (moments dédiés, temps sans écran, alternative d'activités) afin d'éviter les négociations quotidiennes. Un repère utile pour préserver le sommeil, l'attention et les échanges."
+    },
+    "BienEtreParents": {
+        "titre": "La pause bien-être des parents",
+        "description": "Accordez-vous des moments pour souffler grâce à des idées simples de pauses, de détente et de petites habitudes pour prendre soin de vous.",
+        "prix": 3.5,
+        "sourceImg": "img/Placeholder.webp",
+        "pages": 4,
+        "descriptionPlusLongue": "Parce que prendre soin de soi aide à mieux accompagner le reste de la famille, ce guide propose des pauses courtes et réalistes à glisser dans un emploi du temps chargé. De quoi recharger ses batteries et retrouver de l'énergie."
+    },
+    "OrganisationDeménagement": {
+        "titre": "Préparer un déménagement",
+        "description": "Organisez votre déménagement étape par étape grâce à une checklist des cartons, des démarches administratives, des changements d'adresse et des préparatifs.",
+        "prix": 4.5,
+        "sourceImg": "img/Placeholder.webp",
+        "pages": 6,
+        "descriptionPlusLongue": "Suivez les étapes clés avant, pendant et après le déménagement : tri et étiquetage des cartons, résiliation ou transfert des contrats, changement d'adresse et organisation du jour J. Un fil conducteur rassurant pour ne rien laisser au hasard."
+    },
+    "GuideSecondeVie": {
+        "titre": "Premier don ou échange",
+        "description": "Un guide pour trier, préparer et donner ou échanger les objets dont vous n'avez plus besoin.",
+        "prix": 0,
+        "sourceImg": "img/Placeholder.webp",
+        "pages": 3,
+        "descriptionPlusLongue": "Vous permet d'identifiez ce que vous pouvez donner ou échanger et préparer vos objets. Un premier pas simple pour donner une seconde vie à ce qui ne vous sert plus."
+    },
+    "ChecklistDonEchange": {
+        "titre": "La checklist du don et de l'échange",
+        "description": "Tout ce qu'il faut vérifier avant de donner, d'échanger ou de vendre un objet : état, nettoyage, photos et remise.",
+        "prix": 1,
+        "sourceImg": "img/Placeholder.webp",
+        "pages": 2,
+        "descriptionPlusLongue": "Une liste pour préparer chaque objet, vérifier son état, le nettoyer, le photographier et convenir de la remise. Pratique pour échanger sereinement avec d'autres familles."
+    },
+    "GuideValeurObjets": {
+        "titre": "Donner, échanger ou vendre",
+        "description": "Des repères pour décider quoi faire de chaque objet.",
+        "prix": 2,
+        "sourceImg": "img/Placeholder.webp",
+        "pages": 3,
+        "descriptionPlusLongue": "Pour chaque type d'objet (vêtements, jouets, matériel de puériculture), ce guide vous aide à choisir entre don, échange ou vente."
+    }
+}

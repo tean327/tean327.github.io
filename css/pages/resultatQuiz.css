@@ -1,0 +1,113 @@
+/* Fichier : resultatQuiz.css
+ * Rôle : Style de la page de résultat du quiz
+ * Organisation : mobile-first, le style de base est celui de la version mobile
+ */
+
+/*-----------------------------------------------------*/
+
+/*--------------------Bloc résultat--------------------*/
+
+.resultat-quiz {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.resultat-quiz>.resultat {
+    background-color: var(--couleur-pilier-decharger);
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    text-align: center;
+    padding-inline: 2rem;
+}
+
+/* Taille adaptée à l'écran, texte en italique pour le distinguer du résultat */
+.resultat-quiz>.resultat>.resultat-avertissement {
+    font-size: clamp(0.25rem, 0.2rem + 1vw, 1rem);
+    font-style: italic;
+}
+
+/*-----------------------------------------------------*/
+
+/*-----------------Ressources proposées----------------*/
+.resultat-ressources {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    justify-content: center;
+    align-items: center;
+}
+
+.liste-ressources {
+    display: flex;
+    gap: 2rem;
+    align-items: stretch;
+    justify-content: center;
+    list-style: none;
+    padding: 2rem;
+    flex-wrap: wrap;
+    width: 100%;
+}
+
+.prix {
+    font-size: 1.5rem;
+    align-self: flex-start;
+    border-radius: 40px;
+    border: 2px solid var(--couleur-principale);
+    background-color: var(--couleur-fond);
+    padding-inline: 1rem;
+    width: fit-content;
+}
+
+.liste-ressources>.carte-ressource {
+    flex: 1 1 20rem;
+    max-width: 30rem;
+    container-type: inline-size;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: stretch;
+    background-color: blanchedalmond;
+    border: 1px solid var(--couleur-principale);
+    border-radius: clamp(8px, 1.2vw, 18px);
+    padding: clamp(12px, 2vw, 24px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    transition: all 0.5s;
+    overflow-wrap: break-word;
+    text-decoration: none;
+    color: inherit;
+    font-size: clamp(0.85rem, 1.1vw, 1.5rem);
+}
+
+.liste-ressources>.carte-ressource:hover {
+    transform: scale(1.03);
+    cursor: pointer;
+}
+
+.liste-ressources>.carte-ressource img {
+    width: 40%;
+}
+
+.lien-carte-ressource {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    height: 100%;
+    color: inherit;
+    text-decoration: none;
+    justify-content: space-between;
+}
+
+.boutons-secondaires {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+/*-----------------------------------------------------*/

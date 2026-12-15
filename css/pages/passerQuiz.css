@@ -1,0 +1,142 @@
+/* Fichier : quiz-question.css
+ * Rôle : Styles de la page de passage du quiz (question, réponses, validation)
+ * Organisation : mobile-first, le style de base est celui de la version mobile
+ */
+
+/*--------Lien de retour vers la liste des quiz--------*/
+#retourner {
+    align-self: flex-start;
+    margin-left: 2rem;
+    margin-top: 2rem;
+    text-decoration: none;
+    color: var(--couleur-principale);
+}
+/*-----------------------------------------------------*/
+
+/*------------Structure générale de la page------------*/
+
+.quiz,
+.qcm,
+.reponses {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    justify-content: center;
+    align-items: center;
+}
+
+h2.titre-quiz {
+    margin: 0;
+}
+/*-----------------------------------------------------*/
+
+/*--------------Blocs question et réponses-------------*/
+
+.reponses,
+.conteneur-question {
+    width: 90vw;
+    margin: auto;
+    border-radius: 40px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+    padding-inline: 2rem;
+}
+
+.conteneur-question {
+    background-color: var(--couleur-pilier-clarifier);
+}
+
+.reponses {
+    padding: 1rem;
+    border: 5px solid var(--couleur-pilier-clarifier);
+}
+
+.reponse {
+    padding-inline: 24px;
+    display: flex;
+    gap: 1rem;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    border-radius: 40px;
+}
+
+/* Le 1er enfant est le numéro, le 2e est le texte de la réponse */
+.reponse :first-child {
+    width: clamp(2.5rem, 1.5rem + 1vw, 9.6875rem);
+    aspect-ratio: 1;
+    border: 5px solid var(--couleur-principale);
+    border-radius: 50px;
+    text-align: center;
+}
+.reponse :nth-child(2) {
+    margin: 0;
+    width: 100%;
+    padding: 1rem;
+    cursor: pointer;
+}
+
+.reponse>* {
+    margin: 0;
+}
+
+.reponse:hover {
+    background-color: var(--couleur-pilier-respirer);
+}
+
+/* Classe ajoutée par JavaScript sur la réponse choisie */
+.selectionne {
+    background-color: var(--couleur-pilier-respirer);
+    border: 2px solid var(--couleur-principale);
+}
+/*-----------------------------------------------------*/
+
+/*-----------------Bouton de validation----------------*/
+/* Bouton désactivé tant qu'aucune réponse n'est choisie (classe gérée par Javascript) */
+button#valider.desactive {
+    background-color: gray;
+    color: black;
+}
+
+.infos-question{
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+    align-items: center;
+}
+.barre{
+    flex: 1 1 60%;
+    height: 1rem;
+    background-color: white;
+    border-radius: 40px;
+}
+#remplissage{
+    width: 0%;
+    height: 1rem;
+    border-radius: 40px;
+    background-color: var(--couleur-principale);
+    transition: width 1s ease;
+}
+/*-----------------------------------------------------*/
+
+/*-----------Affichage spécifique aux écrans-----------*/
+
+/* Animation au survol uniquement sur les appareils qui ont un vrai survol (pas le tactile) */
+@media (hover: hover) {
+    #valider.active {
+        transition: scale 0.5s ease, background-color 0.35s ease;
+    }
+
+    #valider.active:hover {
+        background-color: #3F4F94;
+        scale: 1.03;
+    }
+}
+
+/* Ordinateurs et tablettes */
+@media (min-width: 768px) {
+
+    .reponses,
+    .conteneur-question {
+        width: 50vw;
+    }
+}

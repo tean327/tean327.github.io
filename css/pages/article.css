@@ -1,0 +1,12 @@
+/*
+ * Fichier : article.css
+ * Rôle : Style de la page représentant un exemple d'article
+ */
+
+main{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+}

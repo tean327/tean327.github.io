@@ -1,0 +1,242 @@
+/*
+ * Fichier : communaute.css
+ * Rôle : définir le style spécifique à la page de présentation de communauté
+ * Organisation : mobile-first, le style de base est celui de la version mobile
+ */
+
+
+/*------------------Images de la page------------------*/
+.intro img,
+.articles-espaces img {
+    align-self: start;
+}
+/*-----------------------------------------------------*/
+
+/*---Titres de la section d'introduction de la page----*/
+.intro h3, .intro h2 {
+    margin-bottom: 0;
+}
+/*-----------------------------------------------------*/
+
+/*---------------Formulaire de lancement---------------*/
+
+.input-bouton {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+
+.input-bouton>input[type=email] {
+    width: 60%;
+    min-width: 15rem;
+}
+/*-----------------------------------------------------*/
+
+/*-----Section de présentation des espaces de la Maison------*/
+.espaces>h2 {
+    text-align: center;
+}
+
+.contenu-espaces {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: center;
+    gap: 1rem;
+}
+
+/* Menu de navigation interne */
+.nav-espaces {
+    display: flex;
+    flex-direction: column;
+    gap: 0rem;
+    margin: 0;
+    position: sticky;
+    z-index: 998;
+    top: clamp(4rem, 5vw, 6rem);
+    left: 0;
+    flex: none;
+    width: 100%;
+    border: 2px solid var(--couleur-principale);
+    border-radius: 0;
+    overflow: visible;
+    background-color: var(--couleur-fond);
+}
+
+.nav-espaces>h3 {
+    margin: 0;
+    padding: 1rem 1.5rem;
+    background-color: var(--couleur-principale);
+    color: var(--couleur-fond);
+    height: 3rem;
+    text-align: center;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+/* Ajouter une flèche vers le bas */
+.nav-espaces>h3::after {
+    content: "";
+    width: 0.45em;
+    height: 0.45em;
+    border-right: 2px solid currentColor;
+    border-bottom: 2px solid currentColor;
+    transform: rotate(45deg) translateY(-2px);
+    transition: transform 0.5s ease;
+}
+.nav-espaces>h3.ouvert::after {
+    transform: rotate(225deg);
+}
+
+.nav-espaces>ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    top: 3rem;
+    width: 100%;
+    position: absolute;
+    max-height: 0;
+    transition: max-height 1s ease;
+    background-color: var(--couleur-fond);
+    border-bottom: 2px solid var(--couleur-principale);
+}
+
+.nav-espaces>ul.ouvert {
+    max-height: 60vh;
+    overflow-y: auto;
+}
+
+.nav-espaces>ul>li {
+    border-bottom: 2px solid var(--couleur-principale);
+}
+
+.nav-espaces>ul>li:last-child {
+    border-bottom: none;
+}
+
+
+.nav-espaces a {
+    display: block;
+    padding: 1rem 1.5rem;
+    color: var(--couleur-principale);
+    text-decoration: none;
+}
+
+.nav-espaces a:hover {
+    background-color: var(--couleur-pilier-partager);
+}
+
+/* Les cartes des espaces de la Maison */
+[class^=espaces-carte] {
+    min-width: 15rem;
+    flex: 1 1 40%;
+    background-color: var(--couleur-pilier-partager);
+    border-radius: 40px;
+    padding: 0.5rem 1rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+[class^=espaces-carte]>h4 {
+    text-align: center;
+    align-items: center;
+}
+
+/* Décalage du défilement pour éviter que le titre soit masqué */
+.articles-espaces>article {
+    scroll-margin-top: 8rem;
+    padding: 1rem;
+}
+
+/* Regroupement de texte et image */
+.espaces-texte-image {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    width: 100%;
+    flex-wrap: wrap;
+    min-width: 20%;
+}
+
+.espaces-texte-image figure {
+    flex: 1 1 47.5%;
+    height: auto;
+}
+
+
+.espaces-texte-principal {
+    padding: 1rem;
+}
+/*-----------------------------------------------------*/
+
+/*--------Section des avantages de la communauté-------*/
+.avantages {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.avantages>h2 {
+    text-align: center;
+}
+/*-----------------------------------------------------*/
+
+/*------------------VERSION ORDINATEUR-----------------*/
+
+@media (min-width: 769px) {
+    
+    /*-----------------Section des espaces-----------------*/
+    .espaces h3{
+        text-align: left;
+    }
+
+    /* Navigation interne */
+    .nav-espaces {
+        margin: 1rem;
+        flex: 1 0 32vw;
+        border-radius: 40px;
+        overflow: hidden;
+        top: clamp(6rem, 5vw, 8rem);
+        border-inline: 2px solid var(--couleur-principale);
+    }
+
+    .nav-espaces>h3 {
+        height: auto;
+        text-align: left;
+        cursor: auto;
+        display: block;
+    }
+
+    .nav-espaces>h3::after {
+        content: none;
+    }
+
+    .nav-espaces>ul {
+        position: static;
+        max-height: none;
+        overflow: visible;
+        border-bottom: none;
+    }
+
+    .contenu-espaces {
+        flex-direction: row;
+        align-items: start;
+    }
+
+    /* Décalage du défilement pour éviter que le titre soit masqué */
+    .articles-espaces>article {
+        scroll-margin-top: clamp(4.25rem, 5vw, 6.25rem);
+    }
+    /*-----------------------------------------------------*/
+}
+/*-----------------------------------------------------*/

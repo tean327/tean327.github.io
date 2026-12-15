@@ -1,0 +1,215 @@
+/* Fichier : formulairesConfirmation.css
+Rôle : Style des page inscription, connexion, paiment et confirmation
+Organisation : Style de base : version MOBILE ; version ORDI dans le @media.
+*/
+
+
+[hidden] {
+    display: none !important;
+}
+
+.titre-page {
+    text-align: center;
+    margin-block: clamp(1rem, 3vw, 2rem);
+}
+
+/* ------ Indicateur d'étapes ------ */
+.indicateur-etapes {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    width: 90%;
+    margin: 0 0 1rem;
+    padding: 0.75rem;
+    background-color: var(--couleur-pilier-clarifier);
+    border-radius: 2rem;
+    font-size: clamp(0.75rem, 0.6rem + 1vw, 1.25rem);
+}
+
+/* Fmèche entre deux étapes */
+.indicateur-etapes>li:not(:last-child)::after {
+    content: "→";
+    margin-left: 0.5rem;
+}
+
+.indicateur-pastille {
+    display: inline-block;
+    padding: 0.25rem 0.75rem;
+    border: 2px solid var(--couleur-principale);
+    border-radius: 1rem;
+    background-color: var(--couleur-fond);
+    white-space: nowrap;
+}
+
+/* Etapes deja passé (vertes) et etapes en cours (bleu marine) */
+.etape-terminee .indicateur-pastille {
+    background-color: var(--couleur-pilier-partager);
+}
+
+.indicateur-etapes>li[aria-current="step"] .indicateur-pastille {
+    background-color: var(--couleur-principale);
+    color: var(--couleur-fond);
+}
+
+/* ------- Formulaire ------*/
+.formulaire-etapes {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    width: 90%;
+    margin-bottom: 1rem;
+    padding: clamp(1rem, 5vw, 2rem);
+    background-color: var(--couleur-pilier-clarifier);
+    border-radius: 2rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.formulaire-etapes>p {
+    margin: 0;
+}
+
+.offre-choisie {
+    text-align: center;
+}
+
+
+
+.etape {
+    display: grid;
+    gap: 1rem;
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    border: none;
+}
+
+.etape-titre {
+    padding: 0;
+    margin-bottom: 0.5rem;
+    font-family: var(--police-principale);
+    font-weight: 700;
+    font-size: clamp(1.1rem, 1rem + 1vw, 2rem);
+}
+
+/* Champs --> intitulé + saisie */
+.champ {
+    display: grid;
+    gap: 0.4rem;
+}
+
+.champ input {
+    width: 100%;
+    height: clamp(2.5rem, 2rem + 1vw, 3.5rem);
+    padding-inline: 1rem;
+    border: 2px solid var(--couleur-principale);
+    border-radius: 40px;
+    background-color: #fff;
+    color: var(--couleur-principale);
+    font: inherit;
+}
+
+.lien-secondaire .lien-alternatif {
+    text-align: center;
+}
+
+.mention-donnees {
+    font-size: 0.8rem;
+    text-align: center;
+}
+
+/* Récap */
+.recapitulatif {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: 0.5rem 1rem;
+    margin: 0;
+}
+
+.recapitulatif>dt {
+    font-weight: 700;
+}
+
+.recapitulatif>dd {
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+/* ----- Bouton ----- */
+.boutons-formulaire {
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 0.75rem;
+}
+
+.boutons-formulaire button {
+    width: 100%;
+}
+
+/* Bouton "Retour" */
+.boutons-formulaire .bouton-retour {
+    background-color: transparent;
+    color: var(--couleur-principale);
+    border: 2px solid var(--couleur-principale);
+    box-shadow: none;
+    transition: scale 0.5s ease, background-color 0.35s ease;
+}
+
+.boutons-formulaire .bouton-retour:hover {
+    scale: 1.03;
+}
+
+/* Page confirmation */
+.confirmation {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    width: 90%;
+    margin-block: clamp(1rem, 4vw, 3vw);
+    padding: clamp(1.5rem, 6vw, 3rem);
+    background-color: var(--couleur-pilier-clarifier);
+    border-radius: 2rem;
+    text-align: center;
+}
+
+.confirmation>h1,
+.confirmation>p {
+    margin: 0;
+}
+
+.confirmation a.bouton-navigation:visited {
+    color: var(--couleur-fond);
+}
+
+.confirmation a.bouton-navigation {
+    text-decoration: none;
+}
+
+/* VERSION ORDINATEUR */
+@media (min-width: 769px) {
+
+    .indicateur-etapes,
+    .formulaire-etapes,
+    .confirmation {
+        width: min(90%, 45rem);
+    }
+
+    /* Boutons côte à côte */
+    .boutons-formulaire {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .boutons-formulaire button {
+        width: auto;
+        min-width: 30%;
+    }
+
+    .boutons-formulaire .bouton-suivant,
+    .boutons-formulaire .bouton-valider {
+        margin-left: auto;
+    }
+}

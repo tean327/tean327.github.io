@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Créez votre compte Ce Que Je Porte en 4 étapes : identifiants, informations, paiement et récapitulatif.">
+    <title>Inscription - Ce Que Je Porte</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/pages/formulairesConfirmation.css">
+    <link rel="icon" type="image/webp" href="img/logoTemporaireSansTexte.svg">
+</head>
+
+<body>
+    <!--Conteneur qui permet de maintenir l'entête et la barre de navigation en haut de la page-->
+    <div class="conteneur-principal">
+
+        <!-- Entête : logo et menu de navigation -->
+        <header class="entete-et-navigation">
+            <a href="index.html" class="texte-logo">
+                <img class="logo" src="img/logoTemporaire.png" alt="Logo Ce Que Je Porte">
+            </a>
+
+            <!-- Menu de navigation : liens à gauche, boutons d'action à droite -->
+            <nav class="menu-ferme">
+                <div class="nav-gauche">
+                    <!-- Même name sur les deux <details> : un seul reste ouvert à la fois, sans JavaScript -->
+                    <details class="sous-menu" name="menu-nav">
+                        <summary>Découvrir</summary>
+                        <ul>
+                            <li><a href="application.html">L'application</a></li>
+                            <li><a href="communaute.html">Communauté (Bientôt)</a></li>
+                            <li><a href="devenirMamanAmbassadrice.html">Devenir maman ambassadrice</a></li>
+                            <li><a href="aPropos.html">A propos</a></li>
+                        </ul>
+                    </details>
+                    <details class="sous-menu" name="menu-nav">
+                        <summary>Ressources</summary>
+                        <ul>
+                            <li><a href="">Ressources gratuites</a></li>
+                            <li><a href="boutique.html">Boutique</a></li>
+                            <li><a href="">Blog</a></li>
+                        </ul>
+                    </details>
+                    <a href="contact.html">Contact</a>
+                    <a href="quiz.html">Quiz</a>
+                </div>
+                <div class="nav-droite">
+                    <a href="enCours.html" class="bouton-navigation">Mon espace</a>
+                    <a href="essaiGratuitAbonnements.html" class="bouton-navigation">Téléchargez l'app</a>
+                </div>
+            </nav>
+            <!-- Bouton du menu pour mobile -->
+            <button class="menu-mobile" id="btn-menu-mobile">≡</button>
+        </header>
+
+        <!-- Contenue principal de la page-->
+        <main>
+            <h1 class="titre-page">Inscription</h1>
+            <!-- Indicateur d'étape : JS montre l'étape en cours -->
+            <ol class="indicateur-etapes" aria-label="Progression">
+                <li><span class="indicateur-pastille">Etape 1</span></li>
+                <li><span class="indicateur-pastille">Etape 2</span></li>
+                <li><span class="indicateur-pastille">Etape 3</span></li>
+                <li><span class="indicateur-pastille">Etape 4</span></li>
+            </ol>
+
+            <!-- Formulaire par étapes -->
+            <form class="formulaire-etapes" data-type="inscription" novalidate>
+                <p class="offre-choisie">Offre choisie : <strong data-recapitulatif="offre"></strong></p>
+
+                <!-- Etape 1 : id -->
+                <fieldset class="etape">
+                    <legend class="etape-titre">Vos identifiants</legend>
+                    <label class="champ">
+                        <span>Email</span>
+                        <input type="email" name="email" autocomplete="email" required>
+                    </label>
+                    <label class="champ">
+                        <span>Mot de passe</span>
+                        <input type="password" name="mot-de-passe" autocomplete="new-password" minlength="8" required>
+                    </label>
+                </fieldset>
+                <!-- Etape 2 : infos -->
+                <fieldset class="etape">
+                    <legend class="etape-titre">Vos informations</legend>
+                    <label class="champ">
+                        <span>Nom</span>
+                        <input type="text" name="nom" autocomplete="family-name" required>
+                    </label>
+                    <label class="champ">
+                        <span>Prénom</span>
+                        <input type="text" name="prenom" autocomplete="given-name" required>
+                    </label>
+                    <label class="champ">
+                        <span>Téléphone (facultatif)</span>
+                        <input type="tel" name="telephone" autocomplete="tel">
+                    </label>
+                </fieldset>
+                <!-- Etape 3 : Paiement (Demo, rien n'est enregistré ni envoyé) -->
+                <fieldset class="etape">
+                    <legend class="etape-titre">Paiement</legend>
+                    <label class="champ">
+                        <span>Nom du titulaire de la carte</span>
+                        <input type="text" name="titulaire-carte" autocomplete="cc-name" required>
+                    </label>
+                    <label class="champ">
+                        <span>Numéro de carte</span>
+                        <input type="text" name="numero-carte" inputmode="numeric" autocomplete="cc-number"
+                            pattern="[0-9 ]{13,23}" placeholder="XXXX XXXX XXXX XXXX" required>
+                    </label>
+                    <label class="champ">
+                        <span>Date d'expiration</span>
+                        <input type="text" name="expiration-carte" autocomplete="cc-exp"
+                            pattern="(0[1-9]|1[0-2])/[0-9]{2}" placeholder="MM/AA" required>
+                    </label>
+                    <label class="champ">
+                        <span>Cryptogramme</span>
+                        <input type="text" name="cryptogramme-carte" inputmode="numeric" autocomplete="cc-csc"
+                            pattern="[0-9 ]{3,4}" required>
+                    </label>
+                    <p class="mention-donnees">Paiement de démonstration : aucune donnée bancaire n'est envoyé ni
+                        sauvegardé.</p>
+                </fieldset>
+                <!-- Etape 4 : Récap avec JS -->
+                <fieldset class="etape">
+                    <legend class="etape-titre">Récapitulatif</legend>
+                    <dl class="recapitulatif">
+                        <dt>Offre</dt>
+                        <dd data-recapitulatif="offre"></dd>
+                        <dt>Email</dt>
+                        <dd data-recapitulatif="email"></dd>
+                        <dt>Nom</dt>
+                        <dd data-recapitulatif="nom"></dd>
+                        <dt>Carte</dt>
+                        <dd data-recapitulatif="carte"></dd>
+                    </dl>
+                </fieldset>
+
+                <p class="mention-donnees">Pour traiter votre demande, nous collectons vos données personnelles. <a
+                        href="confidentialite.html">Lire la suite de l'information.</a></p>
+
+                <!-- Boutons : JS ce qui convient pour l'étape -->
+                <p class="boutons-formulaire">
+                    <button type="button" class="bouton-retour">Retour</button>
+                    <button type="button" class="bouton-suivant">Suivant</button>
+                    <button type="submit" class="bouton-valider">Je valide</button>
+                </p>
+
+                <p class="lien-alternatif">Vous avez déjà un compte ? <a href="connexion.html"
+                        data-conserver-offre>Connectez-vous</a></p>
+            </form>
+
+        </main>
+    </div>
+    <!-- Pied de page : liens du site, informations légales et réseaux sociaux -->
+    <footer>
+        <!-- Colonnes de liens -->
+        <div class="footer-colonnes">
+            <div class="footer-marque">
+                <a href="index.html">
+                    <img class="logo" src="img/logoTemporaire.png" alt="Logo Ce Que Je Porte">
+                </a>
+            </div>
+            <div class="colonne">
+                <ul>
+                    <li><a href="application.html">L'application</a></li>
+                    <li><a href="communaute.html">Communauté</a></li>
+                    <li><a href="#">Ressources gratuites</a></li>
+                    <li><a href="devenirMamanAmbassadrice.html">Devenir maman ambassadrice</a></li>
+                </ul>
+            </div>
+            <div class="colonne">
+                <ul>
+                    <li><a href="enCours.html">FAQ</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="aPropos.html">À propos</a></li>
+                </ul>
+            </div>
+            <div class="colonne">
+                <ul>
+                    <li><a href="cgv.html">CGV</a></li>
+                    <li><a href="cookies.html">Cookies</a></li>
+                    <li><a href="confidentialite.html">Confidentialité</a></li>
+                    <li><a href="mentionsLegales.html">Mentions légales</a></li>
+                </ul>
+            </div>
+        </div>
+        <!-- Liens vers les réseaux sociaux -->
+        <div class="footer-reseaux">
+            <p class="footer-reseaux-titre">Rejoignez-nous !</p>
+            <ul class="liste-reseaux">
+                <li>
+                    <a href="#">
+                        <img src="img/icones/youtube.svg" alt="YouTube">
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <img src="img/icones/facebook.svg" alt="Facebook">
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <img src="img/icones/tiktok.svg" alt="TikTok">
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <img src="img/icones/instagram.svg" alt="Instagram">
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <img src="img/icones/x.svg" alt="X">
+                    </a>
+                </li>
+            </ul>
+        </div>
+        <p class="footer-copyright">&copy; 2026 Ce Que Je Porte. Tous droits réservés.</p>
+    </footer>
+
+    <!-- Script de la page -->
+    <script src="js/script.js"></script>
+    <script src="js/etapesFormulaire.js"></script>
+
+</body>
+
+</html>

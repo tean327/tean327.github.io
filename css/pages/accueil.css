@@ -1,0 +1,439 @@
+/*
+ * Fichier : accueil.css
+ * Rôle : définir le style spécifique à la page d'accueil
+ * Organisation : mobile-first, le style de base est celui de la version mobile
+ */
+
+/*----------Décorations section introduction ---------*/
+.blob {
+    position: absolute;
+    z-index: 0;
+    display: none;
+}
+
+.blob-rose {
+    top: -30%;
+    right: -30%;
+    width: 90%;
+    aspect-ratio: 4 / 3;
+    background: var(--couleur-pilier-decharger);
+    border-radius: 60% 40% 55% 45% / 55% 60% 40% 45%;  /* Un cercle déformé */
+}
+
+.blob-lavande {
+    bottom: -50%;
+    right: -25%;
+    width: 100%;
+    aspect-ratio: 5 / 3;
+    background: var(--couleur-secondaire);
+    border-radius: 50% 60% 40% 55% / 60% 45% 55% 40%;  /* Un cercle déformé */
+}
+
+/*-----------------------------------------------------*/
+
+/*---------------Section fonctionnalités---------------*/
+
+.fonctionnalites {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.fonctionnalites li {
+    font-size: 1.2em;
+}
+/*-----------------------------------------------------*/
+
+/*------------------Section bénéfices------------------*/
+.benefices {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    justify-content: center;
+    align-items: center;
+}
+
+.conteneur-cartes-benefices {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+    align-items: stretch;
+}
+
+.carte-benefice {
+    flex: 0 1 40%;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    justify-content: center;
+    align-items: center;
+    border-radius: 40px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    min-width: min(90%, 250px);
+    padding: 1.5rem 2rem;
+}
+
+.carte-benefice>* {
+    text-align: center;
+}
+
+.carte-benefice img {
+    width: 60%;
+}
+/*-----------------------------------------------------*/
+
+/*---------------Section de l'application--------------*/
+.apercu-application {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    gap: 1rem;
+    justify-content: flex-start;
+    align-items: stretch;
+    width: 100%;
+}
+
+/* Les deux captures d'écran */
+.captures-application {
+    flex: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    min-width: 0;
+    order: 2;
+}
+
+.apercu-application img {
+    flex: 0 1 45%;
+    min-width: 0;
+    aspect-ratio: 1/2;
+}
+
+/* Deuxièmme image plus petite */
+.apercu-application img+img {
+    flex: 0 1 40%;
+}
+
+/* Réorganiser les éléments sans modifier le HTML */
+.texte-application {
+    display: contents;
+}
+
+.texte-application h2 {
+    order: 1;
+}
+
+.texte-application p {
+    order: 3;
+}
+
+.texte-application a.bouton-navigation-secondaire {
+    order: 4;
+}
+
+/* Décaler le texte et le bouton à droite */
+.texte-application>p,
+.texte-application>a.bouton-navigation-secondaire {
+    margin-left: 1rem;
+}
+
+
+.apercu-application figure {
+    margin: 0;
+}
+/*-----------------------------------------------------*/
+
+/*--------------Section des quatre piliers-------------*/
+
+/* Titre avec un trait de chaque côté */
+.texte-avec-lignes {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    width: 100%;
+}
+
+.texte-avec-lignes::before,
+.texte-avec-lignes::after {
+    content: "";
+    flex: 1;
+    height: 0px;
+    background: var(--couleur-principale);
+}
+
+
+.quatre-piliers {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+    border-bottom: none;
+}
+
+
+.conteneur-cartes-piliers {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Carte d'un pilier */
+.carte-pivotante {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-inline: 0.5rem;
+    padding-inline: 0.25rem;
+    width: clamp(40vw, calc(40vw + (400px - 100vw) * 0.5), 60vw);
+    aspect-ratio: 1/1.5;
+}
+
+
+
+.carte-pivotante .face-avant>p {
+    font-family: "Nunito";
+    font-weight: 700;
+    font-size: clamp(0.75rem, 0.5rem + 2vw, 2rem);  /* Pour les anciens navigateurs qui ne supportent pas l'unité 'cqw' */
+    font-size: clamp(0.5rem, 12cqw, 2rem);
+    color: var(--couleur-principale);
+}
+
+.carte-pivotante .face-arriere>p {
+    font-family: "Lato";
+    font-weight: 500;
+    font-size: clamp(0.5rem, 0.5rem + 2vw, 1rem);  /* Pour les anciens navigateurs qui ne supportent pas l'unité 'cqw' */
+    font-size: clamp(0.25rem, 8cqw, 2.5rem);
+}
+
+.carte-pivotante .face-arriere>h3 {
+    font-family: "Nunito";
+    font-weight: 700;
+    font-size: clamp(0.75rem, 0.75rem + 2vw, 1.2rem);  /* Pour les anciens navigateurs qui ne supportent pas l'unité 'cqw' */
+    font-size: clamp(0.5rem, 10cqw, 3rem);
+    color: var(--couleur-principale);
+}
+
+.face-avant {
+    container-type: inline-size;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    backface-visibility: hidden;  /* Empêche de voir le contenu de la face avant lorsqu'elle est retournée */
+    transition: transform 1s ease;
+    width: 100%;
+    height: 100%;
+    border-radius: clamp(20px, 20px + 2vw, 40px);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.face-avant>img {
+    margin-block: auto;
+}
+
+
+.face-arriere {
+    container-type: inline-size;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    z-index: 0;
+    top: 0%;
+    left: 0%;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;  /* Masque la face arrière lorsqu'elle est tournée dans le sens opposé à l'utilisateur */
+    transform: rotateY(180deg);  /* Place initialement la face arrière à 180° pour préparer l'effet de retournement */
+    transition: transform 1s ease;
+    text-align: center;
+    height: 100%;
+    border-radius: 40px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.face-arriere>* {
+    margin: 0;
+    padding: 1rem;
+}
+
+/* Animation du survolement des cartes */
+
+.carte-pivotante:hover .face-arriere {
+    transform: rotateY(0deg);
+}
+
+.carte-pivotante:hover .face-avant {
+    transform: rotateY(180deg);
+}
+/*-----------------------------------------------------*/
+
+/*----------Section des ressources gratuites-----------*/
+
+.ressources-gratuites {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: flex-start;
+    align-items: center;
+    padding-inline: clamp(1rem, 0.75rem + 2vw, 2rem);
+}
+
+.texte-ressources {
+    flex: 1 1 20rem;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.illustrations-ressources {
+    margin: 0;
+    flex: 1.5 1 20rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 1rem;
+}
+
+.illustrations-ressources img {
+    width: 100%;
+    aspect-ratio: 4/3;
+}
+
+/* La première image occupe la somme de la hauteur des autres */
+.illustrations-ressources img:first-child {
+    grid-row: span 2;
+    height: 100%;
+    aspect-ratio: auto;
+}
+/*-----------------------------------------------------*/
+
+/*-----------Section de la future communauté-----------*/
+.presentation-communaute {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: clamp(1rem, 0.75rem + 2vw, 2rem);
+}
+
+.titre-et-label-communaute {
+    display: flex;
+    flex-direction: column;
+}
+
+.titre-et-label-communaute>* {
+    margin: 0;
+}
+
+.texte-communaute {
+    flex: 1 1 20rem;
+}
+
+.contenu-communaute {
+    flex: 1 1 0;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.contenu-communaute>figure {
+    flex: 1 1 20rem;
+    min-width: min(100%, 200px);
+    max-width: 100%;
+}
+/*-----------------------------------------------------*/
+
+/*--------Adaptation pour les écrans plus grands-------*/
+
+@media (min-width: 769px) {
+
+    .apercu-application h2,
+    .presentation-communaute h2,
+    .ressources-gratuites h2 {
+        text-align: left;
+    }
+
+    /*------------------Section bénéfices------------------*/
+    .carte-benefice img {
+        width: 40%;
+    }
+    /*-----------------------------------------------------*/
+
+    /*-----------------Section des piliers-----------------*/
+    .carte-pivotante {
+        margin-inline: 0;
+        padding-inline: 0;
+        width: 20vw;
+    }
+
+    /* Ajouter les traits du titre */
+    .texte-avec-lignes::before,
+    .texte-avec-lignes::after {
+        height: 2px;
+    }
+
+    .quatre-piliers {
+        border-bottom: 2px solid var(--couleur-principale);
+        padding-bottom: 40px;
+    }
+    /*-----------------------------------------------------*/
+
+    /*-----------------Section application-----------------*/
+    .apercu-application {
+        display: inline-flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 2rem;
+        justify-content: flex-start;
+        align-items: center;
+    }
+
+
+
+    .texte-application {
+        flex: 1 1 20rem;
+        display: flex;
+        flex-direction: column;
+        flex-wrap: wrap;
+    }
+
+    /* Restaurer l'ordre initial des éléments */
+    .texte-application h2,
+    .texte-application p,
+    .texte-application a.bouton-navigation-secondaire,
+    .captures-application {
+        order: 0;
+    }
+
+    .captures-application {
+        flex: 1 1 20rem;
+    }
+
+    .texte-application>p,
+    .texte-application>a.bouton-navigation-secondaire {
+        margin-left: 0;
+    }
+    /*-----------------------------------------------------*/
+}
+
+
+/*--------------Adaptation des décorations--------------*/
+
+@media (min-width: 872px) {
+    .blob {
+        display: block;
+    }
+}
+/*-----------------------------------------------------*/

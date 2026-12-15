@@ -1,0 +1,780 @@
+/*
+ * Fichier : structure.css
+ * Rôle : définir le style de l'entête, barre de navigation, le pied de la page et 
+ *        tous les éléments communs entre plusieurs pages.
+ * Organisation : mobile-first, le style de base est celui de la version mobile 
+ *   (sauf des règles spécifiques sont dans une media queries)
+ */
+
+
+/*----Barre supérieure des pages (header et navigation)-----*/
+
+/* Reste collé en haut de l'écran quand on défile */
+.entete-et-navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    gap: clamp(1rem, 20vw, 10rem);
+    z-index: 999;
+    width: 100%;
+    top: 0%;
+    left: 0%;
+    height: clamp(4rem, 5vw, 6rem);
+    border-bottom: 1px solid var(--couleur-principale);
+    background-color: var(--couleur-fond);
+    padding-inline: clamp(0.5rem, 2vw, 2rem);
+}
+
+.entete-et-navigation>nav {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    background-color: var(--couleur-principale);
+    position: fixed;
+    top: clamp(4rem, 5vw, 6rem);
+    /* même hauteur que l’en-tête pour que ca épouse parfaitement */
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: auto;
+    height: auto;
+    overflow-y: auto;
+    padding-bottom: 3rem;
+}
+
+.entete-et-navigation>nav.menu-ouvert {
+    transform: none;
+    clip-path: circle(80vmax at 50% 50%);  /* rayon très grand, même hors de la boîte */
+    visibility: visible;
+    pointer-events: auto;
+    transition:
+        clip-path 0.6s cubic-bezier(0.7, 0, 0.3, 1),
+        visibility 0s;
+}
+
+.entete-et-navigation>nav.menu-ferme {
+    clip-path: circle(0 at 50% 50%);
+    visibility: hidden;
+    pointer-events: none;
+    transition:
+        clip-path 0.6s cubic-bezier(0.7, 0, 0.3, 1),
+        visibility 0s linear 0.6s;  /* on cache après la fin de l'animation */
+}
+
+
+.entete-et-navigation>nav>.nav-gauche {
+    width: 100%;
+    flex-direction: column;
+    align-items: start;
+}
+
+.entete-et-navigation>nav>.nav-gauche>* {
+    width: 100%;
+}
+
+.entete-et-navigation>nav .sous-menu>summary,
+.entete-et-navigation>nav>.nav-gauche a {
+    color: var(--couleur-fond);
+    font-size: clamp(0.75rem, 0.75rem + 3vw, 1.5rem);
+    padding: 0.6rem 0.9rem;
+}
+
+.entete-et-navigation>nav .sous-menu>summary:hover,
+.entete-et-navigation>nav>.nav-gauche a:hover {
+    color: var(--couleur-principale);
+}
+
+
+
+.entete-et-navigation>nav>.sous-menu>ul * {
+    font-size: clamp(0.5rem, 0.5rem + 3vw, 2rem);
+    white-space: normal;
+    overflow-wrap: anywhere;  /* Coupe les mots trop longs pour qu'ils ne dépassent pas de l'écran */
+}
+
+
+.entete-et-navigation>nav .sous-menu summary::after {
+    content: "";
+    width: 0.45em;
+    height: 0.45em;
+    border-right: 2px solid currentColor;
+    border-bottom: 2px solid currentColor;
+    transform: rotate(-45deg);
+    transition: transform 0.2s ease;
+}
+
+/* Le summary ouvert passe dans l'entête pour servir de bouton de retour */
+.entete-et-navigation>nav .sous-menu[open] summary {
+    position: fixed;
+    top: calc(clamp(4rem, 5vw, 6rem) / 2);
+    right: 4rem;
+    z-index: 1002;
+    transform: translateY(-50%);
+    color: var(--couleur-principale);
+    font-size: clamp(0.5rem, 0.5rem + 3vw, 1rem);
+}
+
+/* Rotation de la flèche */
+.entete-et-navigation>nav .sous-menu[open] summary::after {
+    transform: rotate(135deg);
+}
+
+.entete-et-navigation>nav .sous-menu[open]>ul {
+    animation: apparition 0.25s ease;
+    position: fixed;
+    top: clamp(4rem, 5vw, 6rem);
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: auto;
+    box-sizing: border-box;
+    overflow-y: auto;
+    border-radius: 0;
+    z-index: 1001;
+    background-color: var(--couleur-principale);
+    padding: clamp(0.25rem, 0.6vw, 0.5rem) clamp(0.4rem, 1vw, 1rem);
+}
+
+/* Modification de direction d'animation (de la gauche vers la droite) */
+@keyframes apparition {
+    from {
+        clip-path: inset(0 100% 0 0);
+    }
+
+    to {
+        clip-path: inset(0 0 0 0);
+    }
+}
+
+/* Style de barre de navigation */
+header nav {
+    flex: 1;
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    align-items: center;
+    color: var(--couleur-principale);
+}
+
+header nav a {
+    white-space: nowrap;
+    text-decoration: none;
+    border-radius: 0.6rem;
+    padding: clamp(0.25rem, 0.6vw, 0.5rem) clamp(0.4rem, 1vw, 1rem);
+    font-size: clamp(0.5rem, 0.5rem + 1vw, 2.5rem);
+}
+header nav a.bouton-navigation{
+    white-space: nowrap;
+}
+
+header nav a:hover {
+    background-color: var(--couleur-pilier-respirer);
+}
+
+
+.nav-droite,
+.nav-gauche {
+    display: flex;
+    align-items: center;
+    gap: clamp(0.25rem, 1vw, 1.5rem);
+    padding: clamp(0.25rem, 0.6vw, 0.5rem) clamp(0.4rem, 1vw, 1rem);
+}
+
+/* Style des sous-menus de la barre de navigation */
+.sous-menu {
+    position: relative;
+    font-size: clamp(0.5rem, 0.4rem + 1vw, 1.1rem);
+}
+
+.sous-menu summary {
+    /* Indique que l'élément est cliquable */
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    color: var(--couleur-principale);
+    border-radius: 0.5rem;
+    padding: clamp(0.25rem, 0.6vw, 0.5rem) clamp(0.4rem, 1vw, 1rem);
+    font-size: clamp(0.5rem, 0.5rem + 1vw, 2.5rem);
+}
+
+/* Masquer le marqueur par défaut de l'élément summary sur les navigateurs WebKit */
+.sous-menu summary::-webkit-details-marker {
+    display: none;
+}
+
+/* Flèche dessinée avec deux bordures tournées à 45° */
+.sous-menu summary::after {
+    content: "";
+    width: 0.45em;
+    height: 0.45em;
+    border-right: 2px solid currentColor;
+    border-bottom: 2px solid currentColor;
+    transform: rotate(45deg) translateY(-2px);
+    transition: transform 0.2s ease;
+}
+
+.sous-menu[open] summary::after {
+    transform: rotate(225deg);
+}
+
+.sous-menu summary:hover,
+.sous-menu a:hover,
+.sous-menu summary:focus-visible,
+.sous-menu a:focus-visible,
+.sous-menu[open] summary {
+    background-color: var(--couleur-pilier-respirer);
+}
+
+.sous-menu a {
+    display: block;
+    padding: 0.6rem 0.9rem;
+    border-radius: 0.6rem;
+}
+
+.sous-menu ul {
+    list-style: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    margin: 0;
+    padding: 0.5rem 1rem;
+    background: var(--couleur-fond);
+    border: 1px solid var(--couleur-principale);
+    z-index: 1000;
+    border-radius: 1rem;
+    box-shadow: 0 4px 16px rgba(30, 42, 89, 0.15);
+
+}
+.sous-menu[open]>ul {
+    animation: apparition 0.25s ease;
+}
+
+@keyframes apparition {
+    from {
+        clip-path: inset(0 0 100% 0);
+    }
+
+    to {
+        clip-path: inset(0 0 0 0);
+    }
+}
+
+/* Dimensions du logo */
+.logo {
+    width: clamp(7.5rem, 6rem + 5vw, 16rem);
+    height: auto;
+}
+
+/* Empêcher la sélection du texte */
+summary,
+a {
+    -webkit-user-select: none;
+    user-select: none;
+}
+/*-----------------------------------------------------*/
+
+/*--------------------Le menu mobile-------------------*/
+
+.menu-mobile {
+    width: auto;
+    display: block;
+    font-size: 2.5rem;
+    cursor: pointer;
+    background-color: transparent;
+    border: none;
+}
+
+.menu-mobile:hover,
+.menu-mobile:focus {
+    background-color: var(--couleur-pilier-respirer);
+}
+/*-----------------------------------------------------*/
+
+/*----------------Mise en page générale----------------*/
+main {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-inline: auto;
+    gap: 1rem;
+}
+/*-----------------------------------------------------*/
+
+/*------------------Section d'accueil------------------*/
+.intro {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 2rem;
+    overflow: hidden;
+}
+
+.intro figure {
+    flex: 1 1 20rem;
+    position: relative;
+    min-width: 0;
+    height: auto;
+}
+
+.intro figure>img {
+    position: relative;
+    width: 100%;
+    min-width: 0;
+    height: auto;
+    z-index: 1;
+}
+
+.texte-principal {
+    display: flex;
+    gap: 1rem;
+    flex-direction: column;
+    align-items: center;
+    flex: 1 1 30rem;
+    min-width: 0;
+}
+.texte-principal > p {
+    max-width: 100%;       
+    overflow-wrap: anywhere;
+    margin: 0;
+}
+
+
+.texte-principal h1 {
+    margin: 0;
+}
+/*-----------------------------------------------------*/
+
+/*-----------------Sections secondaires----------------*/
+
+.decouvrir {
+    gap: 1rem;
+    display: flex;
+    flex-wrap: wrap;
+    text-align: center;
+    justify-content: center;
+    align-items: stretch;
+    padding-inline: 5vw;
+    width: 100%;
+}
+
+
+.decouvrir>* {
+    flex: 1 1 30rem;
+    display: flex;
+    flex-direction: column;
+    border-radius: 40px;
+    border: 5px solid var(--couleur-secondaire);
+    background-color: var(--couleur-fond-secondaire);
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    
+}
+/* Aligner le titre et le texte au centre */
+.decouvrir h2, .decouvrir h3{
+    text-align: center;
+}
+/*-----------------------------------------------------*/
+
+/*------------------Cartes défilentes------------------*/
+.defilement {
+    min-width: 0;
+}
+
+.liste-cartes {
+    min-width: 0;
+    max-width: 100%;
+    padding: 1rem;
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+
+    padding-inline: calc(50% - 30vw); /* Permet de centrer les cartes dans la zone de défilement */
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: 1rem;
+    overscroll-behavior-x: contain;
+    scrollbar-width: none;   /* Masque la barre de défilement */
+}
+
+/* Style des cartes */
+.liste-cartes>li {
+    padding: 1.5rem 1rem;
+    text-align: center;
+    flex: 1 1 15rem;
+    min-width: 15rem;
+    border: 5px solid var(--couleur-pilier-partager);
+    background-color: var(--couleur-fond-secondaire);
+    border-radius: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+    min-width: 60vw;
+    scroll-snap-align: center;  /* La carte la plus proche s'aligne au centre quand on relâche le doigt */
+    scroll-snap-stop: always;
+}
+
+
+/* Masque la barre de défilement sur Chrome et Safari */
+.liste-cartes::-webkit-scrollbar {
+    display: none;
+}
+
+/* Boutons déclenchant l'animation de défilement */
+.boutons-animation-defilement {
+    display: flex;
+    justify-content: space-between;
+    width: 100vw;
+    padding: 2rem;
+}
+
+/* Style des boutons de défilement des cartes */
+.boutons-animation-defilement>button {
+
+    width: 3rem;
+    height: 3rem;
+    padding: 0;
+
+    font-size: 1rem;
+    font-family: Arial, sans-serif;
+    font-weight: 700;
+    line-height: 1;
+    text-align: center;
+
+    display: grid;
+    place-items: center;
+
+}
+
+/* Les flèches des boutons */
+.boutons-animation-defilement svg {
+    width: 1.5rem;
+    height: 1.5rem;
+}
+/*-----------------------------------------------------*/
+
+/*-------------------Pied des pages--------------------*/
+
+footer {
+    font-size: clamp(1rem, 1vw, 3.5rem);
+    background-color: var(--couleur-principale);
+    color: var(--couleur-fond);
+    padding: 3rem clamp(1rem, 4vw, 3rem) 1.5rem;
+    margin-top: 3rem;
+}
+
+/* Organisation des colonnes du pied des pages */
+.footer-colonnes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+    gap: 2rem;
+    justify-content: center;
+}
+
+/* Listes des liens de navigation du pied des pages */
+footer ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+
+/* Style de chaque colonne (taille du texte, alignement des liens en haut) */
+footer .colonne {
+    margin: 0;
+    display: block;
+}
+
+/* Style des liens de navigation */
+footer a {
+    color: var(--couleur-fond);
+    text-decoration: none;
+}
+
+/* Style des liens de navigation en hover et focus */
+footer a:hover,
+footer a:focus {
+    color: var(--couleur-pilier-decharger);
+    text-decoration: underline;
+}
+
+/* Logo et nom de marque */
+.footer-marque a {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-weight: 700;
+}
+
+/* Texte de copyright */
+.footer-copyright {
+    margin: 2rem;
+    text-align: center;
+    font-size: clamp(0.75rem, 0.5rem + 1vw, 2.5rem);
+}
+
+/* Conteneur des icones de réseaux sociaux */
+.footer-reseaux {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1rem 1.5rem;
+    margin: 2rem auto 0;
+    padding-block: 1.5rem;
+    border-top: 1px solid rgba(255, 247, 240, 0.3);
+    border-bottom: 1px solid rgba(255, 247, 240, 0.3);
+}
+
+.footer-reseaux p {
+    margin: 0;
+}
+
+/* Titre de partie réseaux sociaux */
+.footer-reseaux-titre {
+    font-size: clamp(1.25rem, 1rem + 1vw, 4rem);
+    font-weight: 700;
+}
+
+/* Liste des réseaux sociaux */
+.liste-reseaux {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    margin-left: auto;
+}
+
+/* Icones de réseaux sociaux */
+.liste-reseaux img {
+    width: clamp(1.75rem, 1rem + 1vw, 3rem);
+    aspect-ratio: 1/1;
+}
+
+/* Icones de réseaux sociaux en hover et focus*/
+.liste-reseaux a:hover img,
+.liste-reseaux a:focus img {
+    opacity: 0.7;
+}
+/*-----------------------------------------------------*/
+
+/*------------------Pages de confirmation--------------*/
+.confirmation{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+/*------------------------------------------------------*/
+
+/*----------------Adaptation aux écrans----------------*/
+
+/*Style que pour le mobile*/
+@media (max-width: 768px) {
+
+    .entete-et-navigation>nav>.nav-droite {
+        flex-direction: column;
+        gap: 1rem;
+        text-align: center;
+    }
+
+    .entete-et-navigation>nav>.nav-droite>* {
+        color: var(--couleur-principale);
+        font-size: clamp(1rem, 0.75rem + 3vw, 1.5rem);
+        background-color: var(--couleur-pilier-respirer);
+    }
+
+    .nav-droite a.bouton-navigation:hover {
+        background-color: var(--couleur-fond);
+    }
+}
+
+/*Version ordinateur (au dessus de 768px)*/
+@media (min-width: 769px) {
+    
+    /*----------------Introduction des pages---------------*/
+    .intro h1, .intro h2, .intro h3{
+        text-align: left;
+    } 
+    .intro{
+        gap: 2rem;
+    }
+
+    .intro>.texte-principal{
+        align-items: start;
+    }
+    /*-----------------------------------------------------*/
+
+    /*------------------Cartes défilentes------------------*/
+    .liste-cartes>li {
+        min-width: 15rem;
+    }
+
+    .liste-cartes {
+        padding-inline: 1rem;
+        overflow-x: visible;
+        scroll-snap-type: none;
+        scroll-padding-inline: auto;
+        overscroll-behavior-x: auto;
+        scrollbar-width: auto;
+    }
+
+    .liste-cartes>li>h3{
+        text-align: center;
+    }
+
+    .liste-cartes::-webkit-scrollbar {
+        display: initial;
+    }
+
+    .boutons-animation-defilement {
+        display: none;
+    }
+    /*-----------------------------------------------------*/
+
+    /*-----------------Menu et navigation------------------*/
+    .menu-mobile {
+        display: none;
+    }
+
+    .entete-et-navigation {
+        gap: clamp(0.25rem, 1vw, 1.5rem);
+    }
+
+    .entete-et-navigation>nav {
+        position: static;
+        flex-direction: row;
+        background-color: transparent;
+        top: auto;
+        left: auto;
+        right: auto;
+        bottom: auto;
+        width: auto;
+        height: auto;
+        overflow-y: visible;
+        padding-bottom: 0;
+    }
+
+    .entete-et-navigation>nav.menu-ouvert,
+    .entete-et-navigation>nav.menu-ferme {
+        transform: none;
+        clip-path: none;
+        visibility: visible;
+        pointer-events: auto;
+        transition: none;
+    }
+
+    .entete-et-navigation>nav>.nav-droite {
+        flex-direction: row;
+        gap: clamp(0.25rem, 1vw, 1.5rem);
+        text-align: start;
+    }
+
+    .entete-et-navigation>nav>.nav-droite>:not(.bouton-navigation) {
+        color: var(--couleur-principale);
+        background-color: transparent;
+        font-size: inherit;
+    }
+
+    .entete-et-navigation>nav>.nav-droite>.sous-menu {
+        font-size: clamp(0.5rem, 0.4rem + 1vw, 1.1rem);
+    }
+
+    .entete-et-navigation>nav>.nav-gauche {
+        width: auto;
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .entete-et-navigation>nav>.nav-gauche>* {
+        width: auto;
+    }
+
+    .entete-et-navigation>nav .sous-menu>summary {
+        color: var(--couleur-principale);
+        font-size: clamp(0.5rem, 0.5rem + 1vw, 2.5rem);
+        padding: clamp(0.25rem, 0.6vw, 0.5rem) clamp(0.4rem, 1vw, 1rem);
+    }
+
+    .entete-et-navigation>nav>.nav-gauche a {
+        color: var(--couleur-principale);
+        font-size: clamp(0.5rem, 0.5rem + 1vw, 2.5rem);
+        padding: clamp(0.25rem, 0.6vw, 0.5rem) clamp(0.4rem, 1vw, 1rem);
+    }
+
+    .entete-et-navigation>nav.nav-gauche>.sous-menu>summary:hover,
+    .entete-et-navigation>nav>.nav-gauche a:hover {
+        color: var(--couleur-principale);
+    }
+
+    .entete-et-navigation>nav>.sous-menu>ul * {
+        font-size: inherit;
+        white-space: normal;
+        overflow-wrap: normal;
+    }
+
+    .entete-et-navigation>nav>.sous-menu>ul a {
+        font-size: inherit;
+        white-space: nowrap;
+    }
+
+    .entete-et-navigation>nav.nav-gauche a:hover,
+    .entete-et-navigation>nav .sous-menu>summary:hover {
+        background-color: var(--couleur-pilier-respirer);
+    }
+
+    .entete-et-navigation>nav .sous-menu summary::after {
+        transform: rotate(45deg) translateY(-2px);
+    }
+
+    .entete-et-navigation>nav .sous-menu[open] summary {
+        position: static;
+        top: auto;
+        right: auto;
+        z-index: auto;
+        transform: none;
+        color: var(--couleur-principale);
+        font-size: clamp(0.5rem, 0.5rem + 1vw, 2.5rem);
+    }
+
+    .entete-et-navigation>nav .sous-menu[open] summary::after {
+        transform: rotate(225deg);
+    }
+
+    .entete-et-navigation>nav .sous-menu[open]>ul {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: auto;
+        bottom: auto;
+        width: auto;
+        box-sizing: content-box;
+        overflow-y: visible;
+        border-radius: 1rem;
+        z-index: 1000;
+        background: var(--couleur-fond);
+        padding: 0.5rem 1rem;
+    }
+
+
+    /* L'animation verticale d'origine est conservée sur ordinateur. */
+
+    @keyframes apparition {
+        from {
+            clip-path: inset(0 0 100% 0);
+        }
+
+        to {
+            clip-path: inset(0 0 0 0);
+        }
+    }
+    /*-----------------------------------------------------*/
+}
+/*-----------------------------------------------------*/

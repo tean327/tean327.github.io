@@ -1,0 +1,21 @@
+[
+  { "titre": "Article 1",  "lien": "articles/articleExemple.html",  "image": "img/Placeholder.webp", "theme": "" },
+  { "titre": "Article 2",  "lien": "",  "image": "", "theme": "" },
+  { "titre": "Article 3",  "lien": "",  "image": "", "theme": "" },
+  { "titre": "Article 4",  "lien": "",  "image": "", "theme": "" },
+  { "titre": "Article 5",  "lien": "",  "image": "", "theme": "" },
+  { "titre": "Article 6",  "lien": "",  "image": "", "theme": "" },
+  { "titre": "Article 7",  "lien": "",  "image": "", "theme": "" },
+  { "titre": "Article 8",  "lien": "",  "image": "", "theme": "" },
+  { "titre": "Article 9",  "lien": "",  "image": "", "theme": "" },
+  { "titre": "Article 10", "lien": "", "image": "", "theme": "" },
+  { "titre": "Article 11", "lien": "", "image": "", "theme": "" },
+  { "titre": "Article 12", "lien": "", "image": "", "theme": "" },
+  { "titre": "Article 13", "lien": "", "image": "", "theme": "" },
+  { "titre": "Article 14", "lien": "", "image": "", "theme": "" },
+  { "titre": "Article 15", "lien": "", "image": "", "theme": "" },
+  { "titre": "Article 16", "lien": "", "image": "", "theme": "" },
+  { "titre": "Article 17", "lien": "", "image": "", "theme": "" },
+  { "titre": "Article 18", "lien": "", "image": "", "theme": "" },
+  { "titre": "Article 19", "lien": "", "image": "", "theme": "" }
+]

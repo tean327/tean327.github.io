@@ -1,0 +1,15 @@
+/*
+ * Fichier : pagesLegales.css
+ * Rôle : définir le style spécifique aux pages légales
+ * Organisation : mobile-first, le style de base est celui de la version mobile
+ */
+
+/*------------------Texte de la page-------------------*/
+.texte-legal{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+/*-----------------------------------------------------*/

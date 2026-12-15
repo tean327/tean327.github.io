@@ -1,0 +1,12 @@
+/*
+ * Fichier : main.css
+ * Rôle : Feuille de style commune à toutes les pages. Importe les fichiers
+ *        de base (variables, polices, bases, structure, composants).
+ */
+
+
+@import url("polices.css");
+@import url("structure.css");
+@import url("variables.css");
+@import url("composants.css");
+@import url("bases.css");

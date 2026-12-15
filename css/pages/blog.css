@@ -1,0 +1,76 @@
+/*
+ * Fichier : blog.css
+ * Rôle : Mise en page de la page Blog
+ *        (recherche, cartes d'articles, pagination, zone d'essai gratuit)
+ * Organisation : mobile-first, le style de base est celui de la version mobile
+ */
+
+/*-----------------Recherche et filtre-----------------*/
+.blog-filtres {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.blog-champ {
+  padding: 0.8rem 1.2rem;
+  border: 0.125rem solid var(--couleur-principale);
+  border-radius: 2rem;
+  background-color: var(--couleur-fond);
+  color: var(--couleur-principale);
+  font-size: 1rem;
+  max-width: 90%;
+}
+
+#champ-recherche {
+  width: 20rem;
+  
+}
+/*-----------------------------------------------------*/
+
+/*-----------------------Articles----------------------*/
+.blog-grille {
+  display: flex;
+  gap: 2rem;
+  padding: 2rem;
+  flex-wrap: wrap;
+  align-items: stretch;
+  justify-content: center;
+}
+
+.blog-aucun-resultat {
+  text-align: center;
+}
+.carte-article{
+  flex: 0 1 20rem;
+}
+/*-----------------------------------------------------*/
+
+/*-------------------Carte d'article-------------------*/
+.blog-carte-lien {
+  display: block;
+  padding: 1rem;
+  border: 0.2rem solid var(--couleur-secondaire);
+  border-radius: 1.5rem;
+  background-color: var(--couleur-fond);
+  text-align: center;
+  text-decoration: none;
+  height: 100%;
+}
+
+.blog-carte-lien:hover {
+  background-color: var(--couleur-pilier-clarifier);
+}
+
+/* Zone de l'image */
+.blog-carte-image>img {
+  border-radius: 40px;
+}
+
+.blog-carte-titre {
+  margin-top: 1rem;
+  font-size: 1.2rem;
+}
+/*-----------------------------------------------------*/

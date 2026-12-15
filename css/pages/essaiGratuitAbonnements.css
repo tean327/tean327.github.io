@@ -1,0 +1,144 @@
+
+/*
+ * Fichier : essaiGratuitAbonnements.css
+ * Rôle : styles page "Essai gratuit et abonnements".
+ * Organisation : mobile-first, le style de base est celui de la version mobile
+ */
+
+
+/* ------- Titre principal ------- */
+.titre-page {
+    text-align: center;
+    margin-block: clamp(1rem, 3vw, 3rem);
+}
+
+/* ------ Grille des offres : 3 cartes côte à côte ------- */
+.liste-offres {
+    list-style: none;
+    margin: 0;
+    padding: 0 3% 2rem;
+    width: 100%;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: center;
+    column-gap: 0;
+    row-gap: 0;
+}
+
+/* Chaque li  a 8 lignes de la grille */
+.liste-offres > li {
+    display: grid;
+    grid-row: span 8;
+    grid-template-rows: subgrid;
+    width: clamp(14rem, 62%, 100%);
+    margin-bottom: clamp(1.5rem, 6vw, 3rem);
+}
+
+/* ------ Carte d'une offre ----- */
+.carte-offre {
+    display: grid;
+    grid-row: 1/-1;
+    grid-template-rows: subgrid;
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: start;
+    text-align: left;
+    row-gap: 0.75rem;
+    padding: 1rem;
+    background-color: var(--couleur-pilier-clarifier);
+    border-radius: 1.5rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    overflow-wrap: anywhere;
+}
+
+/* Icône de l'offre (en haut à gauche) */
+.carte-offre-icone {
+    width: clamp(2.5rem, 4vw, 5rem);
+    height: auto;
+}
+
+/* Nom de l'offre */
+.carte-offre > h2 {
+    margin: 0;
+    text-align: left;
+    font-size: clamp(1.25rem, 1rem + 1vw, 2.5rem);
+}
+
+/* Prix : mis en avant */
+.carte-offre-prix {
+    margin: 0;
+    font-family: var(--police-principale);
+    font-weight: 700;
+    font-size: clamp(1.5rem, 1rem + 1.5vw, 3rem);
+}
+
+/* Période ("Par mois", "Essai gratuit de 30 jours", "par an") */
+.carte-offre-periode {
+    margin: 0;
+}
+
+/* La description prend la place restante et est légèrement plus petite */
+.carte-offre-description {
+    margin: 0;
+    font-size: 0.9em;
+}
+
+/* Bouton de la carte : pleine largeur de la carte */
+.carte-offre a.bouton-navigation {
+    width: 100%;
+    text-align: center;
+    text-decoration: none;
+    margin-top: 0.5rem;
+}
+
+/* Le bouton garde son texte crème même une fois le lien visité */
+.carte-offre a.bouton-navigation {
+    color: var(--couleur-fond);
+}
+
+/* Trait de séparation sous le bouton : toute la largeur intérieure de la carte */
+.carte-offre-separateur {
+    width: 100%;
+    margin: 0.75rem 0 0.25rem;
+    border: none;
+    border-top: 2px solid var(--couleur-principale);
+}
+
+/* Zone de détails sous le trait : un peu plus centrée */
+.carte-offre-details {
+    justify-self: center;
+    width: 88%;
+    margin: 0;
+    padding: 1rem;
+    list-style: none;
+    background-color: var(--couleur-fond);
+    border-radius: 1rem;
+    overflow-wrap: anywhere;
+    font-size: 0.9em;
+}
+
+.carte-offre-details > li + li {
+    margin-top: 0.5rem;
+}
+
+
+/*------ VERSION ORDINATEUR ----- */
+@media (min-width: 769px) {
+
+    /* ------ Grille des offres : 3 cartes côte à côte ------- */
+    .liste-offres {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        justify-items: stretch;
+        column-gap: clamp(1rem, 3vw, 4rem);
+    }
+
+    /* Chaque li  a 8 lignes de la grille */
+    .liste-offres > li {
+        width: auto;
+        margin-bottom: 0;
+    }
+
+    /* ------ Carte d'une offre ----- */
+    .carte-offre {
+        padding: clamp(1rem, 2.5vw, 3rem);
+    }
+}

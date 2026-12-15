@@ -1,0 +1,260 @@
+/* Fichier : aPropos.css
+ * Rôle : Styles propre à la page "A propos"
+ * Organisation : mobile-first, le style de base est celui de la version mobile.
+ */
+
+
+/* ------ Titre principal ------- */
+.titre-page {
+    text-align: center;
+    margin-block: clamp(1rem, 3vw, 2.5rem);
+}
+
+/* ------ Mise en page commune aux trois sections ------- */
+.section-histoire,
+.section-mission,
+.section-valeurs {
+    display: grid;                         /* Grille : 1 colonne sur mobile */
+    gap: 1rem;
+    width: 100%;   /* Toute la largeur sur l'écran */
+    padding-inline: 3%;
+    margin-bottom: clamp(1.5rem, 4vw, 3rem);
+}
+
+/* ------ Titre h2 ------- */
+.section-histoire > h2,
+.section-mission > h2,
+.section-valeurs > h2 {
+    grid-column: 1 / -1;
+    margin: 0;
+}
+
+.section-valeurs > h2 {
+    text-align: center;
+}
+
+/* ------ Encadré de texte ------- */
+.encadre-texte {
+    background-color: var(--couleur-pilier-clarifier);
+    border-radius: 1.5rem;
+    padding: clamp(1rem, 3vw, 2.5rem);
+    overflow-wrap: break-word; 
+}
+
+
+.intro > .texte-principal {
+    min-width: 65%;
+}
+
+.encadre-texte > p {
+    margin-block: 0 1rem;
+    font-family: var(--police-principale);
+}
+
+/* Pas de marge après le dernier paragraphe */
+.encadre-texte > p:last-child {
+    margin-bottom: 0;
+}
+
+.section-mission .encadre-texte {
+    min-height: clamp(9rem, 14vw, 16rem);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* ------ Images ------- */
+.illustration {
+    margin: 0;
+}
+
+/* L'image s'adapte à son conteneur | memes forme pour toute | recadre sans déformer */
+.illustration > img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 1.5rem;
+}
+
+/* -------- Frise d'images de "Notre histoire" : image vertical relié par pointillés */
+.frise-images {
+    position: relative;
+    isolation: isolate;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-self: stretch;
+    gap: clamp(1.5rem, 4vw, 3rem);
+    flex: 1 1 20rem;
+    min-width: 0;
+    margin: 0 auto;
+    max-width: 20rem;
+    padding: 0;
+}
+
+/* Traits pointillés (passe derrière l'image -> on les voit que passer entre elles */
+.frise-images::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    z-index: -1;
+    border-left: 0.22rem dashed var(--couleur-principale);
+    transform: translateX(-50%);
+}
+
+
+/* ------ Valeurs ------- */
+.liste-valeurs {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    gap: clamp(1.5rem, 4vw, 3rem);
+}
+
+
+.valeur {
+    /* Diamètre du cercle : toute la taille des valeurs en découle (cercle, texte, image) */
+    --diametre: clamp(9rem, 40vw, 16rem);
+    display: grid;
+    gap: 1rem;
+    align-items: center;
+}
+
+/* Image d'une valeur : même hauteur que le cercle, un peu plus large ( 1.35 x le diamètre) */
+.valeur > .illustration {
+    width: calc(var(--diametre) * 1.35);
+    justify-self: center;
+}
+
+.valeur-texte {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 1rem;
+}
+
+.valeur-texte > p {
+    margin: 0;
+}
+
+/* Pastille ronde contenant le nom de la valeur */
+.valeur-pastille {
+    display: grid;
+    place-items: center; 
+    width: var(--diametre);                        /* Centre le texte dans le cercle */
+    font-size: calc(var(--diametre) / 9);           /* texte = 1/9 du cercle : ne déborde plus. */
+    aspect-ratio: 1 / 1;                         /* hauteur = largeur : cercle bien dimensionné */
+    overflow-wrap: anywhere;
+    border-radius: 50%;
+    margin: 0;
+    text-align: center;
+}
+
+/* --------- Mise en page des textes des encadré notre histoire et notre mission ---------*/
+
+/* Séparer les 4 grands passages notre histoire */
+.intro .passage-histoire {
+    margin-bottom: 1.5rem;
+}
+
+/* Ressérer les paragraphes */
+.intro .passage-histoire > p {
+    margin: 0 0 0 0.5rem;
+    line-height: 1.6;
+}
+
+.intro .passage-histoire > p:last-child {
+    margin-bottom: 0;
+}
+
+.intro .passage-histoire:last-child {
+    margin-bottom: 0;
+}
+
+/* Notre mission */
+/*Emplacement sous le texte d'intro */
+.intro .introduction-mission {
+    margin: 0 0 2rem;
+    line-height: 1.6;
+}
+
+/* Espace entre les 4 piliers */
+.intro .pilier-mission {
+    margin-bottom: 1.2rem;
+}
+
+/* def du pilier proche du nom */
+.intro .pilier-mission > h3 {
+    margin: 0 0 0 0.2rem;
+}
+
+
+/* definitions */
+.intro .pilier-mission > p {
+    margin: 0;
+    line-height: 1.5;
+}
+
+/* Sépare conclusion des piliers */
+.intro .conclusion-mission {
+    margin-top: 1.8rem;
+}
+
+.intro .conclusion-mission > p {
+    margin: 0 0 0 0.6rem;
+    line-height: 1.6;
+}
+
+/* Supprimer la marger de fin */
+.intro .conclusion-mission > p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* ------ Version ordinateur (au dessus de 768px) ------- */
+@media (min-width: 769px) {
+    /* Histoire : texte à gauche et image à droite (2 colonnes égales) */
+    .section-histoire {
+        grid-template-columns: 2fr 1fr;
+        align-items: stretch;
+    }
+
+
+    /* L'image prend la meme hauteur de l'encadré */
+
+    .section-histoire > .illustration {
+        position: relative;
+    }
+
+    .frise-images {
+        max-width: none;
+        margin: 0;
+    }
+
+
+   /* Mission : un seul grand encadré sur toute la largeur */
+   .section-mission .encadre-texte {
+    padding-block: clamp(1.5rem, 4vw, 3rem);
+   }
+
+   
+   /* Chaque valeur : texte et image côte à côte */
+   .valeur {
+    --diametre: clamp(10rem, 24vw, 32rem);
+    grid-template-columns: 1fr 1fr;
+    gap: clamp(1rem, 5vw, 5rem);
+   }
+
+   /* Une valeur sur deux : on place l'image à gauche (ça alterne) */
+   .valeur:nth-child(even) > .illustration {
+    order: -1;
+   }
+   
+}

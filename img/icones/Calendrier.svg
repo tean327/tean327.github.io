@@ -1,0 +1,15 @@
+<svg width="564" height="570" viewBox="0 0 564 570" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="96" y="301" width="81" height="81" rx="21" fill="#1E2A59"/>
+<rect x="96" y="401" width="81" height="81" rx="21" fill="#1E2A59"/>
+<rect x="196" y="201" width="81" height="81" rx="21" fill="#1E2A59"/>
+<rect x="196" y="301" width="81" height="81" rx="21" fill="#1E2A59"/>
+<rect x="196" y="401" width="81" height="81" rx="21" fill="#1E2A59"/>
+<rect x="296" y="201" width="81" height="81" rx="21" fill="#1E2A59"/>
+<rect x="296" y="301" width="81" height="81" rx="21" fill="#1E2A59"/>
+<rect x="296" y="401" width="81" height="81" rx="21" fill="#1E2A59"/>
+<rect x="396" y="201" width="81" height="81" rx="21" fill="#1E2A59"/>
+<rect x="396" y="301" width="81" height="81" rx="21" fill="#1E2A59"/>
+<path d="M136 99C136 115.569 149.431 129 166 129C182.569 129 196 115.569 196 99V59H368V99C368 115.569 381.431 129 398 129C414.569 129 428 115.569 428 99V59H495C533.108 59 564 89.8924 564 128V501C564 539.108 533.108 570 495 570H69C30.8924 570 1.78e-06 539.108 0 501V128C5.89575e-06 89.8924 30.8924 59 69 59H136V99ZM132 153C93.8924 153 63 183.892 63 222V464C63 502.108 93.8924 533 132 533H429C467.108 533 498 502.108 498 464V222C498 183.892 467.108 153 429 153H132Z" fill="#1E2A59"/>
+<rect x="379" width="38" height="117" rx="19" fill="white"/>
+<rect x="147" width="38" height="117" rx="19" fill="white"/>
+</svg>

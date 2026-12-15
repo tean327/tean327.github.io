@@ -1,0 +1,27 @@
+/*
+ * Fichier : pagination.css
+ * Rôle : Gérer la mise en forme de la pagination des contenus des pages
+ */
+
+/*------------Navigation de la pagination-------------*/
+.nav-pages-pagination{
+  display: flex;
+  gap: 0.25rem;
+  align-items: center;
+  justify-content: center;
+}
+
+.nav-pages-pagination>.btn-page-actuelle {
+  color: var(--couleur-principale);
+  background-color:var(--couleur-fond-secondaire);
+  scale: 1.2;
+}
+
+.nav-pages-pagination>button {
+  transition: ease-in-out all 0.2s;
+}
+
+.nav-pages-pagination>button:active {
+  transform: scale(0.9);
+}
+/*-----------------------------------------------------*/

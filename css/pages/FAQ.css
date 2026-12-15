@@ -1,0 +1,30 @@
+.all {
+    display: grid;
+    justify-content: start;
+    width: 75%;
+    min-width: 200px;
+    margin: 20px;
+
+}
+
+.corps {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 2rem;
+}
+
+.aide {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 30rem;
+    min-width: 0;
+}
+
+.element {
+    margin-left: 1em;
+    border: 1px solid black;
+}

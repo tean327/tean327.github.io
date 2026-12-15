@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="">
+    <title>Ce Que Je Porte: application</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/pages/application.css">
+    <link rel="icon" type="image/webp" href="img/logoTemporaireSansTexte.svg">
+</head>
+
+<body>
+    <!--Conteneur qui permet de maintenir l'entête et la barre de navigation en haut de la page-->
+    <div class="conteneur-principal">
+        <!-- Entête : logo et menu de navigation -->
+        <header class="entete-et-navigation">
+            <a href="index.html" class="texte-logo">
+                <img class="logo" src="img/logoTemporaire.png" alt="Logo Ce Que Je Porte">
+            </a>
+            <!-- Menu de navigation : liens à gauche, boutons d'action à droite -->
+            <nav class="menu-ferme">
+                <div class="nav-gauche">
+                    <!-- Même name sur les deux <details> : un seul reste ouvert à la fois, sans JavaScript -->
+                    <details class="sous-menu" name="menu-nav">
+                        <summary>Découvrir</summary>
+                        <ul>
+                            <li><a href="application.html">L'application</a></li>
+                            <li><a href="communaute.html">Communauté (Bientôt)</a></li>
+                            <li><a href="devenirMamanAmbassadrice.html">Devenir maman ambassadrice</a></li>
+                            <li><a href="aPropos.html">À propos</a></li>
+                        </ul>
+                    </details>
+                    <details class="sous-menu" name="menu-nav">
+                        <summary>Ressources</summary>
+                        <ul>
+                            <li><a href="">Ressources gratuites</a></li>
+                            <li><a href="boutique.html">Boutique</a></li>
+                            <li><a href="">Blog</a></li>
+                        </ul>
+                    </details>
+                    <a href="contact.html">Contact</a>
+                    <a href="quiz.html">Quiz</a>
+                </div>
+                <div class="nav-droite">
+                    <a href="enCours.html" class="bouton-navigation">Mon espace</a>
+                    <a href="essaiGratuitAbonnements.html" class="bouton-navigation">Téléchargez l'app</a>
+                </div>
+            </nav>
+
+            <!-- Menu pour mobile -->
+            <button class="menu-mobile" id="btn-menu-mobile">≡</button>
+        </header>
+
+        <main>
+            <!-- Bloc d'introduction : seul <h1> de la page -->
+            <section class="intro texte-image">
+
+                <div class="texte-principal">
+                    <h1>
+                        Téléchargez
+                        Ce Que Je Porte
+                    </h1>
+                    <p>
+                        Déposez vos préoccupations, identifiez vos
+                        priorités et partagez vos responsabilités.
+                    </p>
+                    <a class="bouton-navigation">Téléchargez l'application</a>
+                </div>
+                <!-- Les deux images a droites du texte principal de la page d'application -->
+                <figure class="images">
+                    <!-- Pour l'instant src sont les memes mais a changer -->
+                    <img class="image-gauche img-ombre" src="img/application/capture1-portrait.webp" alt="">
+                    <img class="image-droite img-ombre" src="img/application/capture7-portrait.webp" alt="">
+                </figure>
+
+            </section>
+            <!-- Les quatre piliers de l'application, dans le même ordre que sur la page d'accueil.
+                 Les liens de la barre mènent aux sections par leur id -->
+            <section class="piliers">
+                <nav class="nav-piliers">
+                    <a href="#id-decharger">Décharger</a>
+                    <a href="#id-clarifier">Clarifier</a>
+                    <a href="#id-partager">Partager</a>
+                    <a href="#id-respirer">Respirer</a>
+                </nav>
+
+                <!-- Chaque pilier a la même structure : fond à sa couleur, bloc de texte + image
+                     puis trois cartes de fonctionnalités et un bouton de navigation vers la page d'essai gratuit -->
+
+                <section class="section-piliers" id="id-decharger">
+                    <!-- Fonctionnalités du pilier décharger -->
+                    <div class="texte-image decharger-transparent">
+                        <div class="texte-principal">
+                            <h2>
+                                Libérez votre esprit
+                            </h2>
+                            <p>
+                                Prenez juste quelques secondes pour noter tout ce
+                                qui traverse votre esprit :
+                            </p>
+                            <p>
+                                un rendez-vous chez le médecin, une idée à ne pas
+                                oublier ou une tâche pour la maison.
+                            </p>
+
+                            <p>
+                                Vous n'avez plus besoin de tout retenir dans votre tête ni d'avoir peur d'oublier
+                                quelque
+                                chose d'important.
+                            </p>
+                        </div>
+                        <figure class="images">
+                            <img class="image-droite-texte img-ombre" src="img/application/espritLibre.webp" alt="">
+                        </figure>
+                    </div>
+
+                    <!-- Fonctionnalités du pilier décharger -->
+                    <div class="description-piliers">
+                        <div class="element-description">
+                            <img class="image-element-description" src="img/icones/taches.svg" alt="">
+                            <h3>
+                                Notez en un instant
+                            </h3>
+                            <p>
+                                Une idée, un rappel : quelques
+                                mots suffisent.
+                            </p>
+                        </div>
+
+                        <div class="element-description">
+                            <img class="image-element-description" src="img/icones/micro-bleu.svg" alt="">
+                            <h3>
+                                Dictez à la voix
+                            </h3>
+                            <p>
+                                Parlez, l’application écrit
+                                pour vous.
+                            </p>
+                        </div>
+
+                        <div class="element-description">
+                            <img class="image-element-description" src="img/icones/telephone_mes_taches.svg" alt="">
+                            <h3>
+                                Tout au même endroit
+                            </h3>
+                            <p>
+                                Tout ce que vous avez noté
+                                dans un seul espace.
+                            </p>
+                        </div>
+
+                    </div>
+                    <a class="bouton-navigation">Vider ma tête</a>
+
+                </section>
+
+                <section class="section-piliers" id="id-clarifier">
+                    <!-- Présentation du pilier clarifier-->
+                    <div class="texte-image clarifier-transparent">
+                        <div class="texte-principal">
+                            <h2>
+                                Organisez et identifiez vos priorités
+                            </h2>
+                            <p>
+                                Quand tout se mélange, il est difficile de savoir par
+                                où commencer.
+                            </p>
+
+                            <p>
+                                Ce Que Je Porte met de l’ordre dans votre
+                                quotidien pour que vous puissiez avancer plus
+                                facilement.
+                            </p>
+                        </div>
+                        <div class="images">
+                            <img class="image-droite-texte img-ombre" src="img/application/organiser.webp" alt="">
+                        </div>
+                    </div>
+
+                    <!-- Fonctionnalités du pilier clarifier-->
+                    <div class="description-piliers">
+                        <div class="element-description">
+                            <img class="image-element-description" src="img/icones/filtres.svg" alt="">
+                            <h3>
+                                Filtres par catégorie
+                            </h3>
+                            <p>
+                                Affichez toutes vos tâches, ou
+                                filtrez directement vos
+                                urgences et vos tâches
+                                déléguées.
+                            </p>
+                        </div>
+
+                        <div class="element-description">
+                            <img class="image-element-description" src="img/icones/horloge.svg" alt="">
+                            <h3>
+                                Dates d'échéance
+                            </h3>
+                            <p>
+                                Structurez votre quotidien
+                                en découpant vos
+                                obligations dans le temps,
+                                à votre propre rythme.
+                            </p>
+                        </div>
+
+                        <div class="element-description">
+                            <img class="image-element-description" src="img/icones/sirene.svg" alt="">
+                            <h3>
+                                Urgences
+                            </h3>
+                            <p>
+                                Identifiez vos priorités
+                                afin de mieux vous organiser
+                            </p>
+                        </div>
+                    </div>
+                    <a class="bouton-navigation">Trier mes tâches</a>
+
+                </section>
+
+                <section class="section-piliers" id="id-partager">
+                    <!-- Présentation du pilier partager -->
+                    <div class="texte-image partager-transparent">
+                        <div class="texte-principal">
+                            <h2>
+                                Ne portez plus tout seul
+                            </h2>
+                            <p>
+                                La charge mentale pèse moins lourd quand on la
+                                partage.
+                            </p>
+
+                            <p>
+                                Déléguez avec vos proches et laissez chacun
+                                prendre sa part, pour que tout ne repose plus sur
+                                vous.
+                            </p>
+                        </div>
+                        <div class="images">
+                            <img class="image-droite-texte img-ombre" src="img/application/social.webp" alt="">
+                        </div>
+                    </div>
+                    <!-- Fonctionnalités du pilier partager-->
+                    <div class="description-piliers">
+                        <div class="element-description">
+                            <img class="image-element-description" src="img/icones/Calendrier.svg" alt="">
+                            <h3>
+                                Calendrier partagé
+                            </h3>
+                            <p>
+                                Toute la famille voit le même
+                                calendrier et ses évévemets.
+                            </p>
+                        </div>
+
+                        <div class="element-description">
+                            <img class="image-element-description" src="img/icones/organisation.svg" alt="">
+                            <h3>
+                                Organisation
+                            </h3>
+                            <p>
+                                Répartissez les tâches du
+                                quotidien entre tous.
+                            </p>
+                        </div>
+
+                        <div class="element-description">
+                            <img class="image-element-description" src="img/icones/lotus.svg" alt="">
+                            <h3>
+                                Décharger
+                            </h3>
+                            <p>
+                                Identifiez vos tâches pouvant êtres déléguées
+                            </p>
+                        </div>
+                    </div>
+                    <a class="bouton-navigation">Partager en famille</a>
+
+                </section>
+
+                <section class="section-piliers" id="id-respirer">
+                    <!-- Présentation du pilier respirer -->
+                    <label class="label-a-venir">Prochainement</label>
+                    <div class="texte-image respirer-transparent">
+                        <div class="texte-principal">
+                            <h2>
+                                Prenez enfin du temps pour vous
+                            </h2>
+                            <p>
+                                Entre la maison, les enfants et le quotidien, on
+                                finit souvent par s’oublier.
+                            </p>
+
+                            <p>
+                                Ici, vous trouvez des idées pour créer des
+                                moments de pause.
+
+                                Quelques minutes suffisent parfois à tout
+                                changer.
+                            </p>
+                        </div>
+                        <div class="images">
+                            <img class="image-droite-texte img-ombre" src="img/application/tempsLibre.webp" alt="">
+                        </div>
+                    </div>
+                    <!-- Fonctionnalités lié au pilier respirer -->
+                    <div class="description-piliers">
+                        <div class="element-description">
+                            <img class="image-element-description" src="img/icones/feuille.svg" alt="">
+                            <h3>
+                                Ressources de bien-être
+                            </h3>
+                            <p>
+                                Des ressources pour apaiser
+                                votre quotidien.
+                            </p>
+                        </div>
+
+                        <div class="element-description">
+                            <img class="image-element-description" src="img/icones/cafe.svg" alt="">
+                            <h3>
+                                Pauses quotidiennes
+                            </h3>
+                            <p>
+                                Gardez du temps pour
+                                vous, chaque jour.
+                            </p>
+                        </div>
+
+                        <div class="element-description">
+                            <img class="image-element-description" src="img/icones/espace.svg" alt="">
+                            <h3>
+                                Des espaces accessibles
+                            </h3>
+                            <p>
+                                D'échange, de détente et de partage
+                                d'expériences entre parents.
+                            </p>
+                        </div>
+                    </div>
+                    <a class="bouton-navigation">M’accorder un moment</a>
+
+                </section>
+            </section>
+
+            <!-- Etapes du parcours d'inscription -->
+            <section class="schema">
+                <h2>
+                    Comment commencer ?
+                </h2>
+
+                <ul>
+                    <li>
+                        <h3>
+                            1. Inscrivez-vous
+                        </h3>
+                        <p>
+                            Créez votre compte en quelques
+                            minutes.
+                        </p>
+                    </li>
+
+                    <li>
+                        <h3>
+                            2.Téléchargez l’application
+                        </h3>
+                        <p>
+                            Installez-la sur votre téléphone.
+                        </p>
+                    </li>
+
+                    <li>
+                        <h3>
+                            3. Utilisez l'application
+                        </h3>
+                        <p>Profitez de votre essai gratuit pour tester toutes les fonctionnalités</p>
+                    </li>
+                </ul>
+            </section>
+
+            <!--Proposition de l'essai gratuit-->
+            <section class="essai-gratuit">
+                <h3>Prêt(e) à tester Ce Que Je Porte ?</h3>
+                <p>Profitez de 30 jours d’essai gratuit</p>
+                <a class="bouton-navigation" href="essaiGratuitAbonnements.html">Commencer mon essai gratuit</a>
+            </section>
+
+            <!-- Fin de page : renvoie vers les pages ambassadrice et boutique -->
+            <section class="decouvrir">
+                <div class="decouvrir-programme">
+                    <h2>
+                        Devenez maman
+                        ambassadrice
+                    </h2>
+                    <h3>
+                        Vous aimez Ce Que Je Porte ?
+                    </h3>
+                    <p>
+                        Faites-le découvrir aux parents
+                        autour de vous et rejoignez le
+                        programme des mamans
+                        ambassadrices.
+                    </p>
+                    <a class="bouton-navigation-secondaire">Découvrir le programme</a>
+                </div>
+                <div class="decouvrir-boutique">
+                    <h2>
+                        Boutique
+                    </h2>
+                    <h3>
+                        Ce Que Je Porte vous intéresse ?
+                    </h3>
+                    <p>
+                        Découvrez nos guides et outils
+                        numériques pour vous aider au
+                        quotidien.
+                    </p>
+                    <a class="bouton-navigation-secondaire" href="boutique.html">Découvrir la boutique</a>
+                </div>
+            </section>
+        </main>
+    </div>
+    <!-- Pied de page : liens du site, informations légales et réseaux sociaux -->
+    <footer>
+        <!-- Colonnes de liens -->
+        <div class="footer-colonnes">
+            <div class="footer-marque">
+                <a href="index.html">
+                    <img class="logo" src="img/logoTemporaire.png" alt="Logo Ce Que Je Porte">
+                </a>
+            </div>
+            <div class="colonne">
+                <ul>
+                    <li><a href="#">L'application</a></li>
+                    <li><a href="communaute.html">Communauté</a></li>
+                    <li><a href="#">Ressources gratuites</a></li>
+                    <li><a href="devenirMamanAmbassadrice.html">Devenir maman ambassadrice</a></li>
+                </ul>
+            </div>
+            <div class="colonne">
+                <ul>
+                    <li><a href="enCours.html">FAQ</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="aPropos.html">À propos</a></li>
+                </ul>
+            </div>
+            <div class="colonne">
+                <ul>
+                    <li><a href="cgv.html">CGV</a></li>
+                    <li><a href="cookies.html">Cookies</a></li>
+                    <li><a href="confidentialite.html">Confidentialité</a></li>
+                    <li><a href="mentionsLegales.html">Mentions légales</a></li>
+                </ul>
+            </div>
+        </div>
+        <!-- Liens vers les réseaux sociaux -->
+        <div class="footer-reseaux">
+            <p class="footer-reseaux-titre">Rejoignez-nous !</p>
+            <ul class="liste-reseaux">
+                <li>
+                    <a href="#">
+                        <img src="img/icones/youtube.svg" alt="YouTube">
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <img src="img/icones/facebook.svg" alt="Facebook">
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <img src="img/icones/tiktok.svg" alt="TikTok">
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <img src="img/icones/instagram.svg" alt="Instagram">
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <img src="img/icones/x.svg" alt="X">
+                    </a>
+                </li>
+            </ul>
+        </div>
+        <p class="footer-copyright">&copy; 2026 Ce Que Je Porte. Tous droits réservés.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

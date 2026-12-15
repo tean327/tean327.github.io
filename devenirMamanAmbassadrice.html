@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="">
+    <title>Ce Que Je Porte: Devenir Maman ambassadrice</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/pages/devenirMamanAmbassadrice.css">
+    <link rel="icon" type="image/webp" href="img/logoTemporaireSansTexte.svg">
+</head>
+
+<body>
+    <!--Conteneur qui permet de maintenir l'entête et la barre de navigation en haut de la page-->
+    <div class="conteneur-principal">
+
+        <!-- Entête : logo et menu de navigation -->
+        <header class="entete-et-navigation">
+            <a href="index.html" class="texte-logo">
+                <img class="logo" src="img/logoTemporaire.png" alt="Logo Ce Que Je Porte">
+            </a>
+
+            <!-- Menu de navigation : liens à gauche, boutons d'action à droite -->
+            <nav class="menu-ferme">
+                <div class="nav-gauche">
+                    <!-- Même name sur les deux <details> : un seul reste ouvert à la fois, sans JavaScript -->
+                    <details class="sous-menu" name="menu-nav">
+                        <summary>Découvrir</summary>
+                        <ul>
+                            <li><a href="application.html">L'application</a></li>
+                            <li><a href="communaute.html">Communauté (Bientôt)</a></li>
+                            <li><a href="devenirMamanAmbassadrice.html">Devenir maman ambassadrice</a></li>
+                            <li><a href="aPropos.html">À propos</a></li>
+                        </ul>
+                    </details>
+                    <details class="sous-menu" name="menu-nav">
+                        <summary>Ressources</summary>
+                        <ul>
+                            <li><a href="">Ressources gratuites</a></li>
+                            <li><a href="boutique.html">Boutique</a></li>
+                            <li><a href="">Blog</a></li>
+                        </ul>
+                    </details>
+                    <a href="contact.html">Contact</a>
+                    <a href="quiz.html">Quiz</a>
+                </div>
+                <div class="nav-droite">
+                    <a href="enCours.html" class="bouton-navigation">Mon espace</a>
+                    <a href="essaiGratuitAbonnements.html" class="bouton-navigation">Téléchargez l'app</a>
+                </div>
+            </nav>
+
+
+            <!-- Menu pour mobile -->
+            <button class="menu-mobile" id="btn-menu-mobile">≡</button>
+        </header>
+        <main>
+            <!-- Titre principale de la page -->
+            <div>
+                <h1>Devenir Maman ambassadrice</h1>
+            </div>
+
+            <!-- Section contenant les trois premiers blocs de la page -->
+            <section class="description-programme-ambassadrice">
+                <!-- Premier bloc description générale du programme -->
+                <div class="text-image intro">
+                    <div class="bloc-text texte-principal">
+                        <h2>I - Qu’est qu’une maman ambassadrice ?</h2>
+                        <p>
+                            Le programme maman ambassadrice
+                            vous permet de parrainer d'autres mères
+                            afin de vous permettre de recevoir de nombreux avantages
+                        </p>
+                    </div>
+                    <img class="img-ombre" src="img/ambassadrice/amba.webp" alt="" />
+                </div>
+
+                <!-- Deuxième bloc décrivant les objectifs du programme -->
+                <section class="objectifs">
+                    <h2>II - Nos objectifs</h2>
+                    <!-- Bloc contenant les trois cartes -->
+                    <div class="defilement">
+                        <ul class="liste-cartes">
+                            <li>
+                                <p>
+                                    Avec le programme Maman Ambassadrice
+                                    la communauté Ce Que Je Porte
+                                    s'aggrandira beaucoup plus rapidement
+                                </p>
+                            </li>
+                            <li>
+                                <p>
+                                    Réunir des mamans qui souhaitent faire
+                                    connaître Ce Que Je Porte
+                                </p>
+                            </li>
+                            <li>
+                                <p>
+                                    Réunir des mamans qui veulent partager
+                                    leur expérience et contribuer à l'amélioration
+                                    de l'application grâce à leurs retours
+                                </p>
+                            </li>
+                        </ul>
+
+                        <div class="boutons-animation-defilement">
+                            <button class="precedent" id="precedent">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M19 12 H5 M12 5 L5 12 L12 19" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </button>
+
+                            <button class="suivant" id="suivant">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M5 12 H19 M12 5 L19 12 L12 19" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </section>
+                <section class="avantages-programme">
+                    <h2>III - Les avantages</h2>
+                    <!-- Bloc contenant les trois cartes -->
+                    <div class="defilement">
+                        <ul class="liste-cartes">
+                            <li>
+                                <p>
+                                    Le programme Maman Ambassadrice
+                                    vous permet de vous sentir beaucoup plus impliqué
+                                    dans le developpement de la communautée
+                                </p>
+                            </li>
+                            <li>
+                                <p>
+                                    Donnez votre avis, créez du contenu et inspirez votre communauté en fonction de
+                                    votre mission.
+                                </p>
+                            </li>
+                            <li>
+                                <p>
+                                    Nous valorisons avant tout :
+                                <ul>
+                                    <li>La sincérité</li>
+                                    <li>L’envie de partager</li>
+                                    <li>Une vision moderne de la parenté</li>
+                                </ul>
+                                </p>
+                            </li>
+                        </ul>
+                        <div class="boutons-animation-defilement">
+                            <button class="precedent" id="precedent2">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M19 12 H5 M12 5 L5 12 L12 19" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </button>
+
+                            <button class="suivant" id="suivant2">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M5 12 H19 M12 5 L19 12 L12 19" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Description de la participation au programme-->
+                <section class="comment-participer">
+                    <h2>IV - Comment y participer ?</h2>
+                    <div class="bloc-text">
+                        <p>
+                            Pour y participer vous
+                            devez en premier lieu
+                            vous inscrire au
+                            programme.
+                            Une fois votre inscription validée vous recevrez votre lien
+                            d'affiliation et vous pourrez commencer à parrainer.
+                        </p>
+                    </div>
+                </section>
+            </section>
+
+            <!-- Bouton amenant à l'inscription au programme -->
+            <section class="rejoindre-programme">
+                <h2>Rejoignez l'aventure Maman Ambassadrice !</h2>
+                <button class="bouton-navigation-secondaire">Je suis intéressée</button>
+            </section>
+
+
+            <!-- Bloc de descritpion d'autre informations liées au programme-->
+            <section class="info-supplementaire">
+                <h2>V - Informations supplémentaires pour les étapes à venir</h2>
+                <div class="text-image">
+                    <img class="img-ombre" src="img/ambassadrice/mamanAvecFille.webp" alt="" />
+                    <div class=" bloc-text">
+                        <p>
+                            <!--Ceci n'a pas encore été validé par la cliente cela est placeholder pour l'instant-->
+                            Pour rejoindre le cercle Maman Ambassadrice vous devez avoir été séléctionné.
+                            La sélection se fait selon la pertinence de votre profil pour la campagne en cours, votre
+                            motivation et votre engagement.
+                        </p>
+                    </div>
+                </div>
+
+            </section>
+
+            <!--Proposition de l'essai gratuit-->
+            <section class="essai-gratuit">
+                <h3>Prêt(e) à tester Ce Que Je Porte ?</h3>
+                <p>Profitez de 30 jours d’essai gratuit</p>
+                <button>Commencer mon essai gratuit</button>
+            </section>
+
+        </main>
+    </div>
+    <footer>
+        <div class="footer-colonnes">
+            <div class="footer-marque">
+                <a href="index.html">
+                    <img class="logo" src="img/logoTemporaire.png" alt="Logo Ce Que Je Porte">
+                </a>
+            </div>
+            <div class="colonne">
+                <ul>
+                    <li><a href="application.html">L'application</a></li>
+                    <li><a href="communaute.html">Communauté</a></li>
+                    <li><a href="#">Ressources gratuites</a></li>
+                    <li><a href="#">Devenir maman ambassadrice</a></li>
+                </ul>
+            </div>
+            <div class="colonne">
+                <ul>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="aPropos.html">À propos</a></li>
+                </ul>
+            </div>
+            <div class="colonne">
+                <ul>
+                    <li><a href="cgv.html">CGV</a></li>
+                    <li><a href="cookies.html">Cookies</a></li>
+                    <li><a href="confidentialite.html">Confidentialité</a></li>
+                    <li><a href="mentionsLegales.html">Mentions légales</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-reseaux">
+            <p class="footer-reseaux-titre">Rejoignez-nous !</p>
+            <ul class="liste-reseaux">
+                <li>
+                    <a href="#">
+                        <img src="img/icones/youtube.svg" alt="YouTube">
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <img src="img/icones/facebook.svg" alt="Facebook">
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <img src="img/icones/tiktok.svg" alt="TikTok">
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <img src="img/icones/instagram.svg" alt="Instagram">
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <img src="img/icones/x.svg" alt="X">
+                    </a>
+                </li>
+            </ul>
+        </div>
+        <p class="footer-copyright">&copy; 2026 Ce Que Je Porte. Tous droits réservés.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/ambassadrice.js"></script>
+    <script src="js/defillementCartes.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Découvrez l'histoire, la mission et les valeurs de Ce Que Je Porte.">
+    <title>Ce Que Je Porte</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/pages/aPropos.css">
+    <link rel="icon" type="image/webp" href="img/logoTemporaireSansTexte.svg">
+</head>
+
+<body>
+    <!--Conteneur qui permet de maintenir l'entête et la barre de navigation en haut de la page-->
+    <div class="conteneur-principal">
+
+        <!-- Entête : logo et menu de navigation -->
+        <header class="entete-et-navigation">
+            <a href="index.html" class="texte-logo">
+                <img class="logo" src="img/logoTemporaire.png" alt="Logo Ce Que Je Porte">
+            </a>
+
+            <!-- Menu de navigation : liens à gauche, boutons d'action à droite -->
+            <nav class="menu-ferme">
+                <div class="nav-gauche">
+                    <!-- Même name sur les deux <details> : un seul reste ouvert à la fois, sans JavaScript -->
+                    <details class="sous-menu" name="menu-nav">
+                        <summary>Découvrir</summary>
+                        <ul>
+                            <li><a href="application.html">L'application</a></li>
+                            <li><a href="communaute.html">Communauté (Bientôt)</a></li>
+                            <li><a href="devenirMamanAmbassadrice.html">Devenir maman ambassadrice</a></li>
+                            <li><a href="#">A propos</a></li>
+                        </ul>
+                    </details>
+                    <details class="sous-menu" name="menu-nav">
+                        <summary>Ressources</summary>
+                        <ul>
+                            <li><a href="">Ressources gratuites</a></li>
+                            <li><a href="boutique.html">Boutique</a></li>
+                            <li><a href="">Blog</a></li>
+                        </ul>
+                    </details>
+                    <a href="contact.html">Contact</a>
+                    <a href="quiz.html">Quiz</a>
+                </div>
+                <div class="nav-droite">
+                    <a href="enCours.html" class="bouton-navigation">Mon espace</a>
+                    <a href="essaiGratuitAbonnements.html" class="bouton-navigation">Téléchargez l'app</a>
+                </div>
+            </nav>
+            <!-- Bouton du menu pour mobile -->
+            <button class="menu-mobile" id="btn-menu-mobile">≡</button>
+        </header>
+
+        <!-- Contenue principal de la page-->
+        <main>
+            <!-- Titre principal de la page-->
+            <h1 class="titre-page">À propos de nous</h1>
+            <!-- Section 1 : Notre histoire -->
+            <section class="intro">
+                <h2>Notre histoire</h2>
+                <div class="encadre-texte texte-principal">
+                    <!-- Bloc 1 du texte notre histoire -->
+                    <div class="passage-histoire">
+                        <p>Je suis maman solo de deux enfants.</p>
+                        <p>Comme beaucoup de parents, mes journées sont bien remplies. Entre les enfants, l'école, les repas, les rendez-vous, les courses et la maison, il y a toujours quelque chose à prévoir, à organiser ou à ne pas oublier.</p>
+                        <p>Mais ma vie ne s'arrête pas à mon rôle de maman.</p>
+                        <p>Il y a aussi les démarches administratives, ma formation, mes recherches d'alternance et mes projets entrepreneuriaux. Cette envie de construire quelque chose à moi, de créer mon entreprise et de préparer l'avenir.</p>
+                        <p>Chaque domaine a ses tâches, ses urgences, ses échéances.</p>
+                        <p>Et tout finit par s'accumuler.</p>
+                    </div>
+                    <!-- Bloc 2 -->
+                    <div class="passage-histoire">
+                        <p>Je pouvais être en train de préparer un repas tout en pensant à un document administratif à envoyer. Travailler sur ma formation et me rappeler soudainement un rendez-vous à prendre. Réfléchir à mon entreprise avec, quelque part dans un coin de ma tête, tout ce qu'il restait à faire pour la famille.</p>
+                        <p>Ce n'etait pas seulement une question de temps.</p>
+                        <p>C'était une impression de ne jamais vraiment pouvoir poser tout ce que j'avais en tête.</p>
+                        <p>Même après une longue journée, lorsque tout semblait enfin calme, mon esprit, lui, continuait de faire des listes.</p>
+                        <p>Et une question revenait :</p>
+                        <p>À quel moment est-ce que je respire, moi, dans tout ça ?</p>
+                    </div>
+                    <!-- Bloc 3 -->
+                    <div class="passage-histoire">
+                        <p>C'est de cette réflexion qu'est né mon projet.</p>
+                        <p>Mais je ne voulais pas construire une solution uniquement à partir de mon expérience. Je voulais comprendre comment d'autres parents vivaient leur quotidien, ce qu'ils ressentaient et ce dont ils avaient réellement besoin.</p>
+                        <p>J'ai donc mené une enquête auprès de parents pour recueillir leurs expériences et leurs attentes.</p>
+                        <p>C'est d'ailleurs à l'issue de cette enquête que les parents ont choisi le premier nom du projet : MomZen.</p>
+                        <p>Ce nom traduisait déjà une envie commune : retrouver un peu de sérénité dans l'organisation familiale.</p>
+                    </div>
+                    <!-- Bloc 4 -->
+
+                    <div class="passage-histoire">
+                        <p>Puis, en poursuivant ma réflexion, j'ai réalisé que je souhaitais donner au projet une dimension plus large.</p>
+                        <p>Car la charge mentale ne concerne pas uniquement les mamans. Elles peut toucher les papas, les parents solos, les couples et, plus largement, tous ceux qui portent une partie de l'organisation familiale.</p>
+                        <p>Je voulais un nom dans lequel chacun puisse se reconnaître, sans se sentir exclu.</p>
+                        <p>C'est ainsi que MomZen est devenu <strong>Ce Que Je Porte</strong>.</p>
+                        <p>Un nom qui met des mots sur toutes ces responsabilités, parfois invisibles, que nous gardons dans nos pensées et sur nos épaules.</p>
+                        <p>Je ne voulais pas seulement créer une application de tâches supplémentaire.</p>
+                        <p>Je voulais imaginer un espace où l'on puisse déposer ce qui nous préoccupe, y voir plus clair, identifier ce qui compte vraiment et partager les responsabilités lorsqu'elles peuvent l'être.</p>
+                        <p>Aujourd'hui, <strong>Ce Que Je Porte</strong> est un projet qui part de mon histoire, mais qui s'est aussi construit à travers les échanges avec d'autres parents.</p>
+                        <p>Parce qu'au fond, peu importe notre situation familiale : nous avons tous besoin, à certains moments, de pouvoir poser ce que nous portons.</p>
+                        <p>Et de retrouver un peu de souffle.</p>
+                    </div>
+                </div>
+
+                <!-- Frise d'image : 3 images relié par pointillés/traits || Pour retirer/ajouter une image -> copier/supprimer un bloc <li> entier. -->
+                <ol class="frise-images">
+                    <!-- Image 1 -->
+                    <li>
+                        <figure class="illustration">
+                            <img class="img-ombre" src="img/aPropos/1_notre_histoire.webp" alt="Une maman assise à sa table avec son ordinateur, un agenda, des papiers administratifs et une tasse de café.">
+                        </figure>
+                    </li>
+                    <!-- Image 2 -->
+                     <li>
+                        <figure class="illustration">
+                            <img class="img-ombre" src="img/aPropos/réflexion_notre_histoire.webp" alt="Une femme assise sur son canapé, le soir, avec un regard pensif. Elle semble préoccupée">
+                        </figure>
+                     </li>
+                     <!-- Image 3 -->
+                      <li>
+                        <figure class="illustration">
+                            <img class="img-ombre" src="img/aPropos/famille_allégée.webp" alt="Famille composée de cinq personnes, illustrant la bonne humeur et l'inclusion">
+                        </figure>
+                      </li>
+                </ol>
+            </section>
+
+            <!-- Section 2 : Notre mission -->
+            <section class="intro">
+                <h2>Notre mission</h2>
+                <div class="encadre-texte texte-principal">
+                    <p class="introduction-mission">Avec Ce Que Je Porte, nous voulons accompagner les parents dans leur quotidien à travers quatre piliers :</p>
+                    <!-- Pilier 1 -->
+                    <div class="pilier-mission">
+                        <h3>Décharger</h3>
+                        <p>Poser quelque part ce que l'on garde en tête.</p>
+                    </div>
+
+                    <!-- Pilier 2 -->
+                    <div class="pilier-mission">
+                        <h3>Clarifier</h3>
+                        <p>Faire le tri, identifier l'essentiel et avancer à son rythme.</p>
+                    </div>
+
+                    <!-- Pilier 3 -->
+                    <div class="pilier-mission">
+                        <h3>Partager</h3>
+                        <p>Rendre les responsabilités visibles et faciliter leur répartition.</p>
+                    </div>
+
+                    <!-- Pilier 4 -->
+                    <div class="pilier-mission">
+                        <h3>Respirer</h3>
+                        <p>Retrouver de l'espace pour soi, au-delà des obligations du quotidien</p>
+                    </div>
+                    <!-- Conclusion paragraphe -->
+                    <div class="conclusion-mission">
+                        <p>Notre ambition n'est pas d'aider les parents à en faire toujours plus.</p>
+                        <p>C'est de leur permettre de porter un peu moins.</p>
+                        <p><strong>Ce Que Je Porte </strong>C'est posé. Pour mieux respirer.</p>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- Section 3 : Nos valeurs -->
+            <section class="section-valeurs">
+                <h2>Nos valeurs</h2>
+                <ul class="liste-valeurs">
+                    <li class="valeur">
+                        <article class="valeur-texte">
+                            <h3 class="valeur-pastille decharger">Bienveillance</h3>
+                            <p>Un accompagnement doux, adapté aux parents fatigués</p>
+                        </article>
+                        <figure class="illustration">
+                            <img class="img-ombre" src="img/aPropos/bienveillance.webp" alt="La bienveillance au sein d'une famille.">
+                        </figure>
+                    </li>
+                    <li class="valeur">
+                        <article class="valeur-texte">
+                            <h3 class="valeur-pastille partager">Entraide</h3>
+                            <p>Une communauté qui apporte de la solidarité aux parents</p>
+                        </article>
+                        <figure class="illustration">
+                            <img class="img-ombre" src="img/aPropos/entraide.webp" alt="L'entraide familiale.">
+                        </figure>
+                    </li>
+                    <li class="valeur">
+                        <article class="valeur-texte">
+                            <h3 class="valeur-pastille clarifier">Écoute</h3>
+                            <p>Une attention sincère à ce que vivent les parents</p>
+                        </article>
+                        <figure class="illustration">
+                            <img class="img-ombre" src="img/aPropos/ecoute.webp" alt="L'écoute au sein d'un groupe">
+                        </figure>
+                    </li>
+                    <li class="valeur">
+                        <article class="valeur-texte">
+                            <h3 class="valeur-pastille respirer">Équité</h3>
+                            <p>Un partage raisonnable des responsabilités au sein de la famille</p>
+                        </article>
+                        <figure class="illustration">
+                            <img class="img-ombre" src="img/aPropos/équité.webp" alt="Un partage raisonnable des responsabilités au sein de la famille">
+                        </figure>
+                    </li>
+                </ul>
+            </section>
+
+            <!-- Bloc essai gratuit -->
+            <section class="essai-gratuit">
+                <h3>Envie de soulager votre quotidien ?</h3>
+                <p>Essayer Ce Que Je Porte : 30 jours gratuits</p>
+                <a class="bouton-navigation" href="essaiGratuitAbonnements.html">Commencer mon essai gratuit</a>
+                <!--Mettre le lien href de la page essai gratuit et abonnements-->
+            </section>
+        </main>
+
+    </div>
+    <!-- Pied de page : liens du site, informations légales et réseaux sociaux -->
+    <footer>
+        <!-- Colonnes de liens -->
+        <div class="footer-colonnes">
+            <div class="footer-marque">
+                <a href="index.html">
+                    <img class="logo" src="img/logoTemporaire.png" alt="Logo Ce Que Je Porte">
+                </a>
+            </div>
+            <div class="colonne">
+                <ul>
+                    <li><a href="application.html">L'application</a></li>
+                    <li><a href="communaute.html">Communauté</a></li>
+                    <li><a href="#">Ressources gratuites</a></li>
+                    <li><a href="devenirMamanAmbassadrice.html">Devenir maman ambassadrice</a></li>
+                </ul>
+            </div>
+            <div class="colonne">
+                <ul>
+                    <li><a href="enCours.html">FAQ</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="aPropos.html">À propos</a></li>
+                </ul>
+            </div>
+            <div class="colonne">
+                <ul>
+                    <li><a href="cgv.html">CGV</a></li>
+                    <li><a href="cookies.html">Cookies</a></li>
+                    <li><a href="confidentialite.html">Confidentialité</a></li>
+                    <li><a href="mentionsLegales.html">Mentions légales</a></li>
+                </ul>
+            </div>
+        </div>
+        <!-- Liens vers les réseaux sociaux -->
+        <div class="footer-reseaux">
+            <p class="footer-reseaux-titre">Rejoignez-nous !</p>
+            <ul class="liste-reseaux">
+                <li>
+                    <a href="#">
+                        <img src="img/icones/youtube.svg" alt="YouTube">
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <img src="img/icones/facebook.svg" alt="Facebook">
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <img src="img/icones/tiktok.svg" alt="TikTok">
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <img src="img/icones/instagram.svg" alt="Instagram">
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <img src="img/icones/x.svg" alt="X">
+                    </a>
+                </li>
+            </ul>
+        </div>
+        <p class="footer-copyright">&copy; 2026 Ce Que Je Porte. Tous droits réservés.</p>
+    </footer>
+
+    <!-- Script de la page -->
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

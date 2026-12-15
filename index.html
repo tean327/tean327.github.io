@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="">
+    <title>Ce Que Je Porte</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/pages/accueil.css">
+    <link rel="icon" type="image/webp" href="img/logoTemporaireSansTexte.svg">
+</head>
+
+<body>
+    <!--Conteneur qui permet de maintenir l'entête et la barre de navigation en haut de la page-->
+    <div class="conteneur-principal">
+
+        <!-- Entête : logo et menu de navigation -->
+        <header class="entete-et-navigation">
+            <a href="#" class="texte-logo">
+                <img class="logo" src="img/logoTemporaire.png" alt="Logo Ce Que Je Porte">
+            </a>
+
+            <!-- Menu de navigation : liens à gauche, boutons d'action à droite -->
+            <nav class="menu-ferme">
+                <div class="nav-gauche">
+                    <!-- Même name sur les deux <details> : un seul reste ouvert à la fois, sans JavaScript -->
+                    <details class="sous-menu" name="menu-nav">
+                        <summary>Découvrir</summary>
+                        <ul>
+                            <li><a href="application.html">L'application</a></li>
+                            <li><a href="communaute.html">Communauté (Bientôt)</a></li>
+                            <li><a href="devenirMamanAmbassadrice.html">Devenir maman ambassadrice</a></li>
+                            <li><a href="aPropos.html">À propos</a></li>
+                        </ul>
+                    </details>
+                    <details class="sous-menu" name="menu-nav">
+                        <summary>Ressources</summary>
+                        <ul>
+                            <li><a href="ressourcesGratuites.html">Ressources gratuites</a></li>
+                            <li><a href="boutique.html">Boutique</a></li>
+                            <li><a href="blog.html">Blog</a></li>
+                        </ul>
+                    </details>
+                    <a href="contact.html">Contact</a>
+                    <a href="quiz.html">Quiz</a>
+                </div>
+                <div class="nav-droite">
+                    <a href="enCours.html" class="bouton-navigation">Mon espace</a>
+                    <a href="essaiGratuitAbonnements.html" class="bouton-navigation">Téléchargez l'app</a>
+                </div>
+            </nav>
+            <!-- Menu pour mobile -->
+            <button class="menu-mobile" id="btn-menu-mobile">≡</button>
+        </header>
+
+        <main>
+            <!-- Bloc d'introduction : seul <h1> de la page -->
+            <section class="intro">
+
+                <div class="texte-principal">
+                    <h1>
+                        Moins de charge mentale, plus de temps pour ce qui compte vraiment
+                    </h1>
+                    <p>
+                        Ce Que Je Porte est l’application qui aide les parents à s’organiser
+                        et à partager la charge mentale du quotidien:
+                    </p>
+                    <ul>
+                        <li>Vous n’avez plus tout en tête</li>
+                        <li>Vous n’êtes plus seul·e à tout porter</li>
+                        <li>Vous retrouvez du temps pour vous et votre famille</li>
+                    </ul>
+                    <a href="essaiGratuitAbonnements.html"  class="bouton-navigation">Téléchargez l'application</a>
+                </div>
+                <figure>
+                    <div class="blob blob-rose"></div>
+                    <div class="blob blob-lavande"></div>
+                    <img class="img-ombre" src="img/accueil/introMamanEnfant.webp"
+                        alt="Une mère et sa fille passent un moment de calme en dessinant ensemble">
+                </figure>
+
+            </section>
+
+            <!-- Présentation des fonctionnalités principales de l'application -->
+            <section class="fonctionnalites">
+                <h2>
+                    Vous pensez à tout. Mais qui pense à vous ?
+                </h2>
+
+                <ul>
+                    <li>Notez tout ce que vous avez en tête, au même endroit</li>
+                    <li>Organisez vos tâches et vos priorités</li>
+                    <li>Partagez-les avec vos proches</li>
+                </ul>
+            </section>
+
+            <!--Présentation des bénéfices principaux-->
+            <section class="benefices">
+                <h2>Pourquoi choisir Ce Que Je Porte ?</h2>
+                <div class="conteneur-cartes-benefices">
+                    <article class="carte-benefice clarifier">
+                        <h3>Simple à utiliser</h3>
+                        <img src="img/icones/telephone_mes_taches.svg" alt="">
+                        <p> Une interface fluide et accessible, pensée pour vos faciliter la vie.</p>
+                    </article>
+                    <article class="carte-benefice partager">
+                        <h3>Charge partagée</h3>
+                        <img src="img/icones/partager-proches.svg" alt="">
+                        <p>Répartissez les tâches avec vos proches et gérez le foyer en équipe.</p>
+                    </article>
+                    <article class="carte-benefice decharger">
+                        <h3>Un esprit plus léger</h3>
+                        <img src="img/icones/esprit-leger.svg" alt="">
+                        <p>Videz votre tête en quelque secondes, à l'écrit ou à la voix.</p>
+                    </article>
+                    <article class="carte-benefice respirer">
+                        <h3>Plus de temps pour vous</h3>
+                        <img src="img/icones/cafe.svg" alt="">
+                        <p>Allégez le poids de vos responsabilités et retrouvez des moments de sérénité.</p>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Informations et aperçu de l'application avec captures d'écran -->
+            <section class="apercu-application">
+                <figure class="captures-application">
+                    <img src="img/accueil/applicationCapture1.webp" class="img-ombre" alt="">
+                    <img src="img/accueil/applicationCapture2.webp" class="img-ombre" alt="">
+                </figure>
+                <div class="texte-application">
+                    <h2>L’application qui simplifie votre quotidien</h2>
+                    <p>Retrouvez un quotidien fluide grâce à un espace unique
+                        où chaque tâche est claire, attribuée et suivie sans effort.
+                    </p>
+                    <a href="application.html" class="bouton-navigation-secondaire">Découvrez l'app</a>
+                </div>
+            </section>
+            <!--Présentation des quatres piliers de l'application-->
+            <section class="quatre-piliers">
+                <h2 class="texte-avec-lignes">La méthode de Ce Que Je Porte</h2>
+                <div class="conteneur-cartes-piliers">
+                    <div class="carte-pivotante">
+                        <div class="face-avant decharger">
+                            <img src="img/icones/micro.svg" alt="">
+                            <p>DÉCHARGER</p>
+                        </div>
+                        <div class="face-arriere decharger">
+                            <h3>
+                                Trop de choses en tête ?
+                            </h3>
+                            <p>
+                                Posez-les dans l'application, elles seront gardées pour vous
+                            </p>
+                        </div>
+                    </div>
+                    <div class="carte-pivotante">
+                        <div class="face-avant clarifier">
+                            <img src="img/icones/taches.svg" alt="">
+                            <p>CLARIFIER</p>
+                        </div>
+                        <div class="face-arriere clarifier">
+                            <h3>
+                                Tout semble urgent ?
+                            </h3>
+                            <p>
+                                Organiser vos tâches via l'application.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="carte-pivotante">
+                        <div class="face-avant partager">
+                            <img src="img/icones/groupe.svg" alt="">
+                            <p>PARTAGER</p>
+                        </div>
+                        <div class="face-arriere partager">
+                            <h3>
+                                Vous portez tout seul ?
+                            </h3>
+                            <p>
+                                Partagez les tâches avec vos proches.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="carte-pivotante">
+                        <div class="face-avant respirer">
+                            <img src="img/icones/feuille.svg" alt="">
+                            <p>RESPIRER</p>
+                        </div>
+                        <div class="face-arriere respirer">
+                            <h3>
+                                Vous n'avez plus de temps pour vous ?
+                            </h3>
+                            <p>
+                                Retrouvez quelques minutes de calme.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!--Accès aux ressources gratuites-->
+            <section class="ressources-gratuites">
+                <div class="texte-ressources">
+                    <h2>Ressources gratuites</h2>
+                    <p>
+                        Mini-guide : « Ma tête déborde : 5 minutes pour y voir plus clair »
+                    </p>
+                    <ul>
+                        <li>Déposez toutes vos préoccupations.</li>
+                        <li>Identifiez vos 3 vraies priorités du moment.</li>
+                        <li>Repérez immédiatement ce qui peut être partagé ou délégué.</li>
+
+                    </ul>
+                    <a href="ressourcesGratuites.html" class="bouton-navigation-secondaire">Voir toutes les ressources</a>
+                </div>
+                <figure class="illustrations-ressources">
+                    <img class="img-ombre" src="img/accueil/ressourcesGratuitesPlanner.webp"
+                        alt="Planner hebdomadaire ouvert avec calendrier, stylo et décorations">
+                    <img class="img-ombre" src="img/accueil/ressourcesGrauitesOrganisationCuisine.webp"
+                        alt="Deux femmes suivent un guide de cuisine sur une tablette">
+                    <img class="img-ombre" src="img/accueil/ressourcesGratuitesFemmeOrganiser.webp"
+                        alt="Une femme réfléchit et organise son temps avec un agenda">
+                </figure>
+            </section>
+            <!--Présentation de la future communauté-->
+            <section class="presentation-communaute">
+                <div class="titre-et-label-communaute">
+                    <h2>Bientôt : une communauté dédiée à l'entraide</h2>
+                    <label class="label-a-venir">Prochainement</label>
+                </div>
+                <div class="contenu-communaute">
+                    <figure>
+                        <img class="img-ombre" src="img/accueil/mainsSolidaires.webp"
+                            alt="Des mains de personnes réunies">
+                    </figure>
+                    <div class="texte-communaute">
+                        <p>Échangez avec d'autres parents et utilisateurs, partagez
+                            vos astuces, participez à des activités et ne vous sentez
+                            plus jamais seul face à la charge mentale.
+                        </p>
+                        <a href="communaute.html" class="bouton-navigation-secondaire">Découvrir la communauté</a>
+                    </div>
+                </div>
+            </section>
+
+            <!--Proposition de l'essai gratuit-->
+            <section class="essai-gratuit">
+                <h3>Prêt(e) à décharger votre esprit ?</h3>
+                <p>Profitez de 30 jours d’essai gratuit</p>
+                <a href="essaiGratuitAbonnements.html" class="bouton-navigation">Commencer mon essai gratuit</a>
+            </section>
+        </main>
+    </div>
+    <!-- Pied de page : liens du site, informations légales et réseaux sociaux -->
+    <footer>
+        <!-- Colonnes de liens -->
+        <div class="footer-colonnes">
+            <div class="footer-marque">
+                <a href="index.html">
+                    <img class="logo" src="img/logoTemporaire.png" alt="Logo Ce Que Je Porte">
+                </a>
+            </div>
+            <div class="colonne">
+                <ul>
+                    <li><a href="application.html">L'application</a></li>
+                    <li><a href="communaute.html">Communauté</a></li>
+                    <li><a href="ressourcesGratuites.html">Ressources gratuites</a></li>
+                    <li><a href="devenirMamanAmbassadrice.html">Devenir maman ambassadrice</a></li>
+                </ul>
+            </div>
+            <div class="colonne">
+                <ul>
+                    <li><a href="enCours.html">FAQ</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="aPropos.html">À propos</a></li>
+                </ul>
+            </div>
+            <div class="colonne">
+                <ul>
+                    <li><a href="cgv.html">CGV</a></li>
+                    <li><a href="cookies.html">Cookies</a></li>
+                    <li><a href="confidentialite.html">Confidentialité</a></li>
+                    <li><a href="mentionsLegales.html">Mentions légales</a></li>
+                </ul>
+            </div>
+        </div>
+        <!-- Liens vers les réseaux sociaux -->
+        <div class="footer-reseaux">
+            <p class="footer-reseaux-titre">Rejoignez-nous !</p>
+            <ul class="liste-reseaux">
+                <li>
+                    <a href="#">
+                        <img src="img/icones/youtube.svg" alt="YouTube">
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <img src="img/icones/facebook.svg" alt="Facebook">
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <img src="img/icones/tiktok.svg" alt="TikTok">
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <img src="img/icones/instagram.svg" alt="Instagram">
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <img src="img/icones/x.svg" alt="X">
+                    </a>
+                </li>
+            </ul>
+        </div>
+        <p class="footer-copyright">&copy; 2026 Ce Que Je Porte. Tous droits réservés.</p>
+    </footer>
+    <!-- Scripts de la page -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>

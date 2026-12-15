@@ -1,0 +1,22 @@
+/*
+ * Fichier : variables.css
+ * Rôle : regrouper les variables CSS utilisées dans le site
+ */
+
+:root {
+
+    /* Couleurs */
+    --couleur-principale: #1E2A59;
+    --couleur-secondaire: #C9B4E6;
+    --couleur-fond: #FFF7F0;
+    --couleur-fond-secondaire: #FFF;
+
+    --couleur-pilier-decharger: #F7B6C2;
+    --couleur-pilier-clarifier: #D9E7F5;
+    --couleur-pilier-partager: #82cc9a;
+    --couleur-pilier-respirer: #FFD3AC;
+
+    /* Typographie */
+    --police-principale: "Nunito", sans-serif;
+    --police-secondaire: "Lato", sans-serif;
+}

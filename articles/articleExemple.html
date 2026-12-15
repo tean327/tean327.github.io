@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="">
+    <title>Ce Que Je Porte: </title>
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/pages/article.css">
+</head>
+
+<body>
+    <!--Conteneur qui permet de maintenir l'entête et la barre de navigation en haut de la page-->
+    <div class="conteneur-principal">
+        <!-- Entête : logo et menu de navigation -->
+        <header class="entete-et-navigation">
+            <a href="../index.html" class="texte-logo">
+                <img class="logo" src="../img/logoTemporaire.png" alt="Logo Ce Que Je Porte">
+            </a>
+
+            <!-- Menu de navigation : liens à gauche, boutons d'action à droite -->
+            <nav class="menu-ferme">
+                <div class="nav-gauche">
+                    <!-- Même name sur les deux <details> : un seul reste ouvert à la fois, sans JavaScript -->
+                    <details class="sous-menu" name="menu-nav">
+                        <summary>Découvrir</summary>
+                        <ul>
+                            <li><a href="../application.html">L'application</a></li>
+                            <li><a href="../communaute.html">Communauté (Bientôt)</a></li>
+                            <li><a href="../devenirMamanAmbassadrice.html">Devenir maman ambassadrice</a></li>
+                            <li><a href="../aPropos.html">À propos</a></li>
+                        </ul>
+                    </details>
+                    <details class="sous-menu" name="menu-nav">
+                        <summary>Ressources</summary>
+                        <ul>
+                            <li><a href="../ressourcesGratuites.html">Ressources gratuites</a></li>
+                            <li><a href="../boutique.html">Boutique</a></li>
+                            <li><a href="../blog.html">Blog</a></li>
+                        </ul>
+                    </details>
+                    <a href="../contact.html">Contact</a>
+                    <a href="../quiz.html">Quiz</a>
+                </div>
+                <div class="nav-droite">
+
+                    <a class="bouton-navigation">Téléchargez l'app</a>
+                </div>
+            </nav>
+            <!-- Menu pour mobile -->
+            <button class="menu-mobile" id="btn-menu-mobile">≡</button>
+        </header>
+
+        <main>
+            <h1>Exemple d'article</h1>
+            <p>Cette page est un exemple de ce que pourrait contenir un article du blog.</p>
+
+            <a class="bouton-navigation" href="../blog.html">Retour au blog</a>
+        </main>
+    </div>
+
+    <!-- Pied de page : liens du site, informations légales et réseaux sociaux -->
+    <footer>
+        <!-- Colonnes de liens -->
+        <div class="footer-colonnes">
+            <div class="footer-marque">
+                <a href="../index.html">
+                    <img class="logo" src="../img/logoTemporaire.png" alt="Logo Ce Que Je Porte">
+                </a>
+            </div>
+            <div class="colonne">
+                <ul>
+                    <li><a href="../application.html">L'application</a></li>
+                    <li><a href="../communaute.html">Communauté</a></li>
+                    <li><a href="../ressourcesGratuites.html">Ressources gratuites</a></li>
+                    <li><a href="../devenirMamanAmbassadrice.html">Devenir maman ambassadrice</a></li>
+                </ul>
+            </div>
+            <div class="colonne">
+                <ul>
+                    <li><a href="../enCours.html">FAQ</a></li>
+                    <li><a href="../contact.html">Contact</a></li>
+                    <li><a href="../aPropos.html">À propos</a></li>
+                </ul>
+            </div>
+            <div class="colonne">
+                <ul>
+                    <li><a href="../cgv.html">CGV</a></li>
+                    <li><a href="../cookies.html">Cookies</a></li>
+                    <li><a href="../confidentialite.html">Confidentialité</a></li>
+                    <li><a href="../mentionsLegales.html">Mentions légales</a></li>
+                </ul>
+            </div>
+        </div>
+        <!-- Liens vers les réseaux sociaux -->
+        <div class="footer-reseaux">
+            <p class="footer-reseaux-titre">Rejoignez-nous !</p>
+            <ul class="liste-reseaux">
+                <li>
+                    <a href="#">
+                        <img src="../img/icones/youtube.svg" alt="YouTube">
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <img src="../img/icones/facebook.svg" alt="Facebook">
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <img src="../img/icones/tiktok.svg" alt="TikTok">
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <img src="../img/icones/instagram.svg" alt="Instagram">
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <img src="../img/icones/x.svg" alt="X">
+                    </a>
+                </li>
+            </ul>
+        </div>
+        <p class="footer-copyright">&copy; 2026 Ce Que Je Porte. Tous droits réservés.</p>
+    </footer>
+
+    <!-- Scripts de la page -->
+    <script src="../js/script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,149 @@
+{
+    "nom": "Quel parent êtes-vous ?",
+    "questions": [
+        {
+            "question": "Comment préparez-vous les journées en famille ?",
+            "reponses": {
+                "Reponse 1": [
+                    "Tout est planifié, heure par heure",
+                    3
+                ],
+                "Reponse 2": [
+                    "J'ai un programme précis, avec quelques ajustements",
+                    2
+                ],
+                "Reponse 3": [
+                    "J'ai une idée générale de la journée",
+                    1
+                ],
+                "Reponse 4": [
+                    "J'improvise selon l'envie du moment",
+                    0
+                ]
+            },
+            "poids": 3
+        },
+        {
+            "question": "Comment gérez-vous les repas et les courses de la semaine ?",
+            "reponses": {
+                "Reponse 1": [
+                    "Menus et listes préparés à l'avance pour toute la semaine",
+                    3
+                ],
+                "Reponse 2": [
+                    "Je prévois la plupart des repas",
+                    2
+                ],
+                "Reponse 3": [
+                    "Je prévois quelques repas et je complète au fil de l'eau",
+                    1
+                ],
+                "Reponse 4": [
+                    "Je m’adapte au quotidien.",
+                    0
+                ]
+            },
+            "poids": 2
+        },
+        {
+            "question": "Quelle place occupe l'agenda familial (rendez-vous, activités, devoirs) ?",
+            "reponses": {
+                "Reponse 1": [
+                    "Il est indispensable, je le consulte plusieurs fois par jour",
+                    3
+                ],
+                "Reponse 2": [
+                    "Je le consulte régulièrement",
+                    2
+                ],
+                "Reponse 3": [
+                    "Je le consulte de temps en temps",
+                    1
+                ],
+                "Reponse 4": [
+                    "Je n'en ai pas vraiment besoin",
+                    0
+                ]
+            },
+            "poids": 2
+        },
+        {
+            "question": "Que se passe-t-il quand un imprévu bouleverse votre programme ?",
+            "reponses": {
+                "Reponse 1": [
+                    "Ça me stresse, j'ai du mal à m'adapter",
+                    3
+                ],
+                "Reponse 2": [
+                    "Je réorganise vite tout le programme",
+                    2
+                ],
+                "Reponse 3": [
+                    "Je m'adapte sans trop de difficulté",
+                    1
+                ],
+                "Reponse 4": [
+                    "Je profite de l'imprévu",
+                    0
+                ]
+            },
+            "poids": 3
+        },
+        {
+            "question": "Comment préparez-vous les matins avant l'école ?",
+            "reponses": {
+                "Reponse 1": [
+                    "Tout est prêt la veille, jusqu'au moindre détail",
+                    3
+                ],
+                "Reponse 2": [
+                    "Je prépare l'essentiel la veille",
+                    2
+                ],
+                "Reponse 3": [
+                    "Je prépare un peu le matin même",
+                    1
+                ],
+                "Reponse 4": [
+                    "On s'organise sur le moment",
+                    0
+                ]
+            },
+            "poids": 1
+        }
+    ],
+    "resultats": [
+        {
+            "profil": "Parent spontané",
+            "description": "Vous préférez vivre au rythme du moment et vous aimez laisser de la place à l'improvisation. Pensez simplement à anticiper l'essentiel pour éviter les imprévus de dernière minute.",
+            "ressources": [
+                "PlanningHebdomadaire",
+                "Checklist"
+            ]
+        },
+        {
+            "profil": "Parent prévoyant",
+            "description": "Vous anticipez ce qui compte tout en gardant de la souplesse. Vous avez trouvé un bon équilibre entre organisation et liberté.",
+            "ressources": [
+                "PlanningFamilial",
+                "CalendrierAnniversaires"
+            ]
+        },
+        {
+            "profil": "Parent organisé",
+            "description": "Vous aimez que les choses soient prévues et vous avez de bons repères pour la vie de famille. Gardez un peu de souplesse pour que l'imprévu reste facile à vivre.",
+            "ressources": [
+                "TachesMenageres",
+                "AutonomieEnfants"
+            ]
+        },
+        {
+            "profil": "Parent ultra-planificateur",
+            "description": "Vous prévoyez presque tout et rien ne vous échappe. Cette organisation rassure toute la famille, mais lâcher un peu de contrôle vous ferait gagner en sérénité.",
+            "ressources": [
+                "BienEtreParents",
+                "TempsEnFamille"
+            ]
+        }
+    ]
+}

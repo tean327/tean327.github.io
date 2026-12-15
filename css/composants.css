@@ -1,0 +1,264 @@
+/*
+ * Fichier : composants.css
+ * Rôle : définir les styles des composants (boutons, cartes, labels, éléments communs entre les pages)
+ */
+
+/*--------Lien de retour vers la page d'origine---------*/
+#retourner {
+    align-self: flex-start;
+    margin-left: 2rem;
+    margin-top: 2rem;
+    text-decoration: none;
+    color: var(--couleur-principale);
+}
+
+/*-----------------------Boutons-----------------------*/
+/* Style commun entre tout les boutons (sauf du menu mobile) */
+a.bouton-navigation,
+a.bouton-navigation-secondaire,
+button:not(.menu-mobile) {
+    display: inline-block;
+    font-family: var(--police-principale);
+    font-weight: 700;
+    color: var(--couleur-fond);
+    border-radius: 40px;
+    width: fit-content;
+    border: none;
+    text-decoration: none;
+    padding-inline: clamp(0.75rem, 0.5rem + 1vw, 2rem);
+    padding-block: clamp(0.4rem, 0.25rem + 0.5vw, 1rem);
+    background-color: var(--couleur-principale);
+    font-size: clamp(1.25rem, 0.5rem + 0.7vw, 1.75rem);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+    cursor: pointer;
+    white-space: normal;
+    text-align: center;
+
+}
+
+/* Les boutons secondaires */
+a.bouton-navigation-secondaire {
+    color: var(--couleur-fond);
+    background-color: var(--couleur-pilier-decharger);
+    border: none;
+}
+
+/* Boutons dans les appareils avec souris */
+@media (hover: hover) {
+    .bouton-navigation {
+        transition: scale 0.5s ease, background-color 0.35s ease;
+    }
+
+    .bouton-navigation:hover {
+        background-color: #3F4F94;
+        scale: 1.03;
+    }
+
+    a.bouton-navigation-secondaire {
+        font-size: clamp(0.875rem, 0.5rem + 0.5vw, 1.75rem);
+        color: var(--couleur-principale);
+        background-color: transparent;
+        border: 2px solid var(--couleur-pilier-decharger);
+        transition: scale 0.5s ease, color 0.25s ease;
+    }
+
+    .bouton-navigation-secondaire:hover {
+        color: var(--couleur-fond);
+        background-color: var(--couleur-pilier-decharger);
+        scale: 1.03;
+    }
+}
+/*-----------------------------------------------------*/
+
+/*----------------Label "Prochainement"----------------*/
+.label-a-venir {
+    align-self: flex-start;
+    padding: 0.3rem 0.9rem;
+    margin: 0.2rem;
+    background-color: var(--couleur-pilier-respirer);
+    color: var(--couleur-principale);
+    font-family: var(--police-principale);
+    font-size: clamp(0.25rem, 0.25rem + 3vw, 2rem);
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    /* espace entre les lettres */
+    margin-top: 0;
+}
+/*-----------------------------------------------------*/
+
+/*------Blocs essai gratuit et formulaires courts------*/
+.essai-gratuit,
+.formulaire-court {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--couleur-secondaire);
+    color: var(--couleur-principale);
+    text-align: center;
+    padding: 2rem 2rem;
+    border-radius: 40px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    width: min(clamp(40rem, 20rem + 20vw, 50rem), 90vw);
+    aspect-ratio: 3/1;
+}
+
+/* Enlève les marges de tous les éléments dans le bloc */
+.essai-gratuit>*,
+.formulaire-court>* {
+    margin: 0;
+}
+/*-----------------------------------------------------*/
+
+/*----------------Couleurs des piliers-----------------*/
+
+/* Couleur de chaque pilier */
+.decharger {
+    background-color: var(--couleur-pilier-decharger);
+}
+
+.clarifier {
+    background-color: var(--couleur-pilier-clarifier);
+}
+
+.partager {
+    background-color: var(--couleur-pilier-partager);
+}
+
+.respirer {
+    background-color: var(--couleur-pilier-respirer);
+}
+
+/* Couleur de chaque pilier avec transparence*/
+.decharger-transparent {
+    background-color: color-mix(in srgb, var(--couleur-pilier-decharger) 70%, transparent);
+}
+
+.clarifier-transparent {
+    background-color: color-mix(in srgb, var(--couleur-pilier-clarifier) 70%, transparent);
+}
+
+.partager-transparent {
+    background-color: color-mix(in srgb, var(--couleur-pilier-partager) 70%, transparent);
+}
+
+.respirer-transparent {
+    background-color: color-mix(in srgb, var(--couleur-pilier-respirer) 70%, transparent);
+}
+/*-----------------------------------------------------*/
+
+/*------------------------Schéma-----------------------*/
+.schema {
+    --espace: clamp(1rem, -1rem + 10vw, 10rem);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    margin-inline: auto;
+    margin-bottom: 1rem;
+    width: 100%;
+}
+
+.schema,
+.schema *,
+.schema *::before,
+.schema *::after {
+    box-sizing: border-box;
+}
+
+/* Disposition verticale des étapes */
+.schema ul {
+    list-style: none;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 0;
+    margin: 0 auto;
+    width: 100%;
+}
+
+/* Ligne central du schéma */
+.schema ul::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    width: 6px;
+    background: var(--couleur-principale);
+    transform: translateX(-50%);
+}
+
+/* Mise en forme des titres et des paragraphes */
+.schema>h2 {
+    text-align: center;
+}
+
+.schema h3 {
+    position: relative;
+    margin: 0 0 0.5rem 0;
+    padding-bottom: 0.6rem;
+    font-size: clamp(0.875rem, 0.75rem + 1.5vw, 3.875rem);
+}
+
+.schema p {
+    font-size: clamp(0.75rem, 0.5rem + 1.5vw, 3.75rem);
+    margin-block: 0;
+}
+
+/* Positionnement alterné des étapes */
+.schema ul>li {
+    width: 50%;
+    margin-bottom: 2rem;
+}
+
+.schema ul>:nth-child(2n+1) {
+    margin-left: 50%;
+    padding-left: var(--espace);
+
+}
+
+.schema ul>:nth-child(2n+1) p {
+    margin-right: 1rem;
+}
+
+.schema ul>:nth-child(2n) {
+    padding-right: var(--espace);
+
+}
+
+.schema ul>:nth-child(2n) p {
+    margin-left: 1rem;
+}
+
+.schema ul>:nth-child(2n)>h3,
+.schema ul>:nth-child(2n)>p {
+    text-align: right;
+}
+
+.schema ul>:nth-child(2n+1)>h3,
+.schema ul>:nth-child(2n+1)>p {
+    text-align: left;
+}
+
+/* Traits horizontaux des étapes */
+.schema h3::after {
+    content: "";
+    position: absolute;
+    height: 6px;
+    bottom: 0;
+    width: calc(var(--espace) + 2.5rem);
+    background: var(--couleur-principale);
+}
+
+.schema ul>li:nth-child(2n+1)>h3::after {
+    left: calc(-1 * var(--espace));
+}
+
+.schema ul>li:nth-child(2n)>h3::after {
+    right: calc(-1 * var(--espace));
+}
+/*-----------------------------------------------------*/

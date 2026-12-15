@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Découvrez les offres de Ce Que Je Porte : essai gratuit de 30 jours, abonnement mensuel ou abonnement annuel.">
+    <title>Essai Gratuit et abonnements</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/pages/essaiGratuitAbonnements.css">
+    <link rel="icon" type="image/webp" href="img/logoTemporaireSansTexte.svg">
+</head>
+
+<body>
+    <!--Conteneur qui permet de maintenir l'entête et la barre de navigation en haut de la page-->
+    <div class="conteneur-principal">
+
+        <!-- Entête : logo et menu de navigation -->
+        <header class="entete-et-navigation">
+            <a href="index.html" class="texte-logo">
+                <img class="logo" src="img/logoTemporaire.png" alt="Logo Ce Que Je Porte">
+            </a>
+
+            <!-- Menu de navigation : liens à gauche, boutons d'action à droite -->
+            <nav class="menu-ferme">
+                <div class="nav-gauche">
+                    <!-- Même name sur les deux <details> : un seul reste ouvert à la fois, sans JavaScript -->
+                    <details class="sous-menu" name="menu-nav">
+                        <summary>Découvrir</summary>
+                        <ul>
+                            <li><a href="application.html">L'application</a></li>
+                            <li><a href="communaute.html">Communauté (Bientôt)</a></li>
+                            <li><a href="devenirMamanAmbassadrice.html">Devenir maman ambassadrice</a></li>
+                            <li><a href="aPropos.html">A propos</a></li>
+                        </ul>
+                    </details>
+                    <details class="sous-menu" name="menu-nav">
+                        <summary>Ressources</summary>
+                        <ul>
+                            <li><a href="">Ressources gratuites</a></li>
+                            <li><a href="boutique.html">Boutique</a></li>
+                            <li><a href="">Blog</a></li>
+                        </ul>
+                    </details>
+                    <a href="contact.html">Contact</a>
+                    <a href="quiz.html">Quiz</a>
+                </div>
+                <div class="nav-droite">
+                    <a href="enCours.html" class="bouton-navigation">Mon espace</a>
+                    <a href="essaiGratuitAbonnements.html" class="bouton-navigation">Téléchargez l'app</a>
+                </div>
+            </nav>
+            <!-- Bouton du menu pour mobile -->
+            <button class="menu-mobile" id="btn-menu-mobile">≡</button>
+        </header>
+
+        <!-- Contenue principal de la page-->
+        <main>
+            <h1 class="titre-page">Nos offres &amp; abonnements</h1>
+
+            <!-- Liste des 3 offres : 3 colonnes sur ordinateur, 1 colonne sur mobile -->
+            <ul class="liste-offres">
+                <li>
+                    <article class="carte-offre">
+                        <img class="carte-offre-icone" src="img/Placeholder.webp" alt="Icône de l'offre Découverte">
+                        <h2>Découverte</h2>
+                        <p class="carte-offre-prix">0 €</p>
+                        <p class="carte-offre-periode">Essai gratuit de 30 jours</p>
+                        <p class="carte-offre-description">Découvrez les fonctionnalités de la plateforme.</p>
+                        <a class="bouton-navigation" href="inscription.html?offre=essai">Commencer</a>
+                        <!-- Trait de séparation puis détails de l'offre -->
+                        <hr class="carte-offre-separateur">
+                        <ul class="carte-offre-details">
+                            <li>Accès à l'application pendant 30 jours</li>
+                            <li>Pour tester à votre rythme</li>
+                        </ul>
+                    </article>
+                </li>
+                <li>
+                    <article class="carte-offre">
+                        <img class="carte-offre-icone" src="img/Placeholder.webp" alt="Icône de l'offre Mensuel">
+                        <h2>Mensuel</h2>
+                        <p class="carte-offre-prix">9,99 €</p>
+                        <p class="carte-offre-periode">Par mois</p>
+                        <p class="carte-offre-description">Profitez de tous les avantages.</p>
+                        <a class="bouton-navigation" href="inscription.html?offre=mensuel">Choisir</a>
+                        <!-- Trait de séparation puis détails de l'offre (contenu provisoire) -->
+                        <hr class="carte-offre-separateur">
+                        <ul class="carte-offre-details">
+                            <li>Tous les avantages de l'application</li>
+                            <li>Paiement chaque mois</li>
+                        </ul>
+                    </article>
+                </li>
+                <li>
+                    <article class="carte-offre">
+                        <img class="carte-offre-icone" src="img/Placeholder.webp" alt="Icône de l'offre Annuel">
+                        <h2>Annuel</h2>
+                        <p class="carte-offre-prix">119,88 €</p>
+                        <p class="carte-offre-periode">Par an</p>
+                        <p class="carte-offre-description">Un engagement sur l'année pour profiter sereinement du
+                            service.</p>
+                        <a class="bouton-navigation" href="inscription.html?offre=annuel">Choisir</a>
+                        <!-- Trait de séparation puis détails de l'offre (contenu provisoire) -->
+                        <hr class="carte-offre-separateur">
+                        <ul class="carte-offre-details">
+                            <li>Tous les avantages de l'application</li>
+                            <li>Paiement une fois par an</li>
+                        </ul>
+                    </article>
+                </li>
+            </ul>
+
+        </main>
+    </div>
+    <!-- Pied de page : liens du site, informations légales et réseaux sociaux -->
+    <footer>
+        <!-- Colonnes de liens -->
+        <div class="footer-colonnes">
+            <div class="footer-marque">
+                <a href="index.html">
+                    <img class="logo" src="img/logoTemporaire.png" alt="Logo Ce Que Je Porte">
+                </a>
+            </div>
+            <div class="colonne">
+                <ul>
+                    <li><a href="application.html">L'application</a></li>
+                    <li><a href="communaute.html">Communauté</a></li>
+                    <li><a href="#">Ressources gratuites</a></li>
+                    <li><a href="devenirMamanAmbassadrice.html">Devenir maman ambassadrice</a></li>
+                </ul>
+            </div>
+            <div class="colonne">
+                <ul>
+                    <li><a href="enCours.html">FAQ</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="aPropos.html">À propos</a></li>
+                </ul>
+            </div>
+            <div class="colonne">
+                <ul>
+                    <li><a href="cgv.html">CGV</a></li>
+                    <li><a href="cookies.html">Cookies</a></li>
+                    <li><a href="confidentialite.html">Confidentialité</a></li>
+                    <li><a href="mentionsLegales.html">Mentions légales</a></li>
+                </ul>
+            </div>
+        </div>
+        <!-- Liens vers les réseaux sociaux -->
+        <div class="footer-reseaux">
+            <p class="footer-reseaux-titre">Rejoignez-nous !</p>
+            <ul class="liste-reseaux">
+                <li>
+                    <a href="#">
+                        <img src="img/icones/youtube.svg" alt="YouTube">
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <img src="img/icones/facebook.svg" alt="Facebook">
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <img src="img/icones/tiktok.svg" alt="TikTok">
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <img src="img/icones/instagram.svg" alt="Instagram">
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <img src="img/icones/x.svg" alt="X">
+                    </a>
+                </li>
+            </ul>
+        </div>
+        <p class="footer-copyright">&copy; 2026 Ce Que Je Porte. Tous droits réservés.</p>
+    </footer>
+
+    <!-- Scripts de la page -->
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

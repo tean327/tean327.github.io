@@ -1,0 +1,151 @@
+{
+    
+    "nom": "Quel est votre niveau de charge mentale ?",
+    "questions": [
+        {
+            "question": "Qui planifie les rendez-vous ?",
+            "reponses": {
+                "Reponse 1": [
+                    "Presque toujours moi",
+                    3
+                ],
+                "Reponse 2": [
+                    "Plutôt moi",
+                    2
+                ],
+                "Reponse 3": [
+                    "On se partage",
+                    1
+                ],
+                "Reponse 4": [
+                    "Rarement moi",
+                    0
+                ]
+            },
+            "poids": 3
+        },
+        {
+            "question": "Qui pense aux repas et aux courses ?",
+            "reponses": {
+                "Reponse 1": [
+                    "Toujours moi",
+                    3
+                ],
+                "Reponse 2": [
+                    "Souvent moi",
+                    2
+                ],
+                "Reponse 3": [
+                    "À tour de rôle",
+                    1
+                ],
+                "Reponse 4": [
+                    "Pas moi",
+                    0
+                ]
+            },
+            "poids": 2
+        },
+        {
+            "question": "Avez-vous peur d’oublier quelque chose d’important ?",
+            "reponses": {
+                "Reponse 1": [
+                    "Tous les jours",
+                    3
+                ],
+                "Reponse 2": [
+                    "Rarement",
+                    1
+                ],
+                "Reponse 3": [
+                    "Jamais",
+                    0
+                ]
+            },
+            "poids": 3
+        },
+        {
+            "question": "Quand vous déléguez, devez-vous expliquer ou vérifier ?",
+            "reponses": {
+                "Reponse 1": [
+                    "Toujours",
+                    3
+                ],
+                "Reponse 2": [
+                    "Souvent",
+                    2
+                ],
+                "Reponse 3": [
+                    "Parfois",
+                    1
+                ],
+                "Reponse 4": [
+                    "Non",
+                    0
+                ]
+            },
+            "poids": 1
+        },
+        {
+            "question": "Combien de temps avez-vous pour vous chaque semaine ?",
+            "reponses": {
+                "Reponse 1": [
+                    "Aucun",
+                    3
+                ],
+                "Reponse 2": [
+                    "Moins d'une heure",
+                    2
+                ],
+                "Reponse 3": [
+                    "De 1 à 3 heures",
+                    1
+                ],
+                "Reponse 4": [
+                    "Plus de 3 heures",
+                    0
+                ]
+            },
+            "poids": 2
+        },
+        {
+            "question": "Le soir, vos pensées tournent-elles autour de ce qu'il reste à faire demain ?",
+            "reponses": {
+                "Reponse 1": [
+                    "Presque toujours",
+                    3
+                ],
+                "Reponse 2": [
+                    "Souvent",
+                    2
+                ],
+                "Reponse 3": [
+                    "Parfois",
+                    1
+                ],
+                "Reponse 4": [
+                    "Jamais",
+                    0
+                ]
+            },
+            "poids": 4
+        }
+    ],
+    "resultats" : [
+        {
+            "profil" : "Charge légère",
+            "description" : "Vous gérez bien l’équilibre. La charge est répartie et vous gardez du temps pour vous.",
+            "ressources" : ["planningFamilial", "CalendrierAnniversaires"]
+        },
+        {
+            "profil" : "Charge modérée",
+            "description" : "Vous portez une bonne partie de l’organisation du foyer. Ce n’est pas encore l’épuisement, mais mieux répartir maintenant vous évitera d’y arriver.",
+            "ressources" : ["Checklist", "TachesMenageres"]
+        },
+        {
+            "profil" : "Charge élevée",
+            "description" : "Vous êtes en première ligne sur presque tout, et ça pèse. Ce n’est pas un manque d’organisation de votre part, la charge est mal répartie.",
+            "ressources" : ["MiniGuideMaTeteDeborde", "AutonomieEnfants"]
+        }
+    ]
+}
