@@ -5,27 +5,19 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="">
-    <title>Ce Que Je Porte: Devenir Maman ambassadrice</title>
-    <link rel="stylesheet" href="css/bases.css">
-    <link rel="stylesheet" href="css/structure.css">
-    <link rel="stylesheet" href="css/composants.css">
+    <title>Ce Que Je Porte: </title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/pages/formulairesConfirmation.css">
     <link rel="icon" type="image/webp" href="img/logoTemporaireSansTexte.svg">
-
-    <style>
-        .pasLogin {
-            display: none;
-        }
-    </style>
 </head>
 
 <body>
     <!--Conteneur qui permet de maintenir l'entête et la barre de navigation en haut de la page-->
     <div class="conteneur-principal">
-
         <!-- Entête : logo et menu de navigation -->
         <header class="entete-et-navigation">
             <a href="index.html" class="texte-logo">
-                <img class="logo" src="img/logo.webp" alt="Logo Ce Que Je Porte">
+                <img class="logo" src="img/logoTemporaire.png" alt="Logo Ce Que Je Porte">
             </a>
 
             <!-- Menu de navigation : liens à gauche, boutons d'action à droite -->
@@ -44,65 +36,96 @@
                     <details class="sous-menu" name="menu-nav">
                         <summary>Ressources</summary>
                         <ul>
-                            <li><a href="">Ressources gratuites</a></li>
-                            <li><a href="">Boutique</a></li>
-                            <li><a href="">Blog</a></li>
+                            <li><a href="ressourcesGratuites.html">Ressources gratuites</a></li>
+                            <li><a href="boutique.html">Boutique</a></li>
+                            <li><a href="blog.html">Blog</a></li>
                         </ul>
                     </details>
-                    <a href="">Quiz</a>
+                    <a href="contact.html">Contact</a>
+                    <a href="quiz.html">Quiz</a>
                 </div>
                 <div class="nav-droite">
-                    <a class="bouton-navigation">Mon espace</a>
+                    <a href="#" class="bouton-navigation">Mon espace</a>
                     <a href="essaiGratuitAbonnements.html" class="bouton-navigation">Téléchargez l'app</a>
                 </div>
             </nav>
-
-
             <!-- Menu pour mobile -->
             <button class="menu-mobile" id="btn-menu-mobile">≡</button>
         </header>
-        <main>
-            <form action="#" id="loginForm">
-                <input type="text" name="nomUtilisateur" placeholder="Nom d'utilisateur" />
-                <input type="email" name="email" placeholder="Email" />
-                <input type="password" name="mdp" placeholder="Mot de passe" />
-                <input type="submit" name="submitBouton" id="submitBouton" />
-            </form>
 
-            <h1 class="pasLogin">JE SUIS CONNECTE</h1>
+        <main>
+            <a id="retourner" href="boutique.html">&lt; Retour à l'acceuil</a>
+            <h1 class="titre-page">Connexion</h1>
+
+            <!-- Formulaire par étapes -->
+            <form id="loginForm" class="formulaire-etapes" data-type="boutique" novalidate>
+
+                <!-- infos -->
+                <fieldset class="etape">
+                    <legend class="etape-titre">Vos informations</legend>
+                    <label class="champ">
+                        <span>Nom</span>
+                        <input type="text" name="nom" autocomplete="family-name" required>
+                    </label>
+                    <label class="champ">
+                        <span>Prénom</span>
+                        <input type="text" name="prenom" autocomplete="given-name" required>
+                    </label>
+                    <label class="champ">
+                        <span>Email</span>
+                        <input type="email" name="email" autocomplete="email" required>
+                    </label>
+                    <label class="champ">
+                        <span>Téléphone (facultatif)</span>
+                        <input type="tel" name="telephone" autocomplete="tel">
+                    </label>
+                </fieldset>
+
+                <p class="mention-donnees">Pour traiter votre commande, nous collectons vos données personnelles. <a
+                        href="confidentialite.html">Lire la suite de l'information.</a></p>
+
+                <!-- Boutons : JS ce qui convient pour l'étape -->
+                <p class="boutons-formulaire">
+                    <button type="submit" class="bouton-valider bouton-navigation">Je valide</button>
+                </p>
+            </form>
         </main>
     </div>
+
+    <!-- Pied de page : liens du site, informations légales et réseaux sociaux -->
     <footer>
+        <!-- Colonnes de liens -->
         <div class="footer-colonnes">
             <div class="footer-marque">
                 <a href="index.html">
-                    <img class="logo" src="img/logo-fond-sombre.webp" alt="Logo Ce Que Je Porte">
+                    <img class="logo" src="img/logoTemporaire.png" alt="Logo Ce Que Je Porte">
                 </a>
             </div>
             <div class="colonne">
                 <ul>
                     <li><a href="application.html">L'application</a></li>
                     <li><a href="communaute.html">Communauté</a></li>
-                    <li><a href="#">Ressources gratuites</a></li>
-                    <li><a href="#">Devenir maman ambassadrice</a></li>
+                    <li><a href="ressourcesGratuites.html">Ressources gratuites</a></li>
+                    <li><a href="devenirMamanAmbassadrice.html">Devenir maman ambassadrice</a></li>
                 </ul>
             </div>
             <div class="colonne">
                 <ul>
-                    <li><a href="#">FAQ</a></li>
-                    <li><a href="#">Contact</a></li>
-                    <li><a href="#">À propos</a></li>
+                    <li><a href="enCours.html">FAQ</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="aPropos.html">À propos</a></li>
                 </ul>
             </div>
             <div class="colonne">
                 <ul>
-                    <li><a href="#">CGV</a></li>
-                    <li><a href="#">Cookies</a></li>
-                    <li><a href="#">Confidentialité</a></li>
-                    <li><a href="#">Mentions légales</a></li>
+                    <li><a href="cgv.html">CGV</a></li>
+                    <li><a href="cookies.html">Cookies</a></li>
+                    <li><a href="confidentialite.html">Confidentialité</a></li>
+                    <li><a href="mentionsLegales.html">Mentions légales</a></li>
                 </ul>
             </div>
         </div>
+        <!-- Liens vers les réseaux sociaux -->
         <div class="footer-reseaux">
             <p class="footer-reseaux-titre">Rejoignez-nous !</p>
             <ul class="liste-reseaux">
@@ -136,7 +159,9 @@
         <p class="footer-copyright">&copy; 2026 Ce Que Je Porte. Tous droits réservés.</p>
     </footer>
 
+    <!-- Scripts de la page -->
     <script src="js/script.js"></script>
+    <script src="js/login.js"></script>
 </body>
 
 </html>

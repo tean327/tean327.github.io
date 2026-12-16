@@ -4,6 +4,15 @@
  */
 
 
+/* Fermer tous les 'details' qui sont ouvert au clique */
+document.addEventListener("click", (evenement) => {
+    document.querySelectorAll("details[open]").forEach(detail => {
+        if (!detail.contains(evenement.target)) {
+            detail.open = false;
+        }
+    });
+});
+
 /* ---------- Menu Mobile ---------- */
 let nbClick = 0;
 
@@ -12,7 +21,7 @@ let nbClick = 0;
  */
 function MenuClick() {
     var menu = document.querySelector(".entete-et-navigation>nav");
-    if(++nbClick % 2 == 0) FermetureMenu(menu);
+    if (++nbClick % 2 == 0) FermetureMenu(menu);
     else OuvertureMenu(menu);
 }
 
@@ -37,34 +46,3 @@ function FermetureMenu(menu) {
 }
 
 document.getElementById("btn-menu-mobile").addEventListener('click', MenuClick);
-
-function login(event) {
-    event.preventDefault();
-    alert("hello");
-    var form = document.querySelector(".login");
-    //On se connecte
-    sessionStorage.setItem("isConnect", "true");
-
-    //Rechargement de la page vers login.html
-    window.location.href = "login.html";
-}
-
-function checkIfUserIsLogged() {
-    //Création du bool qui store si on est connecter ou pas
-    const isConnect = sessionStorage.getItem("isConnect") === "true";
-
-    if (isConnect) {
-        //On enlève le class pasLogin a tous les éléments qui la possède
-        document.querySelectorAll('.pasLogin').forEach(element =>
-        element.classList.remove("pasLogin"));
-    } 
-    else {
-    }
-}
-
-checkIfUserIsLogged();
-
-const form = document.getElementById("loginForm");
-if (form) {                              
-    form.addEventListener("submit", login);
-}

@@ -52,7 +52,7 @@
 
 /* Icône de l'offre (en haut à gauche) */
 .carte-offre-icone {
-    width: clamp(2.5rem, 4vw, 5rem);
+    width: clamp(5rem, 4vw, 6rem);
     height: auto;
 }
 
