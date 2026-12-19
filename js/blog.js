@@ -111,7 +111,7 @@ function afficherArticles(articles) {
 
     const lien = document.createElement("a");
     lien.classList.add("blog-carte-lien");
-    lien.href = article.lien;
+    lien.href = `affichageArticle.html?article=${article.id}`;
 
     const imageConteneur = document.createElement("figure");
     imageConteneur.classList.add("blog-carte-image");
@@ -125,10 +125,13 @@ function afficherArticles(articles) {
     image.src = article.image;
     image.alt = article.titre;
     imageConteneur.append(image);
+
+    const resume = document.createElement("p");
+    resume.textContent = article.resume;
     
 
     // Assemblage des éléments
-    lien.append(imageConteneur, titre);
+    lien.append(imageConteneur, titre, resume);
     carte.append(lien);
 
     // Identifier le premier article pour le scroll

@@ -3,10 +3,237 @@
  * Rôle : Style de la page représentant un exemple d'article
  */
 
-main{
+main {
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     padding: 2rem;
+    gap: 2rem;
 }
+
+/*-----------------Styles des blocs : fond-----------------*/
+.fond-rose {
+    background-color: var(--couleur-pilier-decharger);
+}
+
+.fond-lavande {
+    background-color: var(--couleur-secondaire);
+}
+
+.fond-vert {
+    background-color: var(--couleur-pilier-partager);
+}
+
+.fond-creme {
+    background-color: var(--couleur-fond);
+}
+
+.fond-bleu {
+    background-color: var(--couleur-pilier-clarifier);
+}
+
+.fond-peche {
+    background-color: var(--couleur-pilier-respirer);
+}
+
+.fond-marine {
+    background-color: var(--couleur-principale);
+}
+
+.fond-blanc {
+    background-color: white;
+}
+
+.fond-perso {
+    background-color: var(--fond);
+}
+
+/*-----------------------------------------------------------*/
+
+/*-----------------Styles des blocs : bordure-----------------*/
+.bordure-rose {
+    border: 3px solid var(--couleur-pilier-decharger);
+}
+
+.bordure-lavande {
+    border: 3px solid var(--couleur-secondaire);
+}
+
+.bordure-vert {
+    border: 3px solid var(--couleur-pilier-partager);
+}
+
+.bordure-creme {
+    border: 3px solid var(--couleur-fond);
+}
+
+.bordure-bleu {
+    border: 3px solid var(--couleur-pilier-clarifier);
+}
+
+.bordure-peche {
+    border: 3px solid var(--couleur-pilier-respirer);
+}
+
+.bordure-marine {
+    border: 3px solid var(--couleur-principale);
+}
+
+.bordure-blanc {
+    border: 3px solid white;
+}
+
+.bordure-perso {
+    border: 3px solid var(--bordure);
+}
+
+/*-----------------------------------------------------------*/
+
+/*-----------------Styles des blocs : couleur de texte-----------------*/
+.texte-rose {
+    color: var(--couleur-pilier-decharger);
+}
+
+.texte-lavande {
+    border: var(--couleur-secondaire);
+}
+
+.texte-vert {
+    border: var(--couleur-pilier-partager);
+}
+
+.texte-creme {
+    border: var(--couleur-fond);
+}
+
+.texte-bleu {
+    color: var(--couleur-pilier-clarifier);
+}
+
+.texte-peche {
+    color: var(--couleur-pilier-respirer);
+}
+
+.texte-marine {
+    color: var(--couleur-principale);
+}
+
+.texte-blanc {
+    color: white;
+}
+
+.texte-perso {
+    color: var(--texte);
+}
+
+/*------------------------------------------------------------------------*/
+
+
+/*-----------------Styles des blocs : fond-----------------*/
+.souligner-rose {
+    text-decoration: underline;
+    text-decoration-color: var(--couleur-pilier-decharger);
+}
+
+.souligner-lavande {
+    text-decoration: underline;
+    text-decoration-color: var(--couleur-secondaire);
+}
+
+.souligner-vert {
+    text-decoration: underline;
+    text-decoration-color: var(--couleur-pilier-partager);
+}
+
+.souligner-creme {
+    text-decoration: underline;
+    text-decoration-color: var(--couleur-fond);
+}
+
+.souligner-bleu {
+    text-decoration: underline;
+    text-decoration-color: var(--couleur-pilier-clarifier);
+}
+
+.souligner-peche {
+    text-decoration: underline;
+    text-decoration-color: var(--couleur-pilier-respirer);
+}
+
+.souligner-marine {
+    text-decoration: underline;
+    text-decoration-color: var(--couleur-principale);
+}
+
+.souligner-blanc {
+    text-decoration: underline;
+    text-decoration-color: white;
+}
+
+.souligner-perso {
+    text-decoration: underline;
+    text-decoration-color: var(--fond);
+}
+
+/*-----------------------------------------------------------*/
+
+/*-----------------Styles des blocs : placement-----------------*/
+.placement-gauche {
+    margin-inline: 0 auto;
+    text-align: left;
+}
+
+.placement-centre {
+    margin-inline: auto;
+    text-align: center;
+}
+
+.placement-droite {
+    margin-inline: auto 0;
+    text-align: right;
+}
+/*--------------------------------------------------------------*/
+
+/*------------------Bloc de texte et image------------------*/
+.bloc-texte-image {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    padding: 1rem;
+}
+
+.bloc-texte-image > img {
+    flex: 1 1 calc(40% - 1rem);
+    min-width: 0;
+}
+
+.bloc-texte-image > p {
+    flex: 1 1 calc(40% - 1rem);
+    min-width: 0;
+}
+/*-----------------------------------------------------------*/
+
+/*-------------------Tableau-------------------*/
+table{
+    border: 2px solid var(--couleur-principale);
+}
+
+th{
+    border: 2px solid var(--couleur-principale);
+    padding: 1rem;
+}
+
+td{
+    border: 2px solid var(--couleur-principale);
+    padding: 1rem;
+}
+/*---------------------------------------------*/
+
+/*-------------------Image-------------------*/
+.bloc-image{
+    max-width: 40%;
+}
+/*-------------------------------------------*/

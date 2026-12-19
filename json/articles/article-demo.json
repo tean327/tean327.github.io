@@ -1,0 +1,100 @@
+{
+    "article-demo": {
+        "titre": "Titre de l'article",
+        "date": "2026-12-19",
+        "blocs": [
+            {
+                "type": "titre",
+                "texte": "Titre principal",
+                "style": {
+                    "bordure": "#1E2A59",
+                    "fond": "#FFF7F0",
+                    "placement": "centre"
+                }
+            },
+            {
+                "type": "texte",
+                "texte": "Ceci est un paragraphe",
+                "style": {
+                    "texte": "#1E2A59"
+                }
+            },
+            {
+                "type": "sous-titre1",
+                "texte": "Sous-titre de niveau 1",
+                "style": {
+                    "fond": "rose",
+                    "bordure": "#F7B6C2"
+                }
+            },
+            {
+                "type": "texte-image",
+                "texte": "Ceci est un paragraphe",
+                "image": {
+                    "source": "img/Placeholder.webp",
+                    "texte-alternatif": "Image placeholder"
+                },
+                "style": {
+                    "fond": "lavande",
+                    "bordure": "peche",
+                    "placement": "centre"
+                }
+            },
+            {
+                "type": "sous-titre2",
+                "texte": "Sous-titre de niveau 2",
+                "style": {
+                    "souligner": "#C9B4E6"
+                }
+            },
+            {
+                "type": "image",
+                "source": "img/Placeholder.webp",
+                "texte-alternatif": "Image placeholder",
+                "style": {
+                    "bordure": "vert",
+                    "placement": "centre"
+                }
+            },
+            {
+                "type": "sous-titre3",
+                "texte": "Sous-titre de niveau 3",
+                "style": {
+                    "fond": "creme",
+                    "texte": "marine"
+                }
+            },
+            {
+                "type": "texte",
+                "texte": "Ceci est un paragraphe",
+                "style": {
+                    "fond": "#D9E7F5",
+                    "souligner": "rose"
+                }
+            },
+            {
+                "type": "sous-titre4",
+                "texte": "Sous-titre de niveau 4",
+                "style": {
+                    "souligner": "vert",
+                    "placement": "droite"
+                }
+            },
+            {
+                "type": "tableau",
+                "colonnes": ["Colonne 1", "Colonne 2", "Colonne 3"],
+                "lignes": [
+                    ["Valeur 1", "Valeur 2", "Valeur 3"],
+                    ["Valeur 4", "Valeur 5", "Valeur 6"],
+                    ["Valeur 7", "Valeur 8", "Valeur 9"]
+                ],
+                "style": {
+                    "fond": "blanc",
+                    "bordure": "#1E2A59",
+                    "texte": "marine",
+                    "placement": "centre"
+                }
+            }
+        ]
+    }
+}

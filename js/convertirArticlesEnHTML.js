@@ -1,0 +1,140 @@
+/**
+ * 
+ */
+const params = new URLSearchParams(window.location.search);
+
+const COULEURS = ["rose", "lavande", "vert", "creme", "bleu", "peche", "marine", "blanc"];
+const PROPRIETES_COULEUR = ["fond", "bordure", "souligner", "texte"];
+const PLACEMENTS = ["gauche", "centre", "droite"];
+
+async function chargerArticle() {
+
+    const nomArticle = params.get("article");
+
+    var article = await fetch(`json/articles/${nomArticle}.json`);
+    if (!article.ok) throw new Error("Impossible de charger l'article");
+
+    // Conversion du contenu JSON en objet JavaScript
+    var data = await article.json();
+
+
+    convertirJSON(data[nomArticle]);
+}
+
+function convertirJSON(article) {
+
+    const main = document.querySelector("main");
+    main.replaceChildren();
+
+    const titrePage = document.createElement("h1");
+    titrePage.textContent = article.titre;
+    main.append(titrePage);
+
+
+    article.blocs.forEach((bloc) => {
+        let element;
+        switch (bloc.type) {
+            case "titre": {
+                element = document.createElement("h2");
+                element.textContent = bloc.texte;
+                break;
+            }
+            case "sous-titre1": {
+                element = document.createElement("h3");
+                element.textContent = bloc.texte;
+                break;
+            }
+            case "sous-titre2": {
+                element = document.createElement("h4");
+                element.textContent = bloc.texte;
+                break;
+            }
+            case "sous-titre3": {
+                element = document.createElement("h5");
+                element.textContent = bloc.texte;
+                break;
+            }
+            case "sous-titre4": {
+                element = document.createElement("h6");
+                element.textContent = bloc.texte;
+                break;
+            }
+            case "image": {
+                element = document.createElement("img");
+                element.src = bloc.source;
+                element.alt = bloc["texte-alternatif"] ? bloc["texte-alternatif"] : "";
+                break;
+            }
+            case "texte": {
+                element = document.createElement("p");
+                element.textContent = bloc.texte;
+                break;
+            }
+            case "texte-image": {
+                element = document.createElement("div");
+                element.classList.add("bloc-texte-image");
+
+                for (const [cle, valeur] of Object.entries(bloc)) {
+                    if (cle === "texte") {
+                        const texte = document.createElement("p");
+                        texte.textContent = valeur;
+                        element.append(texte);
+                    } else if (cle === "image") {
+                        const image = document.createElement("img");
+                        image.src = valeur.source;
+                        image.alt = valeur["texte-alternatif"] ?? "";
+                        element.append(image);
+                    }
+                }
+                break;
+            }
+            case "tableau": {
+                element = document.createElement("table");
+                const thead = document.createElement("thead");
+                const trh = document.createElement("tr");
+                bloc.colonnes.forEach(colonne => {
+                    const th = document.createElement("th");
+                    th.textContent = colonne;
+                    trh.append(th);
+                });
+                thead.append(trh);
+
+                const tbody = document.createElement("tbody");
+                bloc.lignes.forEach(ligne => {
+                    const tr = document.createElement("tr");
+                    ligne.forEach(cellule => {
+                        const td = document.createElement("td");
+                        td.textContent = cellule;
+                        tr.append(td);
+                    });
+                    tbody.append(tr);
+                });
+
+                element.append(thead);
+                element.append(tbody);
+                break;
+            }
+        }
+        element.classList.add("bloc-" + bloc.type);
+        appliquerStyle(element, bloc.style);
+        main.append(element);
+    });
+}
+
+function appliquerStyle(element, style = {}) {
+    Object.entries(style).forEach(([propriete, valeur]) => {
+        if (PROPRIETES_COULEUR.includes(propriete)) {
+            if (COULEURS.includes(valeur)) {
+                element.classList.add(`${propriete}-${valeur}`);
+            } else if (/^#[0-9a-f]{6}$/i.test(valeur)) {
+                element.classList.add(`${propriete}-perso`);
+                element.style.setProperty(`--${propriete}`, valeur);
+            }
+        } else if (propriete === "placement" && PLACEMENTS.includes(valeur)) {
+            element.classList.add(`placement-${valeur}`);
+        }
+    });
+}
+
+
+chargerArticle();
