@@ -3,6 +3,14 @@
  * Rôle : Gérer l'affichage des ressources gratuites et de la boutique
  */
 
+const toggleTri = document.querySelector(".tri-toggle");
+const optionsTri = document.querySelector("#tri-options");
+
+toggleTri.addEventListener("click", () => {
+    const ouvert = optionsTri.classList.toggle("ouvert");
+    toggleTri.setAttribute("aria-expanded", ouvert);
+});
+
 // Les fonctions de tri
 import {
     tierOrdreAlphabetiqueAZ,
@@ -96,7 +104,7 @@ function afficherCartes(ressources) {
 
         const piedCarte = document.createElement("div");
         piedCarte.classList.add("pied-carte");
-        
+
 
         // Identifier la première carte
         if (i === 0) {
@@ -113,7 +121,7 @@ function afficherCartes(ressources) {
         }
         // Information supplémentaire sur téléphone
         if (estSurTelephone) {
-            
+
             const infoClickable = document.createElement("p");
             infoClickable.classList.add("cliquer-info");
             infoClickable.textContent = "En savoir plus";

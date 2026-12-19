@@ -6,15 +6,15 @@
             "reponses": {
                 "Reponse 1": [
                     "A rester zen dans les moments de stress",
-                    3
+                    2
                 ],
                 "Reponse 2": [
                     "A s'organiser quotidiennement",
-                    2
+                    1
                 ],
                 "Reponse 3": [
                     "A vous libérer du temps pour prendre soin de vous",
-                    1
+                    0
                 ]
             },
             "poids": 3
@@ -24,15 +24,15 @@
             "reponses": {
                 "Reponse 1": [
                     "Le temps en famille",
-                    2
+                    1
                 ],
                 "Reponse 2": [
                     "Les activités du/des enfant(s)",
-                    1
+                    0
                 ],
                 "Reponse 3": [
                     "Le temps en dehors de la maison",
-                    3
+                    2
                 ]
             },
             "poids": 2
@@ -42,15 +42,15 @@
             "reponses": {
                 "Reponse 1": [
                     "Un plannificateur de repas",
-                    1
+                    0
                 ],
                 "Reponse 2": [
                     "Un calendrier organiser",
-                    2
+                    1
                 ],
                 "Reponse 3": [
                     "Un guide pour mieux gérer votre stress",
-                    3
+                    2
                 ]
             },
             "poids": 3
@@ -60,15 +60,15 @@
             "reponses": {
                 "Reponse 1": [
                     "Le travail",
-                    3
+                    2
                 ],
                 "Reponse 2": [
                     "Les temps familiaux",
-                    1
+                    0
                 ],
                 "Reponse 3": [
                     "L'éducation du/des enfant(s)",
-                    2
+                    1
                 ]
             },
             "poids": 1
@@ -78,15 +78,15 @@
             "reponses": {
                 "Reponse 1": [
                     "Mieux anticiper et répartir mes tâches",
-                    3
+                    2
                 ],
                 "Reponse 2": [
                     "Simplifier la gestion de la maison",
-                    2
+                    1
                 ],
                 "Reponse 3": [
                     "Retrouvez un équilibre entre ma vie familiale et personnelle",
-                    1
+                    0
                 ]
             },
             "poids": 2
@@ -109,7 +109,7 @@
         },
         {
             "profil": "Familiale",
-            "description": "Votre plus grande préoccupation est le bien être de cocon familiale.",
+            "description": "Votre plus grande préoccupation est le bien être du cocon familial.",
             "ressources": [
                 "Kit En Famille"
             ]

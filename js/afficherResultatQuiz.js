@@ -35,10 +35,10 @@ async function afficherResultat() {
     // Affichage des ressources adaptées
     const toutesLesRessources = await fetch(`json/boutiqueRessources.json`);
     if (!toutesLesRessources.ok) throw new Error("Impossible de charger les ressources");
-    
+
     const lesRessourcesJson = await toutesLesRessources.json();
     const ressourcesAdaptes = resultatUtilisateur.ressources;
-    for(let indice = 0; indice < ressourcesAdaptes.length; indice++){
+    for (let indice = 0; indice < ressourcesAdaptes.length; indice++) {
         ajouterRessource(ressourcesAdaptes[indice], lesRessourcesJson[ressourcesAdaptes[indice]]);
     }
 

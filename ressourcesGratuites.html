@@ -75,15 +75,19 @@
                 </figure>
             </section>
 
-
             <div class="tri" id="tri">
                 <input type="search" id="champ-recherche" class="blog-champ" placeholder="Rechercher..."
                     aria-label="Rechercher un article">
-                <button class="bouton-tri" id="AZ">A-Z</button>
-                <button class="bouton-tri" id="ZA">Z-A</button>
-                <button class="bouton-tri" id="resetTri">Réinitialiser le tri</button>
-            </div>
 
+                <button class="tri-toggle" type="button" aria-expanded="false" aria-controls="tri-options">
+                    Trier les ressources
+                </button>
+                <div class="tri-options" id="tri-options">
+                    <button class="bouton-tri" id="AZ">A-Z</button>
+                    <button class="bouton-tri" id="ZA">Z-A</button>
+                    <button class="bouton-tri" id="resetTri">Réinitialiser le tri</button>
+                </div>
+            </div>
 
             <div class="contenu">
             </div>
