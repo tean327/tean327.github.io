@@ -48,7 +48,8 @@ async function chargerBlog() {
       id: nom.replace(".json", ""),
       titre: contenu.titre,
       image: contenu.image,
-      resume: contenu.resume
+      resume: contenu.resume,
+      theme: contenu.theme
     });
   }
 

@@ -1,9 +1,9 @@
 {
     "article-1": {
         "titre": "Comment fonctionne un article du blog",
-        "categorie": "Organisation du quotidien",
+        "theme": "Organisation du quotidien",
         "date": "2026-12-20",
-        "sourceImg": "img/Placeholder.webp",
+        "image": "img/Placeholder.webp",
         "resume": "Cet article explique comment il est construit : les blocs, les styles et les couleurs que vous pouvez utiliser pour écrire les vôtres.",
         "blocs": [
             {
