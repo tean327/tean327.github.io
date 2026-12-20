@@ -5,7 +5,7 @@
 function login(event) {
     event.preventDefault();
     sessionStorage.setItem("isConnect", "true");
-    window.location.href = "enCours.html";
+    window.location.href = "confirmationConnexion.html";
 }
 
 function checkIfUserIsLogged() {
