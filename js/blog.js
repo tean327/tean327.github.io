@@ -1,4 +1,3 @@
-
 /*
  * Fichier : blog.html
  * Rôle : Afficher les articles du blog avec recherche,
@@ -34,11 +33,25 @@ const gestionPagination = creerPagination(
  * Charge les articles de blog à partir du json correspondant
  */
 async function chargerBlog() {
-  const articles = await fetch('json/blog.json');
+  const nomsArticles = await listerArticles();
+  console.log(nomsArticles);
+  const data = [];
+  
+  for(const nom of nomsArticles){
+    const article = await fetch(`json/articles/${nom}`);
+    if (!article.ok) throw new Error("Erreur de chargement : " + nom);
 
-  if (!articles.ok) throw new Error("Erreur");
+    const articleJSON = await article.json();
+    const contenu = articleJSON[Object.keys(articleJSON)[0]];
 
-  data = await articles.json();
+    data.push({
+      id: nom.replace(".json", ""),
+      titre: contenu.titre,
+      image: contenu.image,
+      resume: contenu.resume
+    });
+  }
+
 
   remplirMenuTheme(data);
   gestionPagination.mettreAJour(data);
@@ -74,7 +87,7 @@ function remplirMenuTheme(listeArticles) {
  * @param {Array} listeArticles Liste des articles
  * @returns {Array} Liste des articles filtré
  */
-function filtrerArticles(listeArticles, ) {
+function filtrerArticles(listeArticles,) {
   const recherche = champRecherche.value.toLowerCase();
   const themeChoisi = menuTheme.value;
   const resultat = [];
@@ -120,7 +133,7 @@ function afficherArticles(articles) {
     titre.classList.add("blog-carte-titre");
     titre.textContent = article.titre;
 
-    
+
     const image = document.createElement("img");
     image.src = article.image;
     image.alt = article.titre;
@@ -128,7 +141,7 @@ function afficherArticles(articles) {
 
     const resume = document.createElement("p");
     resume.textContent = article.resume;
-    
+
 
     // Assemblage des éléments
     lien.append(imageConteneur, titre, resume);
@@ -150,6 +163,27 @@ function afficherArticles(articles) {
 
     grille.append(message);
   }
+}
+
+async function listerArticles() {
+    const noms = [];
+    const MAX_ABSENTS_DE_SUITE = 5;
+    let absentsDeSuite = 0;
+
+    for (let numero = 1; absentsDeSuite < MAX_ABSENTS_DE_SUITE; numero++) {
+        const nom = `article-${numero}.json`;
+        const reponse = await fetch(`json/articles/${nom}`, { method: "HEAD" });
+
+        if (!reponse.ok) {
+            absentsDeSuite++;
+            continue;
+        }
+
+        absentsDeSuite = 0;
+        noms.push(nom);
+    }
+
+    return noms;
 }
 
 

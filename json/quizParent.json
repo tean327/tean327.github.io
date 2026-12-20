@@ -125,7 +125,7 @@
             "profil": "Parent prévoyant",
             "description": "Vous anticipez ce qui compte tout en gardant de la souplesse. Vous avez trouvé un bon équilibre entre organisation et liberté.",
             "ressources": [
-                "PlanningFamilial",
+                "planningFamilial",
                 "CalendrierAnniversaires"
             ]
         },

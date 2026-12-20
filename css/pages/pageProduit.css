@@ -16,9 +16,9 @@
     display: flex;
     flex-direction: column;
     gap: 1.5rem;
-    width: 75%;
-    margin: 40px auto;
-    padding: 2rem;
+    margin: 2rem 1rem;
+    width: auto;
+    padding: 1rem;
     background-color: var(--couleur-pilier-clarifier);
     border: 2px solid var(--couleur-secondaire);
     border-radius: 20px;
@@ -33,7 +33,7 @@
     display: flex;
     align-items: stretch;
     gap: 2rem;
-    padding: 2rem;
+    padding: 1rem;
     background-color: var(--couleur-fond-secondaire);
     border: 1px solid var(--couleur-secondaire);
     border-radius: 16px;
@@ -64,7 +64,7 @@
 .renseignementProduit {
     margin: 0;
     width: 100%;
-    padding: 1.5rem;
+    padding: 1rem;
     background-color: var(--couleur-fond);
     border: 1px solid var(--couleur-secondaire);
     border-radius: 12px;
@@ -75,7 +75,7 @@
 
 
 .description {
-    padding: 2rem;
+    padding: 1rem;
     background-color: var(--couleur-fond-secondaire);
     border: 1px solid var(--couleur-secondaire);
     border-radius: 16px;

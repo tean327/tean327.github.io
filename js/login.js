@@ -13,7 +13,7 @@ function checkIfUserIsLogged() {
     const isConnect = sessionStorage.getItem("isConnect") === "true";
 
     if (isConnect) {
-        window.location.href = "enCours.html";
+        window.location.href = "confirmationConnexion.html";
     }
 }
 

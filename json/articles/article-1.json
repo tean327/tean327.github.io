@@ -1,0 +1,221 @@
+{
+    "article-1": {
+        "titre": "Comment fonctionne un article du blog",
+        "categorie": "Organisation du quotidien",
+        "date": "2026-12-20",
+        "sourceImg": "img/Placeholder.webp",
+        "resume": "Cet article explique comment il est construit : les blocs, les styles et les couleurs que vous pouvez utiliser pour écrire les vôtres.",
+        "blocs": [
+            {
+                "type": "titre",
+                "texte": "Cette page est écrite en JSON",
+                "style": {
+                    "souligner": "peche"
+                }
+            },
+            {
+                "type": "texte",
+                "texte": "Ce que vous lisez n'a pas été écrit en HTML. C'est un simple fichier texte au format JSON, que le site convertit automatiquement en page web. Un article est une suite de blocs : chaque bloc est un morceau de la page (un titre, un texte, une image, un tableau), affiché dans l'ordre où vous l'avez écrit."
+            },
+            {
+                "type": "sous-titre1",
+                "texte": "Les types de blocs"
+            },
+            {
+                "type": "tableau",
+                "colonnes": ["Type de bloc", "Ce qu'il affiche", "Ce qu'il faut renseigner"],
+                "lignes": [
+                    ["titre", "Un grand titre de section", "texte"],
+                    ["sous-titre1 à sous-titre4", "Des titres de niveaux de plus en plus petits", "texte"],
+                    ["texte", "Un paragraphe", "texte"],
+                    ["image", "Une image seule", "source, texte-alternatif"],
+                    ["texte-image", "Un texte et une image, dans l'ordre où vous les écrivez", "texte, image (source et texte-alternatif)"],
+                    ["tableau", "Un tableau", "colonnes, lignes"]
+                ],
+                "style": {
+                    "bordure": "marine",
+                    "fond": "blanc",
+                    "arrondi": "oui"
+                }
+            },
+            {
+                "type": "sous-titre3",
+                "texte": "Exemple d'un bloc image"
+            },
+            {
+                "type": "image",
+                "source": "img/article/screenshotImageCentre.webp",
+                "texte-alternatif": "Image de démonstration",
+                "style": {
+                    "placement": "centre",
+                    "arrondi": "oui"
+                }
+            },
+            {
+                "type": "sous-titre3",
+                "texte": "Exemple d'un bloc texte-image"
+            },
+            {
+                "type": "texte-image",
+                "texte": "Ce bloc affiche un texte et une image côte à côte. Si vous écrivez l'image avant le texte dans le fichier, elle s'affichera avant.",
+                "image": {
+                    "source": "img/article/screenshotImageTexte.webp",
+                    "texte-alternatif": "Image de démonstration"
+                }
+            },
+            {
+                "type": "sous-titre1",
+                "texte": "Les propriétés de style"
+            },
+            {
+                "type": "texte",
+                "texte": "Chaque bloc peut recevoir un objet « style » pour changer son apparence. Toutes les propriétés sont facultatives : sans style, le bloc garde l'apparence par défaut."
+            },
+            {
+                "type": "tableau",
+                "colonnes": ["Propriété", "Effet", "Valeurs possibles"],
+                "lignes": [
+                    ["fond", "Couleur de fond du bloc", "un nom de couleur ou un code hexadécimal"],
+                    ["bordure", "Couleur de la bordure autour du bloc", "un nom de couleur ou un code hexadécimal"],
+                    ["texte", "Couleur du texte", "un nom de couleur ou un code hexadécimal"],
+                    ["souligner", "Trait de couleur sous le texte", "un nom de couleur ou un code hexadécimal"],
+                    ["placement", "Position du bloc dans la page", "gauche, centre ou droite"],
+                    ["ombre", "Une ombre sous le bloc", "oui ou non"],
+                    [ "arrondi", "Des coins arrondis", "oui"]
+                ],
+                "style": {
+                    "bordure": "lavande",
+                    "fond": "blanc",
+                    "arrondi": "oui"
+                }
+            },
+            {
+                "type": "sous-titre2",
+                "texte": "Les couleurs"
+            },
+            {
+                "type": "texte",
+                "texte": "Pour une couleur, vous avez deux choix. Soit un nom de la charte : rose, lavande, vert, creme, bleu, peche, marine ou blanc. Soit un code hexadécimal, par exemple #1E2A59, si vous avez besoin d'une couleur précise."
+            },
+            {
+                "type": "sous-titre1",
+                "texte": "Exemples en direct"
+            },
+            {
+                "type": "sous-titre3",
+                "texte": "Un fond et une bordure"
+            },
+            {
+                "type": "texte",
+                "texte": "Ce bloc a un fond rose et une bordure lavande.",
+                "style": {
+                    "fond": "rose",
+                    "bordure": "lavande"
+                }
+            },
+            {
+                "type": "sous-titre3",
+                "texte": "Une couleur de texte"
+            },
+            {
+                "type": "texte",
+                "texte": "Ce bloc a un fond marine et un texte crème.",
+                "style": {
+                    "fond": "marine",
+                    "texte": "creme"
+                }
+            },
+            {
+                "type": "sous-titre3",
+                "texte": "Un texte souligné"
+            },
+            {
+                "type": "texte",
+                "texte": "Ce texte est souligné en pêche pour attirer l'attention.",
+                "style": {
+                    "souligner": "peche"
+                }
+            },
+            {
+                "type": "sous-titre3",
+                "texte": "Une ombre"
+            },
+            {
+                "type": "texte",
+                "texte": "Ce bloc a une ombre qui le fait ressortir de la page.",
+                "style": {
+                    "fond": "blanc",
+                    "ombre": "oui"
+                }
+            },
+            {
+                "type": "sous-titre3",
+                "texte": "Des coins arrondis"
+            },
+            {
+                "type": "texte",
+                "texte": "Ce bloc a un fond lavande et des coins arrondis.",
+                "style": {
+                    "fond": "lavande",
+                    "arrondi": "oui"
+                }
+            },
+            {
+                "type": "sous-titre3",
+                "texte": "Un placement"
+            },
+            {
+                "type": "texte",
+                "texte": "Ce bloc est placé à droite de la page.",
+                "style": {
+                    "fond": "bleu",
+                    "placement": "droite"
+                }
+            },
+            {
+                "type": "texte",
+                "texte": "Et celui-ci est centré, avec une couleur personnalisée.",
+                "style": {
+                    "fond": "#D4EDDA",
+                    "placement": "centre"
+                }
+            },
+            {
+                "type": "sous-titre3",
+                "texte": "Tout combiné"
+            },
+            {
+                "type": "texte-image",
+                "texte": "Une image avec un fond, une bordure, des coins arrondis et une ombre, placée au centre.",
+                "image": {
+                    "source": "img/article/screenshotToutCombine.webp",
+                    "texte-alternatif": "Image de démonstration"
+                },
+                "style": {
+                    "fond": "creme",
+                    "bordure": "peche",
+                    "arrondi": "oui",
+                    "ombre": "oui",
+                    "placement": "centre"
+                }
+            },
+            {
+                "type": "sous-titre1",
+                "texte": "Écrire un nouvel article"
+            },
+            {
+                "type": "texte-image",
+                "texte": "Pour créer un article, copiez ce fichier, changez le titre, la catégorie et la date, puis remplacez les blocs par les vôtres. Les blocs s'affichent dans l'ordre du fichier : pour déplacer un paragraphe, il suffit de le déplacer dans la liste.",
+                "image": {
+                    "source": "img/Placeholder.webp",
+                    "texte-alternatif": "Une personne qui écrit à son bureau"
+                },
+                "style": {
+                    "fond": "creme",
+                    "bordure": "peche",
+                    "arrondi": "oui"
+                }
+            }
+        ]
+    }
+}

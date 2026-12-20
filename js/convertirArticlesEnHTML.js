@@ -1,11 +1,15 @@
 /**
- * 
+ * Fichier : ConvertirArticleEnHTML.js
+ * Rôle : Lit un fichier json contenant un article et l'affiche en html 
  */
+
+/* */
 const params = new URLSearchParams(window.location.search);
 
 const COULEURS = ["rose", "lavande", "vert", "creme", "bleu", "peche", "marine", "blanc"];
 const PROPRIETES_COULEUR = ["fond", "bordure", "souligner", "texte"];
 const PLACEMENTS = ["gauche", "centre", "droite"];
+const AUTRE = ["ombre", "arrondi"];
 
 async function chargerArticle() {
 
@@ -117,7 +121,15 @@ function convertirJSON(article) {
         }
         element.classList.add("bloc-" + bloc.type);
         appliquerStyle(element, bloc.style);
-        main.append(element);
+        if (element.tagName === "TABLE") {
+            const conteneur = document.createElement("div");
+            conteneur.classList.add("conteneur-tableau");
+            conteneur.append(element);
+            main.append(conteneur);
+        } else {
+            main.append(element);
+        }
+
     });
 }
 
@@ -126,13 +138,28 @@ function appliquerStyle(element, style = {}) {
         if (PROPRIETES_COULEUR.includes(propriete)) {
             if (COULEURS.includes(valeur)) {
                 element.classList.add(`${propriete}-${valeur}`);
+                if (element.tagName === "TABLE") {
+                    for (const enfant of element.children) {
+                        enfant.classList.add(`${propriete}-${valeur}`);
+                    }
+                }
             } else if (/^#[0-9a-f]{6}$/i.test(valeur)) {
                 element.classList.add(`${propriete}-perso`);
                 element.style.setProperty(`--${propriete}`, valeur);
+                if (element.tagName === "TABLE") {
+                    for (const enfant of element.children) {
+                        enfant.classList.add(`${propriete}-perso`);
+                        enfant.style.setProperty(`--${propriete}`, valeur);
+                    }
+                }
             }
-        } else if (propriete === "placement" && PLACEMENTS.includes(valeur)) {
+        } else if (AUTRE.includes(propriete) && valeur.toLowerCase() == "oui") {
+            element.classList.add(propriete);
+        }
+        else if (propriete === "placement" && PLACEMENTS.includes(valeur)) {
             element.classList.add(`placement-${valeur}`);
         }
+
     });
 }
 

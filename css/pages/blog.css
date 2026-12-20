@@ -59,7 +59,10 @@
   text-decoration: none;
   height: 100%;
 }
-
+a:visited {
+    color: inherit;
+    text-decoration: none;
+}
 .blog-carte-lien:hover {
   background-color: var(--couleur-pilier-clarifier);
 }
