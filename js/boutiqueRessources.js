@@ -3,6 +3,7 @@
  * Rôle : Gérer l'affichage des ressources gratuites et de la boutique
  */
 
+
 const toggleTri = document.querySelector(".tri-toggle");
 const optionsTri = document.querySelector("#tri-options");
 

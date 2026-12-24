@@ -1,7 +1,6 @@
 /**
  * Fichier : pagination.js
- * Rôle : Gérer la séparation d'une liste en pages
- *        et la navigation entre les pages.
+ * Rôle : Gérer la séparation d'une liste en pages et la navigation entre les pages.
  */
 
 /**
@@ -23,7 +22,6 @@ export function creerPagination(afficherElements, navigation, nbElements = 9) {
 
         afficherElements(elements.slice(debut, fin));
         afficherBoutons();
-
 
     }
 

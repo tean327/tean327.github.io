@@ -1,7 +1,7 @@
 /*  
  *  Fichier : defillementCartes.js
  *  Rôle : regroupe les scripts JavaScript communs à plusieurs pages
- * Pages concernées : communauté - devenir maman ambassadrice
+ *  Pages concernées : communauté - devenir maman ambassadrice
  */
 
 

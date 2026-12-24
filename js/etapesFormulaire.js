@@ -1,11 +1,11 @@
 /* Fichier : etapesFormulaire.js
-Rôle : Gérer le fomulaire d'inscription/connexion en plusieurs étapes :
-    - Affiche une seul étape à la fois
-    - Vérifie les champs de l'étape avant de passer à la suivante
-    - remplit le récap
-    - redirige vers confirmation.html quand tout est bon
-Version de démo : aucune données enregistrés ou envoyés.
-*/
+ * Rôle : Gérer le fomulaire d'inscription/connexion en plusieurs étapes :
+            - Affiche une seul étape à la fois
+            - Vérifie les champs de l'étape avant de passer à la suivante
+            - remplit le récap
+            - redirige vers confirmation.html quand tout est bon
+ * Version de démo : aucune données enregistrés ou envoyés.
+ */
 
 /* ----- Pages de confirmation selon le formulaire ----- */
 const PAGES_CONFIRMATION = {

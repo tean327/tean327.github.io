@@ -14,7 +14,7 @@ async function afficherResultat() {
     const score = Number(params.get("score"));
 
     // Chargement des données du quiz depuis le fichier JSON
-    const quiz = await fetch(`json/${nomQuiz}.json`);
+    const quiz = await fetch(`json/quiz/${nomQuiz}.json`);
     if (!quiz.ok) throw new Error("Impossible de charger le quiz");
 
     const data = await quiz.json();

@@ -30,11 +30,10 @@ const gestionPagination = creerPagination(
 );
 
 /**
- * Charge les articles de blog à partir du json correspondant
+ * Charge les articles de blog à partir d'une liste de noms d'articles
  */
 async function chargerBlog() {
   const nomsArticles = await listerArticles();
-  console.log(nomsArticles);
   const data = [];
   
   for(const nom of nomsArticles){
@@ -44,6 +43,7 @@ async function chargerBlog() {
     const articleJSON = await article.json();
     const contenu = articleJSON[Object.keys(articleJSON)[0]];
 
+    // Extrait les informations nécessaires
     data.push({
       id: nom.replace(".json", ""),
       titre: contenu.titre,
@@ -53,12 +53,11 @@ async function chargerBlog() {
     });
   }
 
-
   remplirMenuTheme(data);
   gestionPagination.mettreAJour(data);
 }
 
-// ---------- 
+
 
 /**
  * Remplir le menu des thèmes
@@ -166,6 +165,16 @@ function afficherArticles(articles) {
   }
 }
 
+/**
+ * Récupère les noms des fichiers JSON du dossier `articles/`,
+ * nommés selon le format `article-n.json`, où n est un entier
+ * positif
+ *
+ * La recherche s'arrête après avoir rencontré 5 fichiers
+ * consécutifs inexistants
+ *
+ * @returns {Array<string>} Tableau des noms des fichiers trouvés.
+ */
 async function listerArticles() {
     const noms = [];
     const MAX_ABSENTS_DE_SUITE = 5;

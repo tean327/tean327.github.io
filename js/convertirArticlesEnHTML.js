@@ -3,14 +3,17 @@
  * Rôle : Lit un fichier json contenant un article et l'affiche en html 
  */
 
-/* */
+// ---------- Constantes ----------
 const params = new URLSearchParams(window.location.search);
-
+// Options de style
 const COULEURS = ["rose", "lavande", "vert", "creme", "bleu", "peche", "marine", "blanc"];
 const PROPRIETES_COULEUR = ["fond", "bordure", "souligner", "texte"];
 const PLACEMENTS = ["gauche", "centre", "droite"];
 const AUTRE = ["ombre", "arrondi"];
 
+/**
+ * Cherge l'article à partir du nom présent dans l'URL
+ */
 async function chargerArticle() {
 
     const nomArticle = params.get("article");
@@ -25,6 +28,16 @@ async function chargerArticle() {
     convertirJSON(data[nomArticle]);
 }
 
+/**
+ * Génère le contenu HTML d'un article à partir de son objet JSON.
+ *
+ * Construit les éléments HTML correspondant aux différents types de blocs,
+ * leur applique les styles définis et les ajoute à la balise <main> de la page.
+ *
+ * Le contenu précédent de <main> est remplacé par celui du nouvel article.
+ *
+ * @param {Object} article Objet représentant l'article, contenant son titre et ses blocs de contenu.
+ */
 function convertirJSON(article) {
 
     const main = document.querySelector("main");
@@ -132,7 +145,15 @@ function convertirJSON(article) {
 
     });
 }
-
+/**
+ * Applique les styles définis dans un objet à un élément HTML
+ *
+ * Ajoute les classes CSS selon les propriétés et valeurs fournis
+ * ou définit des variables CSS personnalisées
+ *
+ * @param {HTMLElement} element Élément HTML auquel appliquer les styles
+ * @param {Object} [style={}] Objet contenant les propriétés et valeurs de style
+ */
 function appliquerStyle(element, style = {}) {
     Object.entries(style).forEach(([propriete, valeur]) => {
         if (PROPRIETES_COULEUR.includes(propriete)) {
@@ -163,5 +184,5 @@ function appliquerStyle(element, style = {}) {
     });
 }
 
-
+// Commence à charger l'article
 chargerArticle();

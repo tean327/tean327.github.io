@@ -1,6 +1,6 @@
 /* Fichier : confirmation.js
-Rôle : afficher le bon message sur confirmation.html
-*/
+ * Rôle : afficher le bon message sur confirmation.html
+ */
 
 const MESSAGES = {
     inscription: {

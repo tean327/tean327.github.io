@@ -1,0 +1,119 @@
+{
+    "nom": "Quel est le kit le plus adapté pour vous ?",
+    "couleur": "peche",
+    "questions": [
+        {
+            "question": "Laquelle de ces choses avez vous le plus de mal à gérer ?",
+            "reponses": {
+                "Reponse 1": [
+                    "A rester zen dans les moments de stress",
+                    2
+                ],
+                "Reponse 2": [
+                    "A s'organiser quotidiennement",
+                    1
+                ],
+                "Reponse 3": [
+                    "A vous libérer du temps pour prendre soin de vous",
+                    0
+                ]
+            },
+            "poids": 3
+        },
+        {
+            "question": "Qu'est ce que vous préféreriez mieux organiser ?",
+            "reponses": {
+                "Reponse 1": [
+                    "Le temps en famille",
+                    1
+                ],
+                "Reponse 2": [
+                    "Les activités du/des enfant(s)",
+                    0
+                ],
+                "Reponse 3": [
+                    "Le temps en dehors de la maison",
+                    2
+                ]
+            },
+            "poids": 2
+        },
+        {
+            "question": "Qu'est ce qui vous serait le plus utile quotidiennement ?",
+            "reponses": {
+                "Reponse 1": [
+                    "Un plannificateur de repas",
+                    0
+                ],
+                "Reponse 2": [
+                    "Un calendrier organiser",
+                    1
+                ],
+                "Reponse 3": [
+                    "Un guide pour mieux gérer votre stress",
+                    2
+                ]
+            },
+            "poids": 3
+        },
+        {
+            "question": "Quelle est votre prioritée quotidiennement ?",
+            "reponses": {
+                "Reponse 1": [
+                    "Le travail",
+                    2
+                ],
+                "Reponse 2": [
+                    "Les temps familiaux",
+                    0
+                ],
+                "Reponse 3": [
+                    "L'éducation du/des enfant(s)",
+                    1
+                ]
+            },
+            "poids": 1
+        },
+        {
+            "question": "Si vous pouviez changer une seule chose dans votre quotidien laquelle choisiriez-vous ?",
+            "reponses": {
+                "Reponse 1": [
+                    "Mieux anticiper et répartir mes tâches",
+                    2
+                ],
+                "Reponse 2": [
+                    "Simplifier la gestion de la maison",
+                    1
+                ],
+                "Reponse 3": [
+                    "Retrouvez un équilibre entre ma vie familiale et personnelle",
+                    0
+                ]
+            },
+            "poids": 2
+        }
+    ],
+    "resultats": [
+        {
+            "profil": "Stressant",
+            "description": "Vous êtes une personne ayant du mal à gérer le stress du quotidien.",
+            "ressources": [
+                "Kit Planning Zen"
+            ]
+        },
+        {
+            "profil": "Submergé",
+            "description": "Vous vous retrouvez rapidement submergé par le quotidien.",
+            "ressources": [
+                "Kit Maison Organisée"
+            ]
+        },
+        {
+            "profil": "Familiale",
+            "description": "Votre plus grande préoccupation est le bien être du cocon familial.",
+            "ressources": [
+                "Kit En Famille"
+            ]
+        }
+    ]
+}

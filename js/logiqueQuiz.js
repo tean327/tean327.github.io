@@ -1,7 +1,7 @@
 /*
  * Fichier : logiqueQuiz.js
  * Rôle : Gérer l'affichage du quiz, la sélection des réponses
- * et le calcul du score final.
+ *        et le calcul du score final.
  */
 
 // Numéro de la question actuellement affichée
@@ -30,7 +30,7 @@ async function chargerQuiz() {
     const params = new URLSearchParams(window.location.search);
     const nomQuiz = params.get("quiz");
 
-    var quiz = await fetch(`json/${nomQuiz}.json`);
+    var quiz = await fetch(`json/quiz/${nomQuiz}.json`);
     if (!quiz.ok) throw new Error("Impossible de charger le quiz");
 
     // Conversion du contenu JSON en objet JavaScript
