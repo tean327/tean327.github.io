@@ -9,7 +9,7 @@ const MESSAGES = {
     },
     connexion: {
         titre: "Connexion réussie !",
-        texte: "Vous êtes connecté(e)) et votre paiement est validé. Merci de votre confiance."
+        texte: "Vous êtes connecté·e) et votre paiement est validé. Merci de votre confiance."
     }
 };
 const typeDemande = new URLSearchParams(window.location.search).get("type");

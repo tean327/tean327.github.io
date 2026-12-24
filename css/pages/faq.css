@@ -1,0 +1,303 @@
+/*
+ * Fichier : faq.css
+ * Rôle : définir le style spécifique à la page FAQ
+ * Organisation : mobile-first, le style de base est celui de la version mobile
+ */
+
+
+/*------Décalage du défilement vers les ancres---------*/
+html {
+    scroll-padding-top: 6rem;
+}
+/*-----------------------------------------------------*/
+
+/*------------------Mise en page générale--------------*/
+main {
+    width: 100%;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+/* Conteneur du sommaire et des questions */
+.principal {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    gap: 2rem;
+    width: 100%;
+}
+/*-----------------------------------------------------*/
+
+/*---------Éléments communs (liens, summary, p)--------*/
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.principal summary {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    cursor: pointer;
+}
+
+/* Cache le triangle par défaut de Safari */
+.principal summary::-webkit-details-marker {
+    display: none;
+}
+
+.principal summary:hover {
+    background-color: var(--couleur-pilier-respirer);
+}
+
+.principal details[open] summary {
+    background-color: var(--couleur-pilier-respirer);
+}
+
+summary h3 {
+    margin: 0;
+    text-align: left;
+}
+
+details p {
+    padding: 1rem;
+    margin: 0;
+}
+/*-----------------------------------------------------*/
+
+/*---------------Menu de navigation interne------------*/
+.nav-interne {
+    margin: 0 -2rem;
+    width: calc(100% + 4rem);
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 0rem;
+    position: sticky;
+    z-index: 998;
+    top: clamp(4rem, 5vw, 6rem);
+    left: 0;
+    flex: none;
+    border: 2px solid var(--couleur-principale);
+    border-radius: 0;
+    overflow: visible;
+    background-color: var(--couleur-fond);
+}
+
+/* Titre du sommaire */
+.nav-interne>h3 {
+    margin: 0;
+    position: relative;
+    padding: 1rem 1.5rem;
+    background-color: var(--couleur-principale);
+    color: var(--couleur-fond);
+    text-align: center;
+    cursor: pointer;
+}
+
+/* Flèche vers le bas */
+.nav-interne>h3::after {
+    content: "";
+    position: absolute;
+    right: 1.5rem;
+    top: 50%;
+    width: 0.45em;
+    height: 0.45em;
+    border-right: 2px solid currentColor;
+    border-bottom: 2px solid currentColor;
+    transform: translateY(-70%) rotate(45deg);
+    transition: transform 0.5s ease;
+}
+
+.nav-interne>h3.ouvert::after {
+    transform: translateY(-30%) rotate(225deg);
+}
+
+/* Liste des parties (déroulante sur mobile) */
+.nav-interne>ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    top: 3rem;
+    width: 100%;
+    position: absolute;
+    max-height: 0;
+    transition: max-height 1s ease;
+    background-color: var(--couleur-fond);
+    border-bottom: 2px solid var(--couleur-principale);
+}
+
+.nav-interne>ul.ouvert {
+    max-height: 60vh;
+    overflow-y: auto;
+}
+
+.nav-interne>ul>li {
+    border-bottom: 2px solid var(--couleur-principale);
+}
+
+.nav-interne>ul>li:last-child {
+    border-bottom: none;
+}
+
+/* Titre de chaque partie */
+.nav-interne summary {
+    border-bottom: 1px solid var(--couleur-principale);
+}
+
+.nav-interne details summary {
+    padding: 1rem 1.5rem;
+}
+
+/* Flèche des parties */
+.nav-interne summary::after {
+    content: "";
+    width: 8px;
+    height: 8px;
+    border-right: 2px solid currentColor;
+    border-bottom: 2px solid currentColor;
+    transform: rotate(-45deg);
+    transition: transform 0.3s ease;
+}
+
+.nav-interne details[open] summary::after {
+    transform: rotate(45deg);
+}
+
+/* Liens vers les questions */
+.nav-interne details a {
+    border-bottom: 1px solid var(--couleur-principale);
+    margin: 0;
+    padding: 1rem;
+    padding-left: 2.5rem;
+}
+
+.detailsSommaire a {
+    display: block;
+    font-size: clamp(0.75rem, 0.5rem + 0.75vw, 1.75rem);
+}
+
+.nav-interne a:hover {
+    background-color: var(--couleur-pilier-decharger);
+}
+
+/* Lien de la question affichée */
+.nav-interne a.lien-question-clique {
+    background-color: var(--couleur-pilier-decharger);
+}
+
+/* Pas de bordure en bas du dernier élément du sommaire */
+.nav-interne>ul>li:last-child details:not([open]) summary {
+    border-bottom: none;
+}
+
+.nav-interne>ul>li:last-child details[open] a:last-child {
+    border-bottom: none;
+}
+/*-----------------------------------------------------*/
+
+/*----------------Questions et réponses----------------*/
+.conteneur-2 {
+    width: 100%;
+    box-sizing: border-box;
+    flex: 1 1 70%;
+    border: 2px solid var(--couleur-principale);
+    border-radius: 20px;
+    background-color: var(--couleur-pilier-clarifier);
+    box-shadow: 0 4px 12px rgba(30, 42, 89, 0.15);
+}
+
+.details-content {
+    margin: 1rem;
+    border-radius: 20px;
+    border: 2px solid var(--couleur-principale);
+    overflow: hidden;
+    background-color: var(--couleur-fond-secondaire);
+}
+
+.details-content summary {
+    padding: 1rem;
+}
+
+.details-content p {
+    white-space: pre-line;
+}
+
+/* Signe + / - de chaque question */
+.details-content summary::after {
+    content: "+";
+    transition: transform 0.3s ease;
+}
+
+.principal details[open].details-content summary::after {
+    content: "-";
+}
+/*-----------------------------------------------------*/
+
+/*--------------Section d'accès au contact-------------*/
+.acces-contact {
+    width: 70vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--couleur-pilier-clarifier);
+    border-radius: 40px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+    padding: 1rem 2rem;
+}
+
+.acces-contact p {
+    text-align: center;
+}
+/*-----------------------------------------------------*/
+
+/*------------------VERSION ORDINATEUR-----------------*/
+
+@media (min-width: 769px) {
+
+    /*---------------Mise en page générale---------------*/
+    .principal {
+        flex-direction: row;
+    }
+    /*-----------------------------------------------------*/
+
+    /*-------------Menu de navigation interne--------------*/
+    .nav-interne {
+        margin: 0;
+        width: auto;
+        flex: 1 1 30%;
+        top: 6rem;
+        border-radius: 20px;
+        overflow: hidden;
+    }
+
+    .nav-interne>h3 {
+        cursor: default;
+    }
+
+    .nav-interne>h3::after {
+        display: none;
+    }
+
+    .nav-interne>ul {
+        position: static;
+        max-height: none;
+        overflow: visible;
+        border-bottom: none;
+    }
+    /*-----------------------------------------------------*/
+
+    /*----------------Questions et réponses----------------*/
+    .conteneur-2 {
+        width: auto;
+    }
+    /*-----------------------------------------------------*/
+}
+/*-----------------------------------------------------*/

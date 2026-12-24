@@ -55,12 +55,14 @@ async function affichage_R_Et_P(dict) {
         btnTelecharger.href = `paimentBoutique.html?produit=${encodeURIComponent(id)}`;
         lienRetour.textContent += "Retour à la boutique";
         lienRetour.href = "boutique.html";
+        btnTelecharger.textContent = "Acheter";
     }else{
+        btnTelecharger.textContent = "Télécharger";
         btnTelecharger.href = "confirmationTelechargementRessource.html";
         lienRetour.textContent += "Retour à la liste des ressources";
         lienRetour.href = "ressourcesGratuites.html";
     }
-    btnTelecharger.textContent = "Télécharger";
+    
     btnTelecharger.classList.add("bouton-navigation");
 
     // ---------- Description ----------

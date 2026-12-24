@@ -607,7 +607,7 @@ footer a:focus {
         gap: 2rem;
     }
 
-    .intro>.texte-principal{
+    .texte-principal{
         align-items: start;
     }
     /*-----------------------------------------------------*/

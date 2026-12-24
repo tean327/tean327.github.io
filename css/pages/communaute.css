@@ -50,7 +50,7 @@
 }
 
 /* Menu de navigation interne */
-.nav-espaces {
+.nav-interne {
     display: flex;
     flex-direction: column;
     gap: 0rem;
@@ -67,7 +67,8 @@
     background-color: var(--couleur-fond);
 }
 
-.nav-espaces>h3 {
+.nav-interne>h3 {
+    position: relative;
     margin: 0;
     padding: 1rem 1.5rem;
     background-color: var(--couleur-principale);
@@ -75,27 +76,27 @@
     height: 3rem;
     text-align: center;
     cursor: pointer;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 1rem;
 }
 
-/* Ajouter une flèche vers le bas */
-.nav-espaces>h3::after {
+/* Flèche vers le bas */
+.nav-interne>h3::after {
     content: "";
+    position: absolute;
+    right: 1.5rem;
+    top: 50%;
     width: 0.45em;
     height: 0.45em;
     border-right: 2px solid currentColor;
     border-bottom: 2px solid currentColor;
-    transform: rotate(45deg) translateY(-2px);
+    transform: translateY(-70%) rotate(45deg);
     transition: transform 0.5s ease;
 }
-.nav-espaces>h3.ouvert::after {
-    transform: rotate(225deg);
+
+.nav-interne>h3.ouvert::after {
+    transform: translateY(-30%) rotate(225deg);
 }
 
-.nav-espaces>ul {
+.nav-interne>ul {
     list-style: none;
     margin: 0;
     padding: 0;
@@ -109,28 +110,32 @@
     border-bottom: 2px solid var(--couleur-principale);
 }
 
-.nav-espaces>ul.ouvert {
+.nav-interne>ul.ouvert {
     max-height: 60vh;
     overflow-y: auto;
 }
 
-.nav-espaces>ul>li {
+.nav-interne>ul>li {
     border-bottom: 2px solid var(--couleur-principale);
 }
 
-.nav-espaces>ul>li:last-child {
+.nav-interne>ul>li:last-child {
     border-bottom: none;
 }
 
 
-.nav-espaces a {
+.nav-interne a {
     display: block;
     padding: 1rem 1.5rem;
     color: var(--couleur-principale);
     text-decoration: none;
 }
 
-.nav-espaces a:hover {
+.nav-interne a:hover {
+    background-color: var(--couleur-pilier-partager);
+}
+
+.nav-interne .lien-clique {
     background-color: var(--couleur-pilier-partager);
 }
 
@@ -201,27 +206,27 @@
     }
 
     /* Navigation interne */
-    .nav-espaces {
+    .nav-interne {
         margin: 1rem;
         flex: 1 0 32vw;
-        border-radius: 40px;
+        border-radius: 20px;
         overflow: hidden;
         top: clamp(6rem, 5vw, 8rem);
         border-inline: 2px solid var(--couleur-principale);
     }
 
-    .nav-espaces>h3 {
+    .nav-interne>h3 {
         height: auto;
         text-align: left;
         cursor: auto;
         display: block;
     }
 
-    .nav-espaces>h3::after {
+    .nav-interne>h3::after {
         content: none;
     }
 
-    .nav-espaces>ul {
+    .nav-interne>ul {
         position: static;
         max-height: none;
         overflow: visible;

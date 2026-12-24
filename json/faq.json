@@ -1,0 +1,74 @@
+{
+    "L'application Ce Que Je Porte": [
+        {
+            "question": "Qu'est ce que Ce Que Je Porte ?",
+            "reponse": "Ce Que Je Porte est une application mobile destinée à accompagner les parents dans la gestion de leur charge mentale quotidienne. \n\nElle part d'un constat : les parents doivent souvent penser simultanément aux rendez-vous, aux courses, aux tâches domestiques, aux obligations scolaires, à l'organisation familiale et aux besoins de leurs enfants. \n\nCette accumulation peut générer du stress, de la fatigue et un sentiment d'épuisement. \n\nCe Que Je Porte souhaite proposer une approche différente : plutôt que d'ajouter un outil d'organisation supplémentaire, l'application aide les parents à déposer leurs préoccupations, identifier leurs priorités et partager certaines responsabilités."
+        },
+        {
+            "question": "À qui s'adresse l'application ?",
+            "reponse": "Ce Que Je Porte est ouverte à tous les parents qui veulent s'organiser, se sentir soutenus et retrouver un peu de sérénité au quotidien, quel que soit le nombre d'enfants ou la configuration familiale."
+        },
+        {
+            "question": "Sur quels appareils est-elle disponible ?",
+            "reponse": "L'application Ce Que Je Porte sera disponible sur mobile, sur Android et sur iOS."
+        },
+        {
+            "question": "Comment accéder à l'application ?",
+            "reponse": "Vous pourrez la télécharger directement depuis l'App Store pour iOS et le Play Store pour Android. \n\nVous pouvez aussi cliquer sur le bouton 'Téléchargez l'app' dans l'en-tête du site, qui vous guidera vers la bonne boutique selon votre téléphone."
+        }
+    ],
+    "Essai gratuit et abonnement": [
+        {
+            "question": "Quels sont les avantages de l'essai gratuit ?",
+            "reponse": "Avec l'essai gratuit, vous pourrez tester l'application Ce Que Je Porte gratuitement pendant 30 jours, sans engagement. \n\nEnsuite, vous pouvez choisir l'offre Mensuel ou Annuel qui vous convient, ou simplement arrêter, sans aucune obligation."
+        }
+    ],
+    "Boutique et ressources": [
+        {
+            "question": "Faut-il un compte pour faire un achat ?",
+            "reponse": "Non, vous pouvez acheter n'importe quel produit disponible sans avoir de compte."
+        },
+        {
+            "question": "Comment recevoir ma ressource ?",
+            "reponse": "Après votre achat, vous recevrez votre ressource par e-mail, à l'adresse indiquée lors de la commande."
+        },
+        {
+            "question": "Que faire si je ne reçois pas mon e-mail après l'achat ?",
+            "reponse": "Vérifiez d'abord votre dossier de courriers indésirables (spams) et l'adresse e-mail saisie lors de la commande. \n\nSi vous ne recevez toujours rien au bout de quelques minutes, contactez-nous via la page Contact : nous vous renverrons votre ressource."
+        }
+    ],
+    "Quiz": [
+        {
+            "question": "À quoi sert le quiz ?",
+            "reponse": "Le quiz est un outil qui vous aide à mieux comprendre votre situation et vous oriente vers des ressources adaptées à vos réponses. \n\nCe n'est pas un diagnostic médical : il sert uniquement de point de départ pour vous guider."
+        },
+        {
+            "question": "Mes réponses sont-elles conservées ?",
+            "reponse": "Non. Vos réponses ne sont pas enregistrées. \n\nVous pouvez ainsi répondre librement aux questions, en toute confidentialité et sans aucun jugement."
+        },
+        {
+            "question": "Y a-t-il de bonnes ou de mauvaises réponses ?",
+            "reponse": "Non. Les quiz sont conçus pour vous aider à mieux comprendre votre quotidien. Il n'y a aucune bonne ou mauvaise réponse."
+        },
+        {
+            "question": "Les résultats sont-ils fiables ?",
+            "reponse": "Les résultats sont indicatifs et ont pour objectif de vous aider à prendre du recul sur votre situation. \n\nIls ne constituent ni un diagnostic ni une évaluation médicale ou psychologique."
+        }
+    ],
+    "Communauté": [
+        {
+            "question": "Qu'est-ce que La Maison Ce Que Je Porte ?",
+            "reponse": "La Maison Ce Que Je Porte est un futur univers communautaire immersif, connecté à l'application mobile Ce Que Je Porte. \n\nIl vous permetteras de se retrouver dans un environnement accueillant, de partager des expériences et de découvrir des ressources."
+        }
+    ],
+    "Maman ambassadrice": [
+        {
+            "question": "Qu'est-ce qu'une maman ambassadrice ?",
+            "reponse": "Une maman ambassadrice est une maman qui souhaite faire connaître Ce Que Je Porte, partager son expérience et contribuer à faire vivre la communauté. \n\nElle participe à son développement en partageant les valeurs du projet et en encourageant d'autres mamans à rejoindre cette belle aventure."
+        },
+        {
+            "question": "Comment devenir maman ambassadrice ?",
+            "reponse": "Vous souhaitez rejoindre l'aventure ? \n\nRendez-vous dans la page Devenir Maman Ambassadrice du site pour découvrir le programme et s'inscrire !"
+        }
+    ]
+}
